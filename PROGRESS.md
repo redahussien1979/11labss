@@ -3,7 +3,7 @@
 Source: app/src/main/assets/questions_ar.json (copy: questions_ar.orig.json). NOT yet changed in the app.
 32 batches of ~147 questions in batches/. Rules for each batch: INSTRUCTIONS.md. Check a batch: python3 check_batch.py NN (script paths say /home/claude/arq; in this repo the files are at the root — run a copy with the path replaced)
 
-Finished (first pass) — results in out/: batches 01–21 (3,087 questions).
+Finished (first pass) — results in out/: batches 01–22 (3,234 questions).
 Fixed by the main check: batch 01 ar-history-0091 answer index (Sargon) corrected.
 Batch 11 (science, 147): ok 29 / fixed 116 / remove 2 (ar-science-0085, -0226); medium: -0152, -0169, -0178, -0211.
 Batch 11 duplicates for owner: -0088/-0096 (adult teeth), -0092/-0100 (smallest bone), -0204/-0221 (Sputnik).
@@ -22,9 +22,11 @@ Batch 20 (general 0092–0238, 147): ok 29 / fixed 107 / remove 11 (0121, 0124, 
 Batch 20 duplicates for owner: 0097/0103/0237 (Annapurna), 0092/0159 (Cho Oyu, also batch 19 general-0021), 0137/0209 (Kangchenjunga), 0138/0183 (Vatican), 0229/0236 (Boutros-Ghali), 0122 (Lisbon, also batch 19), 0110 (olives, also batch 19), 0203 (Roe River, also batch 19).
 Batch 21 (general 0239–0385, 147): ok 30 / fixed 103 / remove 14 (0254, 0257, 0260, 0271, 0277, 0286, 0289, 0294, 0308, 0322, 0327, 0341, 0356, 0374); medium: 0239, 0241, 0249, 0252, 0268, 0280, 0285, 0292, 0313, 0314, 0318, 0324, 0328, 0340, 0347, 0360, 0361, 0363, 0383 (+ removes 0257, 0260, 0286, 0289, 0308, 0322, 0341, 0356, 0374); low: (removes 0254, 0271, 0277, 0294, 0327). Wrong answers fixed: 0247 (Caspian largest by volume, Baikal largest freshwater), 0251/0302 (UN WUP 2025: Jakarta largest, Tokyo 3rd 33.4 M), 0256 (Burj Al Arab 321 m, not tallest hotel), 0273 (Tanzania capital Dodoma), 0305 (Great Wall 21,196 km), 0309 (Makalu 8485 m), 0320 (İzmit 1999 ~17,000 dead), 0349 (Dryden premise), 0378 (ceramic = Greek).
 Batch 21 duplicates for owner: 0262/0357 (Kangchenjunga), 0297 (White House, also batch 19), 0306/0329 (Washington), 0242/0377 (Gagarin), 0281 (St Patrick, also batch 20), 0311/0313 (hasbara, also batch 19), 0350 (Cho Oyu), 0333 (Baikal).
+Batch 22 (general 0386–0532, 147): ok 28 / fixed 103 / remove 16 (0392, 0401, 0402, 0411, 0417, 0433, 0454, 0455, 0462, 0463, 0469, 0479, 0489, 0510, 0511, 0525); medium: 0391, 0400, 0404, 0410, 0412, 0414, 0418, 0421, 0424, 0428, 0435, 0442, 0443, 0450, 0466, 0473, 0475, 0478, 0486, 0495, 0501, 0507, 0512, 0514, 0521 (+ removes 0402, 0417, 0433, 0454, 0455, 0463, 0469, 0510, 0525); low: (removes 0392, 0401, 0411, 0462, 0479, 0489, 0511). Wrong answers fixed: 0406 (Congo ~4700 km; all options wrong), 0438 (oldest zoo = Vienna 1752), 0467 (red crabs = Christmas Island), 0491/0516 (10 Arab states in Africa), 0496 (Yellow River ~5464 km), 0505 (Four Asian Tigers, not Japan).
+Batch 22 duplicates for owner: 0400/0475/0478 (longest river), 0396 (Nile Africa), 0465/0481 (Sicily), 0491/0516 (Arab states in Africa), 0493 (K2, also batch 20), 0528 (Pygmalion, also batch 20 0164), 0386/0480 (Renaissance art), 0449/0482 (Caspian), 0408 (Rome seven hills, also batch 20 0130), 0415/0409 (Bahrain smallest), 0448 (1984, also batch 20 0234).
 Note: World Cup 2026 is finished (Spain champions; Mbappé Golden Boot 10, WC all-time top scorer) — date facts that 2026 changed.
 Many duplicates in science (adult teeth, Armstrong, Sputnik, Fleming, diamond, Venus temp...) — noted in each 'changes' field; owner to decide at review.
-Still to do (first pass): batches 22–32.
+Still to do (first pass): batches 23–32.
 After that: second independent check of every changed / medium / low / remove question,
 then a review sheet for the owner to approve, then apply to questions_ar.json.
 Owner decisions: 4 options for every question; 2-sentence MSA explanations; one batch (or two) at a time to save usage;
