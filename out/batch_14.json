@@ -1,0 +1,2354 @@
+[
+ {
+  "id": "ar-science-0522",
+  "verdict": "fixed",
+  "question": "ما المرض المعدي الخطير الذي يهاجم الرئتين في أغلب الأحيان؟",
+  "options": [
+   "الحصبة",
+   "السعال الديكي",
+   "الحماق",
+   "السل"
+  ],
+  "answer": 3,
+  "explanation": "تسبب السل بكتيريا المتفطرة السلية التي تصيب الرئتين غالبًا وتنتقل عبر الرذاذ في الهواء. ويُعالج بمضادات حيوية لمدة ستة أشهر على الأقل.",
+  "changes": "ال added to options; wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0523",
+  "verdict": "fixed",
+  "question": "ما المُحلّي الصناعي الذي تبلغ حلاوته نحو 200 ضعف حلاوة السكر؟",
+  "options": [
+   "الدكسترين",
+   "السوربيتول",
+   "الأسبارتام",
+   "الفركتوز"
+  ],
+  "answer": 2,
+  "explanation": "الأسبارتام محلٍّ صناعي أحلى من سكر المائدة بنحو 200 مرة، فتكفي كمية صغيرة جدًا منه للتحلية. ويُستخدم في المشروبات والأطعمة الخالية من السكر.",
+  "changes": "Question form; unknown options 'الإكسترين' and 'الفلسفور' replaced with dextrin and fructose (much less sweet).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0524",
+  "verdict": "fixed",
+  "question": "كم طبقة رئيسية يتكون منها الجلد مع النسيج تحت الجلد؟",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "يتكون الجلد من البشرة في الخارج ثم الأدمة ثم النسيج تحت الجلد الغني بالدهون. وتحتوي الأدمة على الأوعية الدموية والأعصاب وبصيلات الشعر.",
+  "changes": "Some sources count only 2 layers (epidermis, dermis) — question now includes the subcutaneous layer and option '2' replaced with 6.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0525",
+  "verdict": "fixed",
+  "question": "أي الأطباء المسلمين التالية أسماؤهم وصف الحَلَم المسبب لمرض الجرب؟",
+  "options": [
+   "ابن سينا",
+   "ابن زهر",
+   "ابن النفيس",
+   "أبو بكر الرازي"
+  ],
+  "answer": 1,
+  "explanation": "وصف الطبيب الأندلسي ابن زهر في القرن الثاني عشر الميلادي الحلم الصغير الذي يسبب الجرب ويحفر تحت الجلد. وكان ذلك من أقدم الأوصاف لمسبب هذا المرض.",
+  "changes": "'First' removed (al-Tabari also described the mite earlier); 'germ' corrected to 'mite' (scabies is caused by a mite, not a microbe). Medium: attribution rests on historical sources.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0526",
+  "verdict": "fixed",
+  "question": "ما العنصر الذي يشكل أكثر من نصف كتلة كوكب عطارد؟",
+  "options": [
+   "النيكل",
+   "الحديد",
+   "الرصاص",
+   "الكربون"
+  ],
+  "answer": 1,
+  "explanation": "يملك عطارد لبًا حديديًا ضخمًا يشغل معظم حجم الكوكب، فيشكل الحديد أكثر من نصف كتلته. ولهذا يُعد ثاني أعلى الكواكب كثافة بعد الأرض.",
+  "changes": "Grammar; mistranslated option 'يقود' (lead the verb) -> الرصاص; ال added.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0527",
+  "verdict": "ok",
+  "question": "ما هو الإصدار الأول من Microsoft Windows الذي يدعم التوصيل والتشغيل؟",
+  "options": [
+   "ويندوز 3.0",
+   "ويندوز 3.11",
+   "ويندوز إكس بي",
+   "ويندوز 95"
+  ],
+  "answer": 3,
+  "explanation": "كان ويندوز 95 أول إصدار من ويندوز يدعم خاصية التوصيل والتشغيل التي تتعرف على الأجهزة الجديدة تلقائيًا. وقد صدر في أغسطس 1995م.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0528",
+  "verdict": "remove",
+  "question": "ما هو الشيء غير المعتاد في أقمار بلوتو الثلاثة المعروفة مقارنة بالأقمار الأخرى في النظام الشمسي؟",
+  "options": [
+   "إنهم قريبون بشكل غير عادي من بلوتو.",
+   "مداراتها كبيرة بشكل غير عادي وبيضاوي الشكل.",
+   "إنها كويكبات من نظام شمسي آخر يجذبها بلوتو وتأسرها قوى الجاذبية.",
+   "إنهم يدورون حول بلوتو بسرعة عالية جدًا."
+  ],
+  "answer": 0,
+  "explanation": "أصبح لبلوتو خمسة أقمار معروفة هي شارون ونيكس وهيدرا وكيربيروس وستيكس، فالسؤال عن ثلاثة أقمار قديم. كما أن الخيارات غير دقيقة علميًا.",
+  "changes": "REMOVE: outdated (Pluto has 5 known moons) and the marked answer ('unusually close') is not a recognised distinctive feature; cannot be fixed without a new question.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0529",
+  "verdict": "fixed",
+  "question": "ما فصيلة الدم التي تُعرف بالمعطي العام لخلايا الدم الحمراء؟",
+  "options": [
+   "B",
+   "A",
+   "AB",
+   "O سالب"
+  ],
+  "answer": 3,
+  "explanation": "يمكن نقل خلايا الدم الحمراء من فصيلة O سالب إلى معظم المرضى لخلوها من مستضدات A وB وRh. ولذلك تُستخدم في الحالات الطارئة قبل معرفة فصيلة المريض.",
+  "changes": "'Best blood type' is not a scientific concept — rewritten to 'universal donor'; option -O -> O سالب.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0530",
+  "verdict": "fixed",
+  "question": "ما هو الكوكب الذي يُوصف بأنّه الكوكب المُحرق لقربه من الشّمس؟",
+  "options": [
+   "المشتري",
+   "زحل",
+   "المريخ",
+   "عطارد"
+  ],
+  "answer": 3,
+  "explanation": "عطارد أقرب الكواكب إلى الشمس، وتصل حرارة سطحه نهارًا إلى نحو 430 درجة مئوية. لكنها تنخفض ليلًا إلى نحو 180 درجة تحت الصفر لانعدام الغلاف الجوي تقريبًا.",
+  "changes": "Option 'كوكب عُطارد' -> 'عطارد' for consistency.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0531",
+  "verdict": "fixed",
+  "question": "ما كمية الدم التي يضخها القلب في الدقيقة الواحدة في أثناء الراحة تقريبًا؟",
+  "options": [
+   "نحو لتر واحد",
+   "نحو 20 لترًا",
+   "نحو 5 لترات",
+   "نحو 50 لترًا"
+  ],
+  "answer": 2,
+  "explanation": "يضخ قلب البالغ في أثناء الراحة نحو 5 لترات من الدم في الدقيقة، وهي كمية الدم في الجسم كله تقريبًا. وقد تتضاعف هذه الكمية عدة مرات في أثناء التمرين الشديد.",
+  "changes": "Options 4.2 / 5.7 L were both within the normal resting range — options spread; 'at rest' added.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0532",
+  "verdict": "fixed",
+  "question": "ما هو المرض الذي أودى بحياة العديد من الأشخاص في روسيا وبولندا ورومانيا خلال الحرب العالمية الأولى؟",
+  "options": [
+   "الكوليرا",
+   "الجدري",
+   "الملاريا",
+   "التيفوس"
+  ],
+  "answer": 3,
+  "explanation": "انتشر وباء التيفوس في أوروبا الشرقية خلال الحرب العالمية الأولى وما بعدها وقتل الملايين. وساعد على انتشاره القمل وسوء النظافة في الخنادق ومعسكرات اللاجئين.",
+  "changes": "ال added to options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0533",
+  "verdict": "fixed",
+  "question": "ما المادة السامة التي قد تنطلق من بذور التفاح عند مضغها؟",
+  "options": [
+   "النيكوتين",
+   "الزرنيخ",
+   "الرصاص",
+   "السيانيد"
+  ],
+  "answer": 3,
+  "explanation": "تحتوي بذور التفاح على مادة الأميغدالين التي تتحلل عند مضغها فتطلق كمية صغيرة من السيانيد. لكن ابتلاع بضع بذور عرضًا لا يشكل خطرًا على الإنسان.",
+  "changes": "Options 'مركب الزرنيخ' and 'أرسينيك' were the same (arsenic); nitrogen is not a poison — options rebuilt; wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0534",
+  "verdict": "fixed",
+  "question": "كم تبلغ درجة حرارة سطح كوكب الزهرة؟",
+  "options": [
+   "نحو 465 درجة مئوية",
+   "نحو 100 درجة مئوية",
+   "نحو 1000 درجة مئوية",
+   "نحو 300 درجة مئوية"
+  ],
+  "answer": 0,
+  "explanation": "تبلغ حرارة سطح الزهرة نحو 465 درجة مئوية وهي كافية لصهر الرصاص. ويعود ذلك إلى الاحتباس الحراري الشديد في غلافها الجوي الكثيف.",
+  "changes": "WRONG ANSWER fixed: marked 'more than 600 °C' is wrong — Venus surface is ~465 °C. Options rebuilt. Note: near-duplicate of ar-science-0539.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0535",
+  "verdict": "fixed",
+  "question": "كم غدة عرقية تقريبًا توجد في جسم الإنسان؟",
+  "options": [
+   "بين 2 و4 ملايين",
+   "نحو 2,000",
+   "نحو 200 ألف",
+   "نحو مليار"
+  ],
+  "answer": 0,
+  "explanation": "يحتوي جلد الإنسان على ما بين مليونين وأربعة ملايين غدة عرقية. وتساعد على تبريد الجسم بإفراز العرق الذي يتبخر عن سطح الجلد.",
+  "changes": "True/false converted into a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0536",
+  "verdict": "fixed",
+  "question": "كم كيلومترًا يبلغ متوسط بعد كوكب المشتري عن الشمس؟",
+  "options": [
+   "778",
+   "77,800,000",
+   "778,000,000",
+   "7,780,000"
+  ],
+  "answer": 2,
+  "explanation": "يبلغ متوسط بعد المشتري عن الشمس نحو 778 مليون كيلومتر أي ما يزيد على خمسة أضعاف بعد الأرض عنها. ولذلك يستغرق نحو 12 سنة ليكمل دورته حولها.",
+  "changes": "Grammar; digit separators.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0537",
+  "verdict": "fixed",
+  "question": "كم يزن أصغر بيض الطيور المعروف؟",
+  "options": [
+   "نحو 5 غرامات",
+   "نحو غرام واحد",
+   "نحو 2.5 غرام",
+   "أقل من نصف غرام"
+  ],
+  "answer": 3,
+  "explanation": "يضع الطائر الطنان من نوع فيرفين في جامايكا أصغر بيض معروف ويزن نحو ثلث غرام فقط. وتقارب البيضة حجم حبة البازلاء.",
+  "changes": "Decimal commas (2,5 / 0,5) fixed; correct option made 'less than half a gram' (record ~0.365 g).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0538",
+  "verdict": "fixed",
+  "question": "بأي مما يلي يُعد السلمون غنيًا؟",
+  "options": [
+   "فيتامين د",
+   "كل ما سبق",
+   "الأحماض الدهنية أوميغا 3",
+   "البروتين"
+  ],
+  "answer": 1,
+  "explanation": "السلمون غني بالبروتين عالي الجودة وبأحماض أوميغا 3 الدهنية وبفيتامين د. ولذلك يُنصح بتناول الأسماك الدهنية مرتين في الأسبوع.",
+  "changes": "Grammar of question; option spelling (ألاحماض).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0539",
+  "verdict": "fixed",
+  "question": "يملك كوكب الزهرة أعلى حرارة سطحية في المجموعة الشمسية بسبب الاحتباس الحراري، فما متوسطها؟",
+  "options": [
+   "135 درجة مئوية",
+   "800 درجة مئوية",
+   "1200 درجة مئوية",
+   "460 درجة مئوية"
+  ],
+  "answer": 3,
+  "explanation": "يبلغ متوسط حرارة سطح الزهرة نحو 460 درجة مئوية مع أنها أبعد عن الشمس من عطارد. ويحبس غلافها الكثيف من ثاني أكسيد الكربون الحرارة فلا تتسرب إلى الفضاء.",
+  "changes": "Shortened; Latin comma and trailing dot removed. Note: near-duplicate of ar-science-0534.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0540",
+  "verdict": "fixed",
+  "question": "ما اسم الحمض المستخدم في بطاريات السيارات؟",
+  "options": [
+   "حمض النتريك",
+   "حمض الأسيتيك",
+   "حمض الفورميك",
+   "حمض الكبريتيك"
+  ],
+  "answer": 3,
+  "explanation": "تحتوي بطاريات السيارات الرصاصية على محلول مخفف من حمض الكبريتيك. ويتفاعل الحمض مع ألواح الرصاص فينتج التيار الكهربائي.",
+  "changes": "Wording; space before ؟; option names completed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0541",
+  "verdict": "fixed",
+  "question": "كم عدد الأسنان الدائمة لدى الإنسان البالغ بما فيها أضراس العقل؟",
+  "options": [
+   "32",
+   "28",
+   "36",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "يملك البالغ عادةً 32 سنًّا دائمة منها أربعة أضراس عقل. أما الأطفال فيملكون 20 سنًّا لبنية.",
+  "changes": "Clarified (28 is also an option = without wisdom teeth). Note: duplicate of ar-science-0088/0096/0373.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0542",
+  "verdict": "fixed",
+  "question": "كم يستغرق ضوء الشمس للوصول إلى الأرض؟",
+  "options": [
+   "نحو 8 دقائق",
+   "نحو 8 أيام",
+   "نحو 8 ساعات",
+   "نحو 8 ثوانٍ"
+  ],
+  "answer": 0,
+  "explanation": "يقطع ضوء الشمس نحو 150 مليون كيلومتر حتى الأرض في قرابة 8 دقائق و20 ثانية. ولو انطفأت الشمس فجأة لما عرفنا ذلك إلا بعد هذه المدة.",
+  "changes": "'About' added; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0543",
+  "verdict": "fixed",
+  "question": "ما الذي يجعل الحياة على كوكب عطارد مستحيلة؟",
+  "options": [
+   "انعدام الغلاف الجوي تقريبًا وتطرف درجات الحرارة",
+   "بعده الشديد عن الشمس",
+   "كثرة المياه السائلة على سطحه",
+   "شدة الأمطار الدائمة"
+  ],
+  "answer": 0,
+  "explanation": "لا يملك عطارد غلافًا جويًا يُذكر، فتتأرجح حرارته بين نحو 430 درجة مئوية نهارًا و180 درجة تحت الصفر ليلًا. كما أن سطحه معرض للإشعاع الشمسي الشديد.",
+  "changes": "Options 'no atmosphere' and 'high temperatures' were BOTH valid — merged into one correct option; added clearly wrong options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0544",
+  "verdict": "fixed",
+  "question": "ما هو البروتين الذي يعد المكون الرئيسي لألياف الشعر؟",
+  "options": [
+   "الكارنيتين",
+   "الكيتين",
+   "الكيراتين",
+   "الهيموغلوبين"
+  ],
+  "answer": 2,
+  "explanation": "الكيراتين بروتين ليفي متين يكوّن الشعر والأظافر والطبقة الخارجية من الجلد. أما الكيتين فمادة سكرية تكوّن الهيكل الخارجي للحشرات.",
+  "changes": "Unclear option 'الليفين' replaced with haemoglobin; ال added.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0545",
+  "verdict": "fixed",
+  "question": "كم يزن الكبد لدى الإنسان البالغ تقريبًا؟",
+  "options": [
+   "نحو 2 كجم",
+   "نحو 1 كجم",
+   "نحو 1.5 كجم",
+   "نحو 5 كجم"
+  ],
+  "answer": 2,
+  "explanation": "يزن الكبد لدى البالغ نحو 1.5 كيلوغرام وهو أكبر الأعضاء الداخلية. ويؤدي مئات الوظائف منها تخزين السكر وتنقية الدم من السموم.",
+  "changes": "Options written as numbers; added 4th option. Note: 1.4-1.6 kg typical, so 1.5 is the best option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0546",
+  "verdict": "ok",
+  "question": "ما هي سرعة الضوء في الفراغ؟",
+  "options": [
+   "300000 كم/ثانية",
+   "200000 كم/ثانية",
+   "500000 كم/ثانية",
+   "400000 كم/ثانية"
+  ],
+  "answer": 0,
+  "explanation": "تبلغ سرعة الضوء في الفراغ نحو 300 ألف كيلومتر في الثانية، وقيمتها الدقيقة 299,792.458 كيلومترًا في الثانية. ولا يستطيع أي جسم مادي أن يبلغ هذه السرعة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0547",
+  "verdict": "fixed",
+  "question": "ما نسبة كتلة الذرة التي تتركز في نواتها؟",
+  "options": [
+   "أكثر من 99.9%",
+   "نحو 70%",
+   "نحو 90%",
+   "نحو 0.01%"
+  ],
+  "answer": 0,
+  "explanation": "تتركز أكثر من 99.9% من كتلة الذرة في نواتها التي تضم البروتونات والنيوترونات. أما الإلكترونات فكتلتها ضئيلة جدًا رغم أنها تشغل معظم حجم الذرة.",
+  "changes": "Options were decimals/mixed formats — rewritten as percentages.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0548",
+  "verdict": "fixed",
+  "question": "ما النبات الذي يُستخرج منه الأفيون؟",
+  "options": [
+   "التبغ",
+   "الخشخاش",
+   "القنب الهندي",
+   "القات"
+  ],
+  "answer": 1,
+  "explanation": "يُستخرج الأفيون من العصارة اللبنية لثمار نبات الخشخاش غير الناضجة. وتُصنع منه أدوية مسكنة قوية مثل المورفين تحت رقابة طبية صارمة.",
+  "changes": "Option 'البوبي' is just 'poppy' (same plant as the answer) — replaced; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0549",
+  "verdict": "fixed",
+  "question": "أي مما يلي ليس من الأعراض الشائعة للفيبروميالجيا (الألم العضلي الليفي)؟",
+  "options": [
+   "التعب",
+   "اضطرابات النوم",
+   "انخفاض عدد كريات الدم الحمراء",
+   "الألم"
+  ],
+  "answer": 2,
+  "explanation": "تتميز الفيبروميالجيا بألم منتشر وتعب واضطرابات في النوم، أما فحوص الدم فتكون عادةً طبيعية. فانخفاض كريات الدم الحمراء علامة على فقر الدم لا على هذه المتلازمة.",
+  "changes": "'التهاب العضلات الليفي' was inaccurate (fibromyalgia is not an inflammation); ال added.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0550",
+  "verdict": "fixed",
+  "question": "أي مما يلي لا يعد من آليات الدفاع ضد الفيروسات لدى البشر؟",
+  "options": [
+   "إنتاج الأجسام المضادة",
+   "جينات المقاومة (R) الخاصة بالنباتات",
+   "إفراز الإنترفيرونات",
+   "حموضة محتويات المعدة"
+  ],
+  "answer": 1,
+  "explanation": "جينات المقاومة R آلية دفاعية تعرفها النباتات لا الإنسان. أما الإنسان فيدافع عن نفسه بالأجسام المضادة والإنترفيرونات وحواجز طبيعية كحموضة المعدة.",
+  "changes": "Option 'RNA interference' replaced — its antiviral role in humans is debated; Latin comma in option removed; R genes clarified as plant genes.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0551",
+  "verdict": "fixed",
+  "question": "ما الاسم الأشهر لفيتامين ب9 الذي يُعد مكملًا مهمًا للحوامل؟",
+  "options": [
+   "الثيامين",
+   "النياسين",
+   "حمض الفوليك",
+   "الريبوفلافين"
+  ],
+  "answer": 2,
+  "explanation": "يُعرف فيتامين ب9 باسم حمض الفوليك، ويقي تناوله قبل الحمل وفي بدايته من عيوب الأنبوب العصبي لدى الجنين. ويوجد طبيعيًا في الخضراوات الورقية والبقوليات.",
+  "changes": "Wording; Latin comma removed. Note: near-duplicate of ar-science-0281/0314.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0552",
+  "verdict": "fixed",
+  "question": "ما الغاز الذي يأتي في المرتبة الثالثة في الغلاف الجوي بعد النيتروجين والأكسجين بنسبة تقارب 0.93%؟",
+  "options": [
+   "الفوسفور",
+   "الهيليوم",
+   "الكريبتون",
+   "الأرغون"
+  ],
+  "answer": 3,
+  "explanation": "يشكل الأرغون نحو 0.93% من الهواء الجاف فيأتي ثالثًا بعد النيتروجين والأكسجين. وهو غاز نبيل خامل يُستخدم في المصابيح وفي اللحام.",
+  "changes": "Statement turned into a question; nitrogen figure in question was wrong (78.8% -> removed, actual 78.1%); spellings.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0553",
+  "verdict": "fixed",
+  "question": "كم زوجًا من الأضلاع في القفص الصدري للإنسان عادةً؟",
+  "options": [
+   "12",
+   "8",
+   "6",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "يحتوي القفص الصدري عادةً على 12 زوجًا من الأضلاع أي 24 ضلعًا. وتتصل الأزواج السبعة الأولى بعظم القص مباشرة.",
+  "changes": "Marked 12 is the number of PAIRS (24 ribs) — question now asks for pairs.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0554",
+  "verdict": "fixed",
+  "question": "ما هي المنطقة النشطة بركانيًا والتي تقع في متنزه وطني أمريكي شهير وتبلغ مساحتها 55 كيلومترًا في 72 كيلومترًا؟",
+  "options": [
+   "بركان كولد باي",
+   "وادي يوسمايت",
+   "كالديرا يلوستون",
+   "جبل شاستا"
+  ],
+  "answer": 2,
+  "explanation": "تقع كالديرا يلوستون في متنزه يلوستون الوطني الأمريكي وتبلغ أبعادها نحو 55 في 72 كيلومترًا. ويغذي نشاطها البركاني الينابيع الحارة والنوافير الشهيرة في المتنزه.",
+  "changes": "Spelling وادى -> وادي.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0555",
+  "verdict": "fixed",
+  "question": "أي مما يلي أشد حرارة؟",
+  "options": [
+   "البرق",
+   "سطح الشمس",
+   "الحمم البركانية",
+   "لهب الشمعة"
+  ],
+  "answer": 0,
+  "explanation": "قد تصل حرارة قناة البرق إلى نحو 30 ألف درجة مئوية، أي ما يقارب خمسة أضعاف حرارة سطح الشمس. ويؤدي هذا التسخين المفاجئ للهواء إلى صوت الرعد.",
+  "changes": "True/false converted into a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0556",
+  "verdict": "fixed",
+  "question": "كم عدد الأيام التي يستغرقها كوكب الزهرة للدوران مرة واحدة حول محوره؟",
+  "options": [
+   "354 يومًا أرضيًا",
+   "167 يومًا أرضيًا",
+   "243 يومًا أرضيًا",
+   "365 يومًا أرضيًا"
+  ],
+  "answer": 2,
+  "explanation": "تدور الزهرة حول محورها مرة كل 243 يومًا أرضيًا وفي اتجاه معاكس لمعظم الكواكب. فيومها أطول من سنتها التي تبلغ نحو 225 يومًا.",
+  "changes": "Grammar in options (يوما أرضيا -> يومًا أرضيًا).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0557",
+  "verdict": "fixed",
+  "question": "من الفيزيائي الفرنسي الذي شغل كأبيه وجده كرسي الفيزياء في متحف التاريخ الطبيعي بباريس واكتشف النشاط الإشعاعي عام 1896م؟",
+  "options": [
+   "ماري كوري",
+   "هنري بيكريل",
+   "بيير كوري",
+   "لويس باستور"
+  ],
+  "answer": 1,
+  "explanation": "اكتشف هنري بيكريل عام 1896م أن أملاح اليورانيوم تصدر إشعاعًا تلقائيًا، فكان ذلك اكتشاف النشاط الإشعاعي. وتقاسم جائزة نوبل في الفيزياء عام 1903م مع بيير وماري كوري.",
+  "changes": "Error fixed: Becquerel discovered radioactivity in uranium; 'discovered new radioactive materials other than uranium' describes the Curies. Long question shortened; fake 'آدم كوري' replaced with Marie Curie; name 'أنطوان بيكريل' -> هنري بيكريل (Antoine Henri).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0558",
+  "verdict": "fixed",
+  "question": "ما الحشرة التي تنقل مرض اللشمانيا؟",
+  "options": [
+   "بعوضة الأنوفيلس",
+   "ذبابة الرمل",
+   "ذبابة تسي تسي",
+   "بعوضة الزاعجة"
+  ],
+  "answer": 1,
+  "explanation": "تنقل أنثى ذبابة الرمل طفيلي اللشمانيا إلى الإنسان عند لسعه. وتسبب اللشمانيا قرحًا جلدية أو إصابة خطيرة في الأعضاء الداخلية.",
+  "changes": "Sandfly is a fly, not a mosquito — question and options corrected; fake mosquito names replaced.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0559",
+  "verdict": "fixed",
+  "question": "الزهرة ثالث ألمع جرم في السماء بعد الشمس وأي جرم آخر؟",
+  "options": [
+   "الشعرى اليمانية",
+   "بروكسيما قنطورس",
+   "الدبران",
+   "القمر"
+  ],
+  "answer": 3,
+  "explanation": "الشمس ثم القمر هما ألمع جرمين في سماء الأرض ويليهما كوكب الزهرة. ويرجع لمعان القمر إلى قربه الشديد منا لا إلى إضاءته الذاتية.",
+  "changes": "Star names in Arabic; wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0560",
+  "verdict": "fixed",
+  "question": "في أي دولة أُنشئت محطة رانس عام 1966م التي تُعد أول محطة كبرى لتوليد الكهرباء من المد والجزر؟",
+  "options": [
+   "الصين",
+   "المملكة المتحدة",
+   "فرنسا",
+   "اليابان"
+  ],
+  "answer": 2,
+  "explanation": "افتُتحت محطة رانس على مصب نهر رانس في شمال غرب فرنسا عام 1966م وكانت أول محطة كبرى للطاقة المدية. وتولد الكهرباء من حركة المياه مع المد والجزر.",
+  "changes": "China (and others) also have tidal power stations — question made specific (first large one, Rance); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0561",
+  "verdict": "fixed",
+  "question": "إذا قورنت العين البشرية بالكاميرا، فأي أجزائها يقابل فتحة العدسة؟",
+  "options": [
+   "البؤبؤ",
+   "المخاريط",
+   "العصب البصري",
+   "القزحية"
+  ],
+  "answer": 0,
+  "explanation": "البؤبؤ هو الفتحة التي يدخل منها الضوء إلى العين كما يدخل من فتحة عدسة الكاميرا. وتتحكم القزحية في اتساعه كما يتحكم الحاجب في الكاميرا.",
+  "changes": "Latin comma; ال added.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0562",
+  "verdict": "ok",
+  "question": "ما المادة التي يتم إضافتها لمياه الشرب للحد من تسوس الأسنان؟",
+  "options": [
+   "الكالسيوم",
+   "الفلورايد",
+   "الكلور",
+   "الفوسفات"
+  ],
+  "answer": 1,
+  "explanation": "يُضاف الفلورايد إلى مياه الشرب بتركيز منخفض لأنه يقوي مينا الأسنان ويقلل التسوس. وتوصي به كثير من الهيئات الصحية العالمية.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0563",
+  "verdict": "fixed",
+  "question": "أي الأمراض الوراثية التالية يمنح حاملي صفته مقاومة جزئية للملاريا؟",
+  "options": [
+   "الربو",
+   "عدم تحمل اللاكتوز",
+   "فقر الدم المنجلي",
+   "داء تاي ساكس"
+  ],
+  "answer": 2,
+  "explanation": "يحمي حمل صفة فقر الدم المنجلي من الإصابة الشديدة بالملاريا، ولذلك تنتشر هذه الصفة في المناطق الموبوءة بها. لكن من يرث الجين من الأبوين معًا يصاب بالمرض نفسه.",
+  "changes": "'Modern diseases' wording was inaccurate — question reworded to 'genetic disorders'.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0564",
+  "verdict": "fixed",
+  "question": "ما أكبر عضو في جسم الإنسان ويشكل نحو 16% من كتلته؟",
+  "options": [
+   "الكلية",
+   "القلب",
+   "الرئتان",
+   "الجلد"
+  ],
+  "answer": 3,
+  "explanation": "الجلد أكبر أعضاء الجسم إذ يشكل نحو 16% من كتلته وتبلغ مساحته نحو مترين مربعين. ويليه الكبد بوصفه أكبر الأعضاء الداخلية.",
+  "changes": "Shortened; unverified ordering claim ('then the lungs') removed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0565",
+  "verdict": "fixed",
+  "question": "أين توجد الحويصلات الهوائية في الجسم؟",
+  "options": [
+   "القلب",
+   "الرئتان",
+   "الكليتان",
+   "الكبد"
+  ],
+  "answer": 1,
+  "explanation": "توجد الحويصلات الهوائية في الرئتين عند نهايات القصيبات الهوائية، وفيها يتبادل الدم الأكسجين وثاني أكسيد الكربون. ويبلغ عددها نحو 300 إلى 500 مليون حويصلة.",
+  "changes": "Grammar of options (الرئتين -> الرئتان).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0566",
+  "verdict": "ok",
+  "question": "كم ساعة تقريبًا يستغرق تكوين قشر البيض في دجاجة بياضة متوسطة؟",
+  "options": [
+   "أقل من ساعتين",
+   "حوالي 48 ساعة",
+   "حوالي 5 ساعات",
+   "حوالي 20 ساعة"
+  ],
+  "answer": 3,
+  "explanation": "تستغرق الدجاجة نحو 20 ساعة لتكوين قشرة البيضة في غدة القشرة داخل قناة البيض. وتتكون البيضة كاملة في نحو 24 إلى 26 ساعة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0567",
+  "verdict": "fixed",
+  "question": "أين تقع الشمس في مجرة درب التبانة؟",
+  "options": [
+   "في مركزها",
+   "في أحد أذرعها الحلزونية على بعد نحو 26 ألف سنة ضوئية من المركز",
+   "خارج المجرة تمامًا",
+   "في الهالة المجرية فوق قرص المجرة"
+  ],
+  "answer": 1,
+  "explanation": "تقع الشمس في ذراع الجبار أحد الأذرع الحلزونية لدرب التبانة على بعد نحو 26 ألف سنة ضوئية من المركز. وتدور حول مركز المجرة مرة كل نحو 230 مليون سنة.",
+  "changes": "True/false ('Sun is at the centre of our galaxy' — false) converted into a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0568",
+  "verdict": "fixed",
+  "question": "كم عدد عظام جمجمة الإنسان دون عظيمات الأذن؟",
+  "options": [
+   "23",
+   "22",
+   "21",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "تتكون الجمجمة من 22 عظمة: 8 في القحف و14 في الوجه. ويرتفع العدد إلى 28 إذا احتُسبت عظيمات الأذن الست.",
+  "changes": "Clarified (counts vary with ear ossicles/hyoid). Note: near-duplicate of ar-science-0289.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0569",
+  "verdict": "fixed",
+  "question": "ما هو قطر كوكب عطارد؟",
+  "options": [
+   "نحو 10,800 كم",
+   "نحو 980 كم",
+   "نحو 3,580 كم",
+   "نحو 4,880 كم"
+  ],
+  "answer": 3,
+  "explanation": "يبلغ قطر عطارد نحو 4,880 كيلومترًا، وهو أصغر كواكب المجموعة الشمسية. بل إن قمري غانيميد وتيتان أكبر منه قطرًا.",
+  "changes": "Cluttered km/mile options simplified to rounded km.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0570",
+  "verdict": "fixed",
+  "question": "من أول من شاهد الكائنات الدقيقة بالمجهر ووصفها؟",
+  "options": [
+   "أنطوني فان ليفنهوك",
+   "إسحاق نيوتن",
+   "لويس باستور",
+   "غريغور مندل"
+  ],
+  "answer": 0,
+  "explanation": "شاهد الهولندي أنطوني فان ليفنهوك الكائنات الدقيقة بمجاهر صنعها بنفسه في سبعينيات القرن السابع عشر. وسماها الحُيَيوينات ويُلقب بأبي علم الأحياء الدقيقة.",
+  "changes": "'Discoverer of microbes' made precise; fake names ('آيزنشتاين', 'فريدند شتلنيتز') replaced; spelling.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0571",
+  "verdict": "fixed",
+  "question": "أي القيم التالية أقرب إلى الرقم الهيدروجيني لمحلول حمض الهيدروكلوريك المخفف؟",
+  "options": [
+   "14",
+   "4",
+   "7",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "حمض الهيدروكلوريك حمض قوي فيكون رقمه الهيدروجيني منخفضًا جدًا، ويبلغ نحو 2 في المحلول المخفف بتركيز 0.01 مول في اللتر. وكلما زاد التركيز انخفض الرقم أكثر.",
+  "changes": "Wording (pH depends on concentration — 'dilute solution' added).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0572",
+  "verdict": "ok",
+  "question": "كم سنة يستغرق كوكب أورانوس للدوران حول الشمس مرة واحدة؟",
+  "options": [
+   "84",
+   "104",
+   "64",
+   "44"
+  ],
+  "answer": 0,
+  "explanation": "يستغرق أورانوس نحو 84 سنة أرضية ليكمل دورة واحدة حول الشمس. ولأن محوره مائل بشدة يستمر الصيف في كل قطب منه نحو 21 عامًا.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0573",
+  "verdict": "fixed",
+  "question": "أي الفلزات التالية من مجموعة البلاتين ويُعد من أندر الفلزات وأغلاها ثمنًا؟",
+  "options": [
+   "الروديوم",
+   "الألمنيوم",
+   "الحديد",
+   "النحاس"
+  ],
+  "answer": 0,
+  "explanation": "الروديوم فلز فضي نادر جدًا من مجموعة البلاتين، ويُستخدم أساسًا في المحولات الحفازة للسيارات. وقد تجاوز سعره في فترات كثيرة سعر الذهب بأضعاف.",
+  "changes": "'Most expensive metal in the world' changes with market prices (and diamond is not a metal) — question reworded to a stable fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0574",
+  "verdict": "ok",
+  "question": "من هو العالم الذي اكتشف الغلاف الجوي لكوكب الزهرة؟",
+  "options": [
+   "فيثاغورس عام 546 قبل الميلاد",
+   "جاليليو جاليلي عام 1702م",
+   "جيوفاني كاسيني عام 1790م",
+   "ميخائيل لومونوسوف عام 1761م"
+  ],
+  "answer": 3,
+  "explanation": "رصد العالم الروسي ميخائيل لومونوسوف عبور الزهرة أمام الشمس عام 1761م فلاحظ هالة مضيئة حولها استنتج منها وجود غلاف جوي. وقد سبق بذلك كثيرًا من فلكيي عصره.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0575",
+  "verdict": "fixed",
+  "question": "بأي شيء يُشبَّه حجم قلب الإنسان البالغ تقريبًا؟",
+  "options": [
+   "قبضة اليد",
+   "حبة البازلاء",
+   "كرة القدم",
+   "البطيخة"
+  ],
+  "answer": 0,
+  "explanation": "يقارب حجم قلب الإنسان حجم قبضة يده، ويزن لدى البالغ نحو 250 إلى 350 غرامًا. ويقع في منتصف الصدر مائلًا قليلًا إلى اليسار.",
+  "changes": "True/false converted into a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0576",
+  "verdict": "fixed",
+  "question": "كم يبلغ قطر الكرة الأرضية عند خط الاستواء؟",
+  "options": [
+   "نحو 12,756 كيلومترًا",
+   "نحو 15,000 كيلومتر",
+   "نحو 10,000 كيلومتر",
+   "نحو 40,000 كيلومتر"
+  ],
+  "answer": 0,
+  "explanation": "يبلغ قطر الأرض عند خط الاستواء نحو 12,756 كيلومترًا، وهو أكبر قليلًا من قطرها بين القطبين. أما محيطها عند خط الاستواء فيقارب 40,000 كيلومتر.",
+  "changes": "Added 'at the equator' (polar diameter differs); grammar; added 4th option (circumference).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0577",
+  "verdict": "fixed",
+  "question": "ما الفلز النفيس الذي اشتهر الماء الملكي (Aqua Regia) بقدرته على إذابته؟",
+  "options": [
+   "الفضة",
+   "الإيريديوم",
+   "الذهب",
+   "التنتالوم"
+  ],
+  "answer": 2,
+  "explanation": "الماء الملكي مزيج من حمض النتريك وحمض الهيدروكلوريك، وسُمي بذلك لأنه يذيب الذهب ملك الفلزات. أما الفضة فتتكون عليها طبقة من كلوريد الفضة تمنع ذوبانها.",
+  "changes": "Option 'platinum' was ALSO correct (aqua regia dissolves platinum) — replaced with iridium; lead replaced with tantalum (both resist aqua regia).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0578",
+  "verdict": "fixed",
+  "question": "ما النسبة التقريبية لنجوم مجرتنا التي تفوقها الشمس سطوعًا؟",
+  "options": [
+   "نحو 85%",
+   "نحو 5%",
+   "نحو 30%",
+   "نحو 50%"
+  ],
+  "answer": 0,
+  "explanation": "معظم نجوم درب التبانة أقزام حمراء خافتة، ولذلك تفوق الشمس في سطوعها نحو 85% من نجوم المجرة. وهي نجم متوسط الحجم من النوع القزم الأصفر.",
+  "changes": "True/false converted into a 4-option question on the same fact; Latin comma removed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0579",
+  "verdict": "fixed",
+  "question": "للمريخ قمران طبيعيان، فما اسماهما؟",
+  "options": [
+   "فوبوس وديموس",
+   "زيوس وهيرا",
+   "فولكان وأبولو",
+   "تيتان وريا"
+  ],
+  "answer": 0,
+  "explanation": "فوبوس وديموس قمران صغيران غير منتظمي الشكل اكتشفهما أساف هول عام 1877م. ويقترب فوبوس من المريخ تدريجيًا وقد يتفتت بعد ملايين السنين.",
+  "changes": "Grammar (ما أسمائهما -> فما اسماهما); spelling; joke option 'Tom and Jerry' replaced with Saturn's moons Titan and Rhea.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0580",
+  "verdict": "fixed",
+  "question": "أين يقع البنكرياس في الجسم؟",
+  "options": [
+   "في الأمعاء الدقيقة",
+   "أمام المعدة",
+   "خلف المعدة",
+   "داخل الكبد"
+  ],
+  "answer": 2,
+  "explanation": "يقع البنكرياس خلف المعدة في أعلى البطن ممتدًا من الاثني عشر حتى الطحال. ويفرز العصارة البنكرياسية الهاضمة والأنسولين.",
+  "changes": "Option 'next to the stomach' was partly correct — replaced with 'inside the liver'. Note: near-duplicate of ar-science-0427.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0581",
+  "verdict": "fixed",
+  "question": "استخدم القارب «إيرث ريس» وقود الديزل الحيوي في محاولته تحطيم الرقم القياسي للإبحار حول العالم، فما المادة الغريبة التي دخلت في صنع وقوده؟",
+  "options": [
+   "شماعات الملابس المعاد تدويرها",
+   "اللوحات الأم للحواسيب القديمة",
+   "دهون بشرية من عمليات شفط الدهون",
+   "اليورانيوم المستنفد"
+  ],
+  "answer": 2,
+  "explanation": "صُنع جزء من وقود القارب إيرث ريس من دهون بشرية تبرع بها أشخاص خضعوا لعمليات شفط الدهون، ومنهم قائده. وكان الهدف لفت الانتباه إلى إمكان صنع الوقود الحيوي من الدهون.",
+  "changes": "Very long question shortened; options reworded.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0582",
+  "verdict": "fixed",
+  "question": "ما النسبة التقريبية لكتلة العضلات من وزن جسم الإنسان في المتوسط؟",
+  "options": [
+   "نحو 15%",
+   "نحو 40%",
+   "نحو 90%",
+   "نحو 65%"
+  ],
+  "answer": 1,
+  "explanation": "تشكل العضلات الهيكلية نحو 40% من وزن الجسم في المتوسط وتزيد النسبة لدى الرجال والرياضيين. وتعمل هذه العضلات على تحريك الجسم والحفاظ على وضعيته.",
+  "changes": "Options were decimals — rewritten as percentages; Latin comma removed. Note: near-duplicate of ar-science-0410.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0583",
+  "verdict": "fixed",
+  "question": "ما إحدى أهم وظائف الغلاف الجوي للأرض؟",
+  "options": [
+   "حماية الأرض من الإشعاعات الضارة والنيازك",
+   "تخزين المياه الجوفية",
+   "توليد الجاذبية الأرضية",
+   "إنتاج الطاقة الشمسية"
+  ],
+  "answer": 0,
+  "explanation": "يحمي الغلاف الجوي الأرض من الأشعة فوق البنفسجية الضارة بفضل طبقة الأوزون، ويحرق معظم النيازك قبل وصولها. كما يحفظ حرارة الأرض ويوفر الهواء اللازم للتنفس.",
+  "changes": "Option 'to store oxygen' was arguably also correct — replaced; question wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0584",
+  "verdict": "remove",
+  "question": "ما الذي اكتشفته راشيل هيرز حول الشم أثناء الأحلام؟",
+  "options": [
+   "يمكننا الشم أثناء الأحلام",
+   "لا نستطيع الشم أثناء الأحلام",
+   "الشم يحدث في الأحلام فقط",
+   "الشم يوقظنا دائمًا"
+  ],
+  "answer": 1,
+  "explanation": "لا نجد مصدرًا علميًا موثوقًا ينسب هذه النتيجة المحددة إلى الباحثة راشيل هيرز. كما أن الأبحاث في الشم أثناء النوم ما زالت غير حاسمة.",
+  "changes": "REMOVE (options padded only for format): attribution to Rachel Herz and the claim are not verifiable; same unreliable topic as ar-science-0435/0440.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0585",
+  "verdict": "fixed",
+  "question": "في أي تاريخ تم اكتشاف كوكب نبتون؟",
+  "options": [
+   "19 أغسطس 1901م",
+   "19 ديسمبر 1888م",
+   "3 مايو 1865م",
+   "23 سبتمبر 1846م"
+  ],
+  "answer": 3,
+  "explanation": "رصد الفلكي الألماني يوهان غالي نبتون في 23 سبتمبر 1846م بناء على حسابات الفرنسي أوربان لوفرييه. فكان أول كوكب يُكتشف بالحسابات الرياضية قبل الرصد.",
+  "changes": "Trailing dots removed; م added.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0586",
+  "verdict": "ok",
+  "question": "ما هي سرعة الضوء في الفراغ بالتقريب؟",
+  "options": [
+   "199,792 كيلومتر في الثانية",
+   "299,792 كيلومتر في الثانية",
+   "399,792 كيلومتر في الثانية",
+   "499,792 كيلومتر في الثانية"
+  ],
+  "answer": 1,
+  "explanation": "تبلغ سرعة الضوء في الفراغ 299,792 كيلومترًا في الثانية تقريبًا. وهي ثابت فيزيائي أساسي يُرمز له بالحرف c.",
+  "changes": "Note: near-duplicate of ar-science-0546.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0587",
+  "verdict": "fixed",
+  "question": "أثناء مهمة أبولو 11 القمرية، من كان يقود وحدة القيادة بينما استكشف نيل أرمسترونج وإدوين ألدرين سطح القمر؟",
+  "options": [
+   "جيم لوفيل",
+   "مايكل كولينز",
+   "جون غلين",
+   "ديفيد سكوت"
+  ],
+  "answer": 1,
+  "explanation": "بقي مايكل كولينز في المدار حول القمر داخل وحدة القيادة كولومبيا بينما هبط زميلاه على السطح. ثم التحم بهما بعد عودتهما بالمركبة القمرية.",
+  "changes": "Option 'Buzz Aldrin' was the same person named in the question (Edwin Aldrin) — replaced with David Scott.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0588",
+  "verdict": "fixed",
+  "question": "لا تغير عيون الأسماك والثعابين شكل عدستها كما تفعل عيون الثدييات، فكيف تضبط تركيز الرؤية؟",
+  "options": [
+   "بتغيير حجم العدسة",
+   "بتحريك العدسة إلى الأمام والخلف",
+   "بتدوير العدسة",
+   "بإمالة العدسة"
+  ],
+  "answer": 1,
+  "explanation": "تضبط الأسماك والثعابين تركيز الرؤية بتحريك العدسة نحو الشبكية أو بعيدًا عنها كما تُضبط عدسة الكاميرا. أما الإنسان فيغير شكل العدسة بانقباض العضلات الهدبية.",
+  "changes": "WRONG ANSWER fixed: marked 'by shrinking the lens' is wrong — fish and snakes focus by moving the lens back and forth. Question clarified; Latin commas removed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0589",
+  "verdict": "fixed",
+  "question": "أي الأغذية التالية يساعد تناوله باعتدال على خفض الكوليسترول الضار؟",
+  "options": [
+   "اللوز",
+   "الزبدة",
+   "اللحم المقدد",
+   "الحلويات المقلية"
+  ],
+  "answer": 0,
+  "explanation": "يحتوي اللوز على دهون غير مشبعة وألياف تساعد على خفض الكوليسترول الضار عند تناوله باعتدال. أما الزبدة والأطعمة المقلية فقد ترفعه لاحتوائها على دهون مشبعة أو متحولة.",
+  "changes": "True/false converted into a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0590",
+  "verdict": "fixed",
+  "question": "ما أول مسبار نجح في التحليق قرب كوكب الزهرة وإرسال بيانات عنه؟",
+  "options": [
+   "مارينر 1",
+   "مارينر 2",
+   "فينيرا 2",
+   "فينيرا 1"
+  ],
+  "answer": 1,
+  "explanation": "حلق المسبار الأمريكي مارينر 2 قرب الزهرة في ديسمبر 1962م فكان أول مسبار ينجح في دراسة كوكب آخر. وكشف أن حرارة سطح الزهرة مرتفعة جدًا.",
+  "changes": "Venera 1 (1961) was launched to Venus first but failed — question now 'first successful'; spelling فيرونا -> فينيرا.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0591",
+  "verdict": "fixed",
+  "question": "أي الكواكب التالية لا يمكن رؤيته بالعين المجردة؟",
+  "options": [
+   "نبتون",
+   "المشتري",
+   "الزهرة",
+   "المريخ"
+  ],
+  "answer": 0,
+  "explanation": "نبتون أبعد الكواكب عن الشمس وأخفتها، فلا يُرى إلا بالمنظار أو المقراب. أما المشتري والزهرة والمريخ فتُرى بسهولة بالعين المجردة.",
+  "changes": "True/false converted into a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0592",
+  "verdict": "fixed",
+  "question": "يُحفظ الدم في بنوك الدم في محلول يحتوي على السكر وأي مادة مانعة للتخثر؟",
+  "options": [
+   "نترات الصوديوم",
+   "سترات الصوديوم",
+   "كلوريد البوتاسيوم",
+   "نترات البوتاسيوم"
+  ],
+  "answer": 1,
+  "explanation": "تمنع سترات الصوديوم تخثر الدم لأنها ترتبط بأيونات الكالسيوم اللازمة للتجلط. أما السكر فيغذي خلايا الدم الحمراء في أثناء التخزين.",
+  "changes": "Nonsense option 'شور بيت' replaced; question form fixed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0593",
+  "verdict": "fixed",
+  "question": "ما هو اسم الوحدة المستخدمة في قياس شدة الصوت؟",
+  "options": [
+   "الميغابايت",
+   "الكيلوهرتز",
+   "الديسيبل",
+   "الكيلوواط"
+  ],
+  "answer": 2,
+  "explanation": "يُقاس مستوى شدة الصوت بالديسيبل وهو وحدة لوغاريتمية. فكل زيادة بمقدار 10 ديسيبل تعني تضاعف شدة الصوت عشر مرات.",
+  "changes": "Spelling of unit names.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0594",
+  "verdict": "ok",
+  "question": "من هو مكتشف الدورة الدموية الكبرى؟",
+  "options": [
+   "أفلاطون",
+   "ويليام هارفي",
+   "ابن سينا",
+   "أرسطو"
+  ],
+  "answer": 1,
+  "explanation": "شرح الطبيب الإنجليزي ويليام هارفي الدورة الدموية الكبرى كاملة في كتابه عام 1628م. وكان ابن النفيس قد وصف الدورة الدموية الصغرى قبله بأكثر من ثلاثة قرون.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0595",
+  "verdict": "fixed",
+  "question": "ما هو اسم مرض المياه الزرقاء التي تصيب العيون؟",
+  "options": [
+   "التهاب الملتحمة",
+   "الجلوكوما",
+   "إعتام عدسة العين",
+   "السكري"
+  ],
+  "answer": 1,
+  "explanation": "الجلوكوما أو المياه الزرقاء مرض يرتفع فيه غالبًا ضغط العين فيتلف العصب البصري تدريجيًا. وقد يؤدي إلى العمى إذا لم يُكتشف ويُعالج مبكرًا.",
+  "changes": "Fake option 'الأكريليا' replaced with cataract; 'التهاب العيون' -> conjunctivitis.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0596",
+  "verdict": "fixed",
+  "question": "ضمن أي كوكبة يقع نجم القطب الشمالي؟",
+  "options": [
+   "الذئب",
+   "الدب الأصغر",
+   "الكلب الأصغر",
+   "الدب الأكبر"
+  ],
+  "answer": 1,
+  "explanation": "يقع نجم القطب الشمالي في طرف ذيل كوكبة الدب الأصغر، ويبدو ثابتًا تقريبًا فوق القطب الشمالي. ولذلك استعان به المسافرون قديمًا لتحديد اتجاه الشمال.",
+  "changes": "Latin commas; option names in Arabic.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0597",
+  "verdict": "fixed",
+  "question": "من يُنسب إليه عادةً اختراع المصباح الكهربائي المتوهج العملي؟",
+  "options": [
+   "جيمس وات",
+   "ألكسندر غراهام بيل",
+   "نيكولا تسلا",
+   "توماس إديسون"
+  ],
+  "answer": 3,
+  "explanation": "طوّر توماس إديسون عام 1879م مصباحًا متوهجًا عمليًا طويل العمر يصلح للاستخدام التجاري. وقد سبقته محاولات عديدة منها مصابيح جوزيف سوان في بريطانيا.",
+  "changes": "'Inventor of electric light' is ambiguous (Davy's arc lamp etc.) — question qualified; fake 'جون لامب' replaced. Note: duplicate of ar-science-0262.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0598",
+  "verdict": "ok",
+  "question": "ما هو الفيتامين الذي يأخذه الجسم من أشعة الشمس؟",
+  "options": [
+   "فيتامين A",
+   "فيتامين B",
+   "فيتامين D",
+   "فيتامين C"
+  ],
+  "answer": 2,
+  "explanation": "يصنع الجلد فيتامين D عند تعرضه للأشعة فوق البنفسجية من الشمس. ويساعد هذا الفيتامين الجسم على امتصاص الكالسيوم وتقوية العظام.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0599",
+  "verdict": "fixed",
+  "question": "من اكتشف قوانين حركة الكواكب الثلاثة؟",
+  "options": [
+   "غاليليو غاليلي",
+   "هيغل",
+   "يوهانس كبلر",
+   "إسحاق نيوتن"
+  ],
+  "answer": 2,
+  "explanation": "صاغ الفلكي الألماني يوهانس كبلر قوانينه الثلاثة لحركة الكواكب بين عامي 1609م و1619م. وأثبت فيها أن الكواكب تدور في مدارات بيضاوية حول الشمس.",
+  "changes": "Specified Kepler's three laws (Newton later derived them from gravitation); spellings.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0600",
+  "verdict": "fixed",
+  "question": "من العالم الذي أثبت بتجربة الطائرة الورقية عام 1752م أن البرق ظاهرة كهربائية؟",
+  "options": [
+   "توماس إديسون",
+   "ألكسندر غراهام بيل",
+   "بنجامين فرانكلين",
+   "نيكولا تسلا"
+  ],
+  "answer": 2,
+  "explanation": "أطلق بنجامين فرانكلين طائرة ورقية في أثناء عاصفة رعدية ليثبت أن البرق شحنة كهربائية. وقاده ذلك إلى اختراع مانعة الصواعق.",
+  "changes": "'Discoverer of electricity' is not a valid concept (electricity was studied since antiquity) — question made specific.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0601",
+  "verdict": "fixed",
+  "question": "كم عدد الأضلاع في جسم الإنسان عادةً؟",
+  "options": [
+   "24 ضلعًا",
+   "22 ضلعًا",
+   "26 ضلعًا",
+   "30 ضلعًا"
+  ],
+  "answer": 0,
+  "explanation": "يملك الإنسان عادةً 24 ضلعًا في 12 زوجًا تحمي القلب والرئتين. وقد يولد بعض الناس بضلع إضافي أو ناقص.",
+  "changes": "Grammar (ضلع -> ضلعًا); added 4th option; 'usually' added.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0602",
+  "verdict": "fixed",
+  "question": "كم خلية عصبية تقريبًا يحتوي عليها دماغ الإنسان وفق التقديرات الحديثة؟",
+  "options": [
+   "نحو 86 مليار خلية",
+   "نحو 14 مليار خلية",
+   "نحو مليون خلية",
+   "نحو 500 مليون خلية"
+  ],
+  "answer": 0,
+  "explanation": "تشير التقديرات الحديثة إلى أن دماغ الإنسان يحتوي على نحو 86 مليار خلية عصبية. أما الرقم 14 مليارًا فتقدير قديم لم يعد معتمدًا.",
+  "changes": "True/false with outdated figure (14 billion) converted into a 4-option question with the current estimate (~86 billion neurons).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0603",
+  "verdict": "ok",
+  "question": "ما المادتان المكونتان الرئيسيتان للبرونز؟",
+  "options": [
+   "حديد وكبريت",
+   "زئبق وقصدير",
+   "نحاس وقصدير",
+   "نحاس وزئبق"
+  ],
+  "answer": 2,
+  "explanation": "البرونز سبيكة تتكون أساسًا من النحاس والقصدير، وقد أعطت اسمها لعصر كامل من التاريخ البشري. وهو أصلب من النحاس وحده ويقاوم التآكل.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0604",
+  "verdict": "fixed",
+  "question": "ما الغاز الذي تستخدمه النباتات والأشجار لصنع غذائها؟",
+  "options": [
+   "الهيدروجين",
+   "الأكسجين",
+   "ثاني أكسيد الكربون",
+   "النتروجين"
+  ],
+  "answer": 2,
+  "explanation": "تمتص النباتات ثاني أكسيد الكربون من الهواء وتستخدمه مع الماء وضوء الشمس لصنع السكر في عملية البناء الضوئي. وتطلق الأكسجين ناتجًا ثانويًا لهذه العملية.",
+  "changes": "Grammar (يتغذى -> wording); 'feed on' made accurate (they use CO2 to make food).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0605",
+  "verdict": "fixed",
+  "question": "ما العضلة التي تُعد الأقوى في جسم الإنسان من حيث قوة الضغط التي تولدها؟",
+  "options": [
+   "عضلة القلب",
+   "عضلة البطن",
+   "العضلة الماضغة في الفك",
+   "عضلة اللسان"
+  ],
+  "answer": 2,
+  "explanation": "تستطيع العضلة الماضغة في الفك أن تولد ضغطًا كبيرًا جدًا على الأضراس نسبة إلى حجمها. أما القول إن اللسان أقوى عضلة فهو خرافة شائعة.",
+  "changes": "WRONG ANSWER fixed: marked 'tongue' is a popular myth. Question defined (force/pressure) and answer set to masseter. Medium: 'strongest muscle' depends on the definition (heart for work, gluteus maximus for size).",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0606",
+  "verdict": "remove",
+  "question": "القمر ليس مستديرًا، بل على شكل بيضة.",
+  "options": [
+   "خطأ",
+   "صحيح",
+   "مكعب الشكل",
+   "مسطح تمامًا"
+  ],
+  "answer": 1,
+  "explanation": "القمر قريب جدًا من الشكل الكروي مع انبعاج طفيف يجعله أشبه بالليمونة لا بالبيضة. ولذلك لا يمكن اعتماد أي من الإجابتين دون لبس.",
+  "changes": "REMOVE (Latin comma fixed; options padded only for format): statement 'the Moon is egg-shaped' (marked true) is misleading; the Moon is nearly spherical with a slight bulge; neither true nor false is clean.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0607",
+  "verdict": "fixed",
+  "question": "كم عدد الأسنان الدائمة لدى الإنسان البالغ عادةً؟",
+  "options": [
+   "32",
+   "30",
+   "34",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "يملك الإنسان البالغ عادةً 32 سنًّا دائمة بما فيها أضراس العقل. أما الرقم 20 فهو عدد الأسنان اللبنية لدى الأطفال.",
+  "changes": "Clarified 'permanent, adult'; added 4th option. Note: duplicate of ar-science-0088/0096/0373/0541.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0608",
+  "verdict": "fixed",
+  "question": "ما «البليمب» (Blimp)؟",
+  "options": [
+   "طائرة حربية",
+   "منطاد هوائي غير صلب",
+   "مدمرة بحرية",
+   "سفينة حربية"
+  ],
+  "answer": 1,
+  "explanation": "البليمب منطاد لا يملك هيكلًا داخليًا صلبًا ويحافظ على شكله بضغط الغاز داخله. ويُستخدم غالبًا في الإعلانات والتصوير الجوي.",
+  "changes": "Broken escaped quotes fixed; correct option made precise.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0609",
+  "verdict": "remove",
+  "question": "القواعد تؤدي إلى تآكل المعادن.",
+  "options": [
+   "خطأ",
+   "صحيح",
+   "دائمًا",
+   "أبدًا"
+  ],
+  "answer": 0,
+  "explanation": "بعض القواعد القوية تؤدي فعلًا إلى تآكل فلزات مثل الألمنيوم والزنك، وبعضها لا يؤثر في فلزات أخرى. فلا تصح الإجابة بصحيح أو خطأ على إطلاقها.",
+  "changes": "REMOVE (options padded only for format): marked 'false' is not accurate — strong bases do corrode some metals (Al, Zn); the statement is neither cleanly true nor false.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0610",
+  "verdict": "fixed",
+  "question": "من العالم الذي وضع نظرية التطور بالانتقاء الطبيعي؟",
+  "options": [
+   "لويس باستير",
+   "تشارلز داروين",
+   "أينشتاين",
+   "غريغور مندل"
+  ],
+  "answer": 1,
+  "explanation": "نشر تشارلز داروين نظريته في التطور بالانتقاء الطبيعي عام 1859م في كتاب أصل الأنواع. وتوصل ألفرد راسل والاس إلى فكرة مشابهة في الفترة نفسها.",
+  "changes": "Specified 'by natural selection'.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0611",
+  "verdict": "fixed",
+  "question": "ما أثقل عضو داخلي في جسم الإنسان؟",
+  "options": [
+   "الدماغ",
+   "الكبد",
+   "القلب",
+   "الرئتان"
+  ],
+  "answer": 1,
+  "explanation": "الكبد أثقل الأعضاء الداخلية إذ يزن نحو 1.5 كيلوغرام لدى البالغ. أما الجلد فهو أثقل أعضاء الجسم إذا احتُسب عضوًا.",
+  "changes": "Added 'internal' (skin is heavier overall); grammar الرئتين -> الرئتان.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0612",
+  "verdict": "ok",
+  "question": "كم يبلغ طول اليوم الواحد على كوكب المشتري؟",
+  "options": [
+   "24 ساعة",
+   "أقل من 10 ساعات بقليل",
+   "55 ساعة",
+   "أكثر من 12 ساعة بقليل"
+  ],
+  "answer": 1,
+  "explanation": "يدور المشتري حول نفسه في نحو 9 ساعات و56 دقيقة، فيومه أقصر أيام الكواكب. وتجعله هذه السرعة منبعجًا عند خط الاستواء.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0613",
+  "verdict": "fixed",
+  "question": "أي العبارات التالية صحيحة بشأن فيتامين C الموجود بكثرة في الحمضيات والتوت؟",
+  "options": [
+   "يمنع تساقط الشعر نهائيًا",
+   "يحافظ على صحة الأوعية الدموية",
+   "يغني عن النوم",
+   "يمنع الإصابة بنزلات البرد تمامًا"
+  ],
+  "answer": 1,
+  "explanation": "يحتاج الجسم إلى فيتامين C لتكوين الكولاجين الذي يقوي جدران الأوعية الدموية. ولذلك يسبب نقصه الشديد نزيف اللثة وسهولة ظهور الكدمات.",
+  "changes": "WRONG ANSWER fixed: 'all of these' included unproven claims (prevents hair loss, improves scalp circulation). Options rebuilt with one correct statement.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0614",
+  "verdict": "fixed",
+  "question": "ما اسم قطعة اللحم المتدلية من آخر سقف الفم في الحلق؟",
+  "options": [
+   "الغدة الدرقية",
+   "اللهاة",
+   "اللسان",
+   "اللوزة"
+  ],
+  "answer": 1,
+  "explanation": "اللهاة كتلة لحمية صغيرة تتدلى من مؤخرة الحنك الرخو، وتساعد على إغلاق ممر الأنف في أثناء البلع. كما تشارك في نطق بعض الأصوات.",
+  "changes": "Clarified 'hanging from the back of the palate' (tonsils are also at the back of the throat).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0615",
+  "verdict": "fixed",
+  "question": "ما متوسط معدل نمو شعر فروة رأس الإنسان؟",
+  "options": [
+   "100 ميكرومتر في اليوم",
+   "400 ميكرومتر في اليوم",
+   "800 ميكرومتر في اليوم",
+   "1 ملم في اليوم"
+  ],
+  "answer": 1,
+  "explanation": "ينمو شعر الرأس بمعدل يقارب 0.35 إلى 0.4 مليمتر يوميًا، أي نحو سنتيمتر واحد في الشهر. ويختلف المعدل بحسب العمر والوراثة والصحة.",
+  "changes": "Wording (hair grows, not follicles).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0616",
+  "verdict": "fixed",
+  "question": "ما هي أول مركبة فضائية قامت بدراسة كوكب عطارد؟",
+  "options": [
+   "مارينر 11",
+   "مارينر 10",
+   "مارينر 9",
+   "فوياجر 2"
+  ],
+  "answer": 1,
+  "explanation": "كانت مارينر 10 أول مركبة تزور عطارد، فقد مرت قربه ثلاث مرات بين عامي 1974م و1975م. وصورت نحو 45% من سطحه.",
+  "changes": "Spelling فوييجر -> فوياجر. Note: duplicate of ar-science-0302.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0617",
+  "verdict": "fixed",
+  "question": "ما المستوى الطبيعي لسكر الدم بعد ساعتين من الأكل لدى غير المصابين بالسكري؟",
+  "options": [
+   "أقل من 160 ملغم/ديسيلتر",
+   "أقل من 140 ملغم/ديسيلتر",
+   "أقل من 200 ملغم/ديسيلتر",
+   "أقل من 125 ملغم/ديسيلتر"
+  ],
+  "answer": 1,
+  "explanation": "يُعد سكر الدم طبيعيًا إذا كان أقل من 140 ملغم/ديسيلتر بعد ساعتين من الأكل. وتدل القيم بين 140 و199 على ضعف تحمل الجلوكوز.",
+  "changes": "Added '2 hours after eating' (defines the threshold); units unified.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0618",
+  "verdict": "fixed",
+  "question": "ماذا نسمي الجذور الحرة (Free radicals) في الكيمياء؟",
+  "options": [
+   "ذرات ليست جزءًا من أي جزيء",
+   "ذرات أو جزيئات تحتوي على إلكترون واحد غير مزدوج على الأقل",
+   "ذرات خالية من الإلكترونات",
+   "ذرات تطفو بحرية في الفضاء"
+  ],
+  "answer": 1,
+  "explanation": "الجذور الحرة ذرات أو جزيئات تحمل إلكترونًا غير مزدوج فتكون شديدة التفاعل. وقد تتلف خلايا الجسم، ولذلك يحتاج الجسم إلى مضادات الأكسدة.",
+  "changes": "Latin comma; options grammar; correct option completed ('atoms or molecules').",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0619",
+  "verdict": "fixed",
+  "question": "كم يبلغ عمر الكرة الأرضية تقريبًا؟",
+  "options": [
+   "3.5 مليار عام",
+   "4.54 مليار عام",
+   "5.2 مليار عام",
+   "10 مليارات عام"
+  ],
+  "answer": 1,
+  "explanation": "قدّر العلماء عمر الأرض بنحو 4.54 مليار سنة اعتمادًا على التأريخ الإشعاعي للنيازك وأقدم الصخور. والكون أقدم منها بكثير إذ يبلغ عمره نحو 13.8 مليار سنة.",
+  "changes": "Added 'about'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0620",
+  "verdict": "fixed",
+  "question": "ما هو الرقم الذري للذرة؟",
+  "options": [
+   "عدد نظائرها",
+   "عدد النيوترونات",
+   "كل ما سبق",
+   "عدد البروتونات"
+  ],
+  "answer": 3,
+  "explanation": "العدد الذري هو عدد البروتونات في نواة الذرة، وهو الذي يميز العنصر عن غيره. فكل ذرة تحتوي على ستة بروتونات هي ذرة كربون.",
+  "changes": "Option 'its electric charge' was arguably equal to Z (nuclear charge) — replaced with neutron count.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0621",
+  "verdict": "fixed",
+  "question": "ما اسم المادة الخضراء الملونة في النبات؟",
+  "options": [
+   "الكاروتين",
+   "الأنثوسيانين",
+   "اليخضور (الكلوروفيل)",
+   "الزانثوفيل"
+  ],
+  "answer": 2,
+  "explanation": "اليخضور أو الكلوروفيل صبغة خضراء في البلاستيدات الخضراء تمتص الضوء اللازم للبناء الضوئي. ويعكس اللون الأخضر فتبدو الأوراق خضراء.",
+  "changes": "Fake options ('اليخود', 'اليخوف') replaced with real plant pigments; question form fixed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0622",
+  "verdict": "fixed",
+  "question": "أي الأدوية التالية يُستخدم بجرعات منخفضة في علاج متلازمة الفيبروميالجيا؟",
+  "options": [
+   "بعض مضادات الاكتئاب مثل الأميتريبتيلين",
+   "المضادات الحيوية",
+   "الأنسولين",
+   "مضادات الفيروسات"
+  ],
+  "answer": 0,
+  "explanation": "تُستخدم بعض مضادات الاكتئاب بجرعات منخفضة لتخفيف الألم وتحسين النوم لدى مرضى الفيبروميالجيا. ويُضاف إليها العلاج بالتمارين والعلاج السلوكي.",
+  "changes": "True/false converted into a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0623",
+  "verdict": "fixed",
+  "question": "ما الاسم الذي يطلق على الجماعة الاجتماعية من النمل؟",
+  "options": [
+   "مستعمرة",
+   "قبيلة",
+   "عصبة",
+   "أسرة"
+  ],
+  "answer": 0,
+  "explanation": "يعيش النمل في مستعمرات تضم ملكة أو أكثر وعاملات وذكورًا، ولكل منها دور محدد. وقد تضم المستعمرة الواحدة ملايين النمل.",
+  "changes": "Hamza الأسم -> الاسم.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0624",
+  "verdict": "fixed",
+  "question": "ما نوع الصهارة الذي يرتبط عادةً بالثورانات البركانية الانفجارية العنيفة؟",
+  "options": [
+   "الصهارة اللزجة الغنية بالسيليكا والغازات",
+   "الصهارة السائلة الفقيرة بالسيليكا",
+   "الماء المغلي في الينابيع",
+   "الجليد الذائب فوق البركان"
+  ],
+  "answer": 0,
+  "explanation": "الصهارة اللزجة الغنية بالسيليكا تحبس الغازات وقد تسد فوهة البركان فيتراكم الضغط حتى ينفجر. أما الصهارة السائلة فتتدفق بهدوء كما في براكين هاواي.",
+  "changes": "WRONG ANSWER fixed: statement (cooler, quickly solidifying magma can plug the vent and lead to explosive eruptions) is essentially TRUE, but was marked false. Converted into a 4-option question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0625",
+  "verdict": "fixed",
+  "question": "ما الذي ينقل طفيلي الملاريا إلى الإنسان؟",
+  "options": [
+   "أنثى بعوضة الأنوفيلس",
+   "الهواء الملوث",
+   "نقص المياه",
+   "الغذاء الملوث"
+  ],
+  "answer": 0,
+  "explanation": "يسبب الملاريا طفيلي البلازموديوم الذي تنقله أنثى بعوضة الأنوفيلس عند لسعها للإنسان. ولذلك تُعد الناموسيات والمبيدات من أهم وسائل الوقاية.",
+  "changes": "Precision: the cause is the Plasmodium parasite; the mosquito transmits it — question reworded.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0626",
+  "verdict": "fixed",
+  "question": "من العالم الفرنسي الذي طوّر عام 1796م الفرضية السديمية لنشأة المجموعة الشمسية؟",
+  "options": [
+   "لابلاس",
+   "كوبرنيكوس",
+   "ابن الهيثم",
+   "غاليليو غاليلي"
+  ],
+  "answer": 0,
+  "explanation": "اقترح بيير سيمون لابلاس أن المجموعة الشمسية نشأت من سديم دوار من الغاز والغبار تقلص وبرد. وكان الفيلسوف كانط قد طرح فكرة مشابهة قبله.",
+  "changes": "'Theory of the motion of the solar system' was ambiguous (Copernicus also fits) — question made specific; joke option 'هارون الرشيد' replaced.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0627",
+  "verdict": "fixed",
+  "question": "أي خلايا الجسم التالية لا يُعوَّض معظمها إذا ماتت لدى البالغ؟",
+  "options": [
+   "الخلايا العصبية",
+   "خلايا الدم الحمراء",
+   "خلايا الجلد",
+   "خلايا بطانة الأمعاء"
+  ],
+  "answer": 0,
+  "explanation": "لا تنقسم معظم الخلايا العصبية في الدماغ بعد اكتمال نموه، فلا تُعوَّض بسهولة إذا ماتت. أما خلايا الجلد والدم وبطانة الأمعاء فتتجدد باستمرار.",
+  "changes": "'The only cells that never change' is inaccurate (some neurogenesis exists; stem cells and muscle cells were confusing options) — question reworded.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0628",
+  "verdict": "fixed",
+  "question": "ما أكبر أقمار كوكب نبتون؟",
+  "options": [
+   "ترايتون",
+   "تيتان",
+   "أوروبا",
+   "فوبوس"
+  ],
+  "answer": 0,
+  "explanation": "ترايتون أكبر أقمار نبتون ويدور عكس اتجاه دوران الكوكب، فيُرجح أنه جرم أسرته جاذبية نبتون. وعليه نوافير من غاز النيتروجين رصدتها فوياجر 2.",
+  "changes": "Moon count (13) is outdated (16 known since 2024) and keeps changing — question rewritten to a stable fact about Neptune's moons.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0629",
+  "verdict": "fixed",
+  "question": "أي الحيوانات البرية التالية معروف بإصابته بتسوس الأسنان بسبب إكثاره من العسل والثمار السكرية؟",
+  "options": [
+   "القوارض",
+   "الدببة",
+   "المدرع",
+   "النمور"
+  ],
+  "answer": 1,
+  "explanation": "تصاب الدببة البرية بتسوس الأسنان لأنها تتغذى كثيرًا على العسل والتوت والثمار الغنية بالسكر. وقد رصد الباحثون ذلك في دببة متنزهات أمريكا الشمالية.",
+  "changes": "Unverifiable claim 'only three groups' removed; question focused on bears. Medium: popular claim with limited sources.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0630",
+  "verdict": "fixed",
+  "question": "ما سبب ظهور السماء باللون الأزرق في النهار؟",
+  "options": [
+   "تشتت الضوء الأزرق بجزيئات الهواء",
+   "انكسار الضوء",
+   "انعكاس لون المحيطات",
+   "امتصاص الضوء الأحمر في الفضاء"
+  ],
+  "answer": 0,
+  "explanation": "تشتت جزيئات الهواء الأطوال الموجية القصيرة كالأزرق أكثر من غيرها، فيصل إلينا الضوء الأزرق من كل اتجاه. وتسمى هذه الظاهرة تشتت رايلي.",
+  "changes": "True/false ('refraction' — false) converted into a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0631",
+  "verdict": "ok",
+  "question": "ما اسم أطول عظمة في الجسم؟",
+  "options": [
+   "عظم الفخذ",
+   "عظم العضد",
+   "الرسغ",
+   "الظنبوب"
+  ],
+  "answer": 0,
+  "explanation": "عظم الفخذ أطول عظام الجسم وأقواها، ويبلغ طوله نحو ربع طول الإنسان. ويتحمل وزن الجسم في أثناء الوقوف والمشي.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0632",
+  "verdict": "fixed",
+  "question": "ما العبارة الصحيحة عن سبب المد والجزر في البحار والمحيطات؟",
+  "options": [
+   "يحدث بسبب جاذبية القمر والشمس معًا",
+   "يحدث بسبب جاذبية الشمس فقط",
+   "سببه الأشعة السينية لا الجاذبية",
+   "يحدث بسبب جاذبية القمر فقط"
+  ],
+  "answer": 0,
+  "explanation": "ينتج المد والجزر عن جاذبية القمر أساسًا وجاذبية الشمس بدرجة أقل. وعندما يصطف الجرمان مع الأرض يكون المد في أعلى مستوياته.",
+  "changes": "Long question shortened; options shortened and trailing dots removed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0633",
+  "verdict": "ok",
+  "question": "أي معدن هو أفضل موصل للكهرباء؟",
+  "options": [
+   "الألمنيوم",
+   "النحاس",
+   "الفضة",
+   "الذهب"
+  ],
+  "answer": 2,
+  "explanation": "الفضة أفضل الفلزات توصيلًا للكهرباء ويليها النحاس ثم الذهب. لكن النحاس أكثر استخدامًا في الأسلاك لأنه أرخص بكثير.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0634",
+  "verdict": "fixed",
+  "question": "ما لون البيض الذي يضعه دجاج الأروكانا التشيلي؟",
+  "options": [
+   "أبيض",
+   "أحمر",
+   "بني",
+   "أزرق"
+  ],
+  "answer": 3,
+  "explanation": "يضع دجاج الأروكانا بيضًا ذا قشرة زرقاء بسبب صبغة البيليفيردين التي تترسب في القشرة. ويعود أصل هذه السلالة إلى تشيلي.",
+  "changes": "Option 'ملوناً' (coloured) also fit the blue answer — replaced with red; breed name spelling.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0635",
+  "verdict": "fixed",
+  "question": "لدى أي فئة تشيع متلازمة الفيبروميالجيا أكثر؟",
+  "options": [
+   "النساء",
+   "الرجال",
+   "الرضع",
+   "لا فرق بين الفئات"
+  ],
+  "answer": 0,
+  "explanation": "تصيب الفيبروميالجيا النساء أكثر من الرجال بعدة أضعاف بحسب معظم الدراسات. وتظهر غالبًا في منتصف العمر.",
+  "changes": "True/false converted into a 4-option question; 'التهاب العضلات الليفي' wording dropped (not an inflammation).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0636",
+  "verdict": "fixed",
+  "question": "في أي عام أجرى الجراح توماس ستارزل في دنفر أول محاولة لزراعة كبد بشري؟",
+  "options": [
+   "عام 1980",
+   "عام 2000",
+   "عام 1963",
+   "عام 1995"
+  ],
+  "answer": 2,
+  "explanation": "أجرى ستارزل أول محاولة لزراعة الكبد عام 1963م لطفل في الثالثة من عمره لكنه توفي في أثناء العملية. ونجح ستارزل لاحقًا في أول زراعة كبد ناجحة عام 1967م.",
+  "changes": "Very long question (~45 words) shortened; Latin comma and double punctuation removed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0637",
+  "verdict": "fixed",
+  "question": "أي الثدييات التالية لا يملك أسنانًا؟",
+  "options": [
+   "آكل النمل العملاق",
+   "الأسد",
+   "الحصان",
+   "الإنسان"
+  ],
+  "answer": 0,
+  "explanation": "لا يملك آكل النمل العملاق أسنانًا، بل يلتقط النمل والنمل الأبيض بلسانه الطويل اللزج. ومن الثدييات الأخرى عديمة الأسنان البنغول والحيتان البالينية.",
+  "changes": "True/false ('every mammal has teeth' — false) converted into a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0638",
+  "verdict": "fixed",
+  "question": "ما مصدر الحرارة التي تسخن مياه الينابيع الحارة؟",
+  "options": [
+   "حرارة باطن الأرض",
+   "التسخين الشمسي",
+   "التفاعلات الكيميائية في الهواء",
+   "الاحتكاك بالرياح"
+  ],
+  "answer": 0,
+  "explanation": "تتسرب المياه الجوفية إلى أعماق الأرض فتسخن بحرارة الصخور الحارة أو الصهارة ثم تصعد إلى السطح. ولذلك تكثر الينابيع الحارة في المناطق البركانية.",
+  "changes": "Options 'hot rocks' and 'magma' were BOTH correct — merged into 'Earth's internal heat'; replaced nuclear energy option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0639",
+  "verdict": "fixed",
+  "question": "بأي معدن يُعد التين مصدرًا جيدًا؟",
+  "options": [
+   "البوتاسيوم",
+   "الصوديوم",
+   "اليود",
+   "الكلور"
+  ],
+  "answer": 0,
+  "explanation": "التين وخاصة المجفف مصدر جيد للبوتاسيوم الذي يساعد على تنظيم ضغط الدم، كما أنه غني بالكربوهيدرات والألياف. أما محتواه من الصوديوم فمنخفض جدًا.",
+  "changes": "True/false converted into a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0640",
+  "verdict": "fixed",
+  "question": "ما اسم أول مركبة فضائية زارت نبتون؟",
+  "options": [
+   "فوياجر 2",
+   "فوياجر 1",
+   "بايونير 10",
+   "بايونير 11"
+  ],
+  "answer": 0,
+  "explanation": "مرت المركبة فوياجر 2 بقرب نبتون في أغسطس 1989م وما زالت المركبة الوحيدة التي زارته. واكتشفت البقعة المظلمة العظيمة وعددًا من أقماره.",
+  "changes": "Spelling فوييجر -> فوياجر.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0641",
+  "verdict": "fixed",
+  "question": "أي الكواكب يُلقب بتوأم الأرض لتقاربهما في الحجم والكتلة؟",
+  "options": [
+   "الزهرة",
+   "المريخ",
+   "عطارد",
+   "المشتري"
+  ],
+  "answer": 0,
+  "explanation": "تُلقب الزهرة بتوأم الأرض أو شقيقتها لأن حجمها وكتلتها قريبان جدًا من حجم الأرض وكتلتها. لكن ظروف سطحها مختلفة تمامًا لشدة حرارتها وضغطها.",
+  "changes": "True/false converted into a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0642",
+  "verdict": "fixed",
+  "question": "ما الجزيء الذي يحمل المعلومات الوراثية ويُعد محور علم الأحياء الجزيئية؟",
+  "options": [
+   "الجلوكوز",
+   "الحمض النووي (DNA)",
+   "الكوليسترول",
+   "الكيراتين"
+  ],
+  "answer": 1,
+  "explanation": "يحمل الحمض النووي التعليمات الوراثية لبناء الكائن الحي وتشغيله. وكان اكتشاف بنيته الحلزونية المزدوجة عام 1953م نقطة انطلاق علم الأحياء الجزيئية.",
+  "changes": "'Invention' was wrong (DNA is a molecule); option 'chromosome' (contains DNA) replaced to avoid two answers.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0643",
+  "verdict": "fixed",
+  "question": "أي مما يلي يُستخدم في أقلام الرصاص؟",
+  "options": [
+   "الجرافيت",
+   "الزئبق",
+   "الفحم",
+   "الرصاص"
+  ],
+  "answer": 0,
+  "explanation": "يُصنع لب قلم الرصاص من الجرافيت الممزوج بالطين وليس من الرصاص. وقد بقي الاسم لأن الناس ظنوا قديمًا أن الجرافيت نوع من الرصاص.",
+  "changes": "Hamza اي -> أي.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0644",
+  "verdict": "ok",
+  "question": "ما هو اسم التغيير في الحالة من صلب إلى سائل؟",
+  "options": [
+   "تبخر",
+   "تحلل",
+   "تكثيف",
+   "انصهار"
+  ],
+  "answer": 3,
+  "explanation": "الانصهار هو تحول المادة من الحالة الصلبة إلى السائلة عند اكتسابها الحرارة. ولكل مادة نقية درجة انصهار ثابتة، فالجليد ينصهر عند صفر درجة مئوية.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0645",
+  "verdict": "remove",
+  "question": "كم عدد العضلات المستخدمة في جسم الانسان عند الكلام؟",
+  "options": [
+   "حوالي 30 عضلة",
+   "حوالي 20 عضلة",
+   "حوالي 44 عضلة",
+   "حوالي 60 عضلة"
+  ],
+  "answer": 2,
+  "explanation": "تختلف تقديرات عدد العضلات المستخدمة في الكلام كثيرًا بين المصادر، ويذكر بعضها نحو 100 عضلة. ولذلك لا يمكن اعتماد أي من الخيارات المعروضة.",
+  "changes": "REMOVE: no reliable figure (sources range widely, ~100 is often cited, not 44); cannot be verified.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0646",
+  "verdict": "ok",
+  "question": "البيض ذو قيمة غذائية عالية جدًا. أي من المواد التالية غير موجودة داخل البيضة؟",
+  "options": [
+   "الفوسفور",
+   "الكولين",
+   "الكلوروفيل",
+   "فيتامين د"
+  ],
+  "answer": 2,
+  "explanation": "الكلوروفيل صبغة خضراء خاصة بالنباتات فلا توجد في البيض. أما الفوسفور والكولين وفيتامين د فتوجد في صفار البيض.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0647",
+  "verdict": "fixed",
+  "question": "كم يومًا تستغرق الأرض لتدور حول الشمس دورة كاملة تقريبًا؟",
+  "options": [
+   "364 يومًا",
+   "360 يومًا",
+   "365 يومًا",
+   "366 يومًا"
+  ],
+  "answer": 2,
+  "explanation": "تكمل الأرض دورتها حول الشمس في نحو 365 يومًا وربع يوم. ولذلك يُضاف يوم كل أربع سنوات في السنة الكبيسة.",
+  "changes": "Grammar (يستغرق الأرض -> تستغرق الأرض); 'about' added.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0648",
+  "verdict": "fixed",
+  "question": "ما أشد الأسماك سمًّا بفضل أشواكها السامة؟",
+  "options": [
+   "السمكة الحجرية",
+   "سمكة السلمون",
+   "سمكة الهامور",
+   "سمكة القرش"
+  ],
+  "answer": 0,
+  "explanation": "تحقن السمكة الحجرية سمًا قويًا عبر أشواكها الظهرية وقد يكون قاتلًا للإنسان. وتتخفى في قاع البحر بين الصخور فيصعب تمييزها.",
+  "changes": "Unclear options ('السمك السناجبي', 'السمك الطفيلي') replaced. Note: duplicate of ar-science-0300.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0649",
+  "verdict": "fixed",
+  "question": "ما الحاسوب الذي صممه الألماني كونراد تسوزه عام 1941م ويُعد أول حاسوب قابل للبرمجة يعمل فعليًا؟",
+  "options": [
+   "Z3",
+   "Colossus",
+   "ENIAC",
+   "UNIVAC"
+  ],
+  "answer": 0,
+  "explanation": "أكمل كونراد تسوزه الحاسوب Z3 عام 1941م، وكان كهروميكانيكيًا قابلًا للبرمجة ويعمل بالنظام الثنائي. أما إنياك فكان أول حاسوب إلكتروني رقمي متعدد الأغراض عام 1945م.",
+  "changes": "'The first computer' is ambiguous (Colossus first electronic programmable, ENIAC first general-purpose electronic) — question made specific to the Z3.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0650",
+  "verdict": "fixed",
+  "question": "من العالم الحائز جائزة نوبل عام 1903م الذي اكتشف النشاط الإشعاعي عام 1896م؟",
+  "options": [
+   "هنري بيكريل",
+   "إليهو طومسون",
+   "نيلز بور",
+   "ويلهلم كونراد رونتجن"
+  ],
+  "answer": 0,
+  "explanation": "اكتشف هنري بيكريل النشاط الإشعاعي مصادفة عندما لاحظ أن أملاح اليورانيوم تؤثر في الألواح الفوتوغرافية. وسُميت وحدة النشاط الإشعاعي بيكريل تكريمًا له.",
+  "changes": "Statement turned into a question. Note: duplicate topic of ar-science-0557.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0651",
+  "verdict": "fixed",
+  "question": "أي أنواع المرايا تعطي دائمًا صورة أصغر من الجسم؟",
+  "options": [
+   "المرآة نصف الشفافة",
+   "المرآة المحدبة",
+   "المرآة المقعرة",
+   "المرآة المستوية"
+  ],
+  "answer": 1,
+  "explanation": "تعطي المرآة المحدبة دائمًا صورة معتدلة أصغر من الجسم، ولذلك تُستخدم في مرايا السيارات الجانبية لتوسيع مجال الرؤية. أما المقعرة فقد تعطي صورة مكبرة أو مصغرة بحسب موضع الجسم.",
+  "changes": "WRONG/AMBIGUOUS fixed: marked 'concave' gives a smaller image only in some positions; the convex mirror ALWAYS gives a smaller image. Nonsense option 'محدبة مقعرة' replaced.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0652",
+  "verdict": "fixed",
+  "question": "ما هو محيط الكرة الأرضية عند خط الاستواء؟",
+  "options": [
+   "نحو 30,000 كيلومتر",
+   "نحو 50,000 كيلومتر",
+   "نحو 40,075 كيلومترًا",
+   "نحو 12,700 كيلومتر"
+  ],
+  "answer": 2,
+  "explanation": "يبلغ محيط الأرض عند خط الاستواء نحو 40,075 كيلومترًا. وقد قدّره العالم الإغريقي إراتوستينس بدقة مدهشة قبل أكثر من ألفي عام.",
+  "changes": "Marked value 40,030 km is slightly off (equatorial ≈ 40,075 km) — corrected; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0653",
+  "verdict": "ok",
+  "question": "ما هو الغاز الأكثر وفرة في الغلاف الجوي للأرض؟",
+  "options": [
+   "أكسجين",
+   "هيدروجين",
+   "ثاني أكسيد الكربون",
+   "نيتروجين"
+  ],
+  "answer": 3,
+  "explanation": "النيتروجين أكثر الغازات وفرة في الغلاف الجوي للأرض بنسبة تقارب 78%. وهو غاز خامل نسبيًا لا يتفاعل بسهولة.",
+  "changes": "Note: duplicate of ar-science-0456.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0654",
+  "verdict": "fixed",
+  "question": "كم تبلغ مساحة سطح الأرض تقريبًا بالميل المربع؟",
+  "options": [
+   "196.9 مليون ميل مربع",
+   "150 مليون ميل مربع",
+   "250 مليون ميل مربع",
+   "100 مليون ميل مربع"
+  ],
+  "answer": 0,
+  "explanation": "تبلغ مساحة سطح الأرض نحو 196.9 مليون ميل مربع أي قرابة 510 ملايين كيلومتر مربع. وتغطي المحيطات نحو 71% من هذه المساحة.",
+  "changes": "Option '200 million' was too close to the true 196.9 million (approximately equal) — replaced with 100 million; grammar.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0655",
+  "verdict": "fixed",
+  "question": "ما أكبر كواكب المجموعة الشمسية الذي تضم سماؤه البقعة الحمراء العظيمة؟",
+  "options": [
+   "نبتون",
+   "المشتري",
+   "أورانوس",
+   "زحل"
+  ],
+  "answer": 1,
+  "explanation": "البقعة الحمراء العظيمة إعصار هائل في الغلاف الجوي للمشتري أكبر من الأرض نفسها. والمشتري أكبر الكواكب حجمًا وكتلة.",
+  "changes": "'Strongest storms' is ambiguous (Neptune has the fastest winds) — question made specific; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0656",
+  "verdict": "fixed",
+  "question": "ما الوحدة التي تُقاس بها سرعة السفن عادةً؟",
+  "options": [
+   "العقدة البحرية",
+   "المتر في الثانية",
+   "الكيلومتر في الساعة",
+   "الميل في الساعة"
+  ],
+  "answer": 0,
+  "explanation": "تُقاس سرعة السفن بالعقدة البحرية التي تساوي ميلًا بحريًا واحدًا في الساعة أي نحو 1.852 كيلومتر في الساعة. ويعود الاسم إلى حبل معقود كان البحارة يستخدمونه لقياس السرعة.",
+  "changes": "Grammar of question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0657",
+  "verdict": "ok",
+  "question": "ما الحشرة التي تنقل مرض حمى الضنك؟",
+  "options": [
+   "البراغيث",
+   "الذبابة",
+   "البعوض",
+   "السوس"
+  ],
+  "answer": 2,
+  "explanation": "ينتقل فيروس حمى الضنك إلى الإنسان عن طريق لسعات البعوض، وخاصة بعوضة الزاعجة المصرية. ولا يوجد له علاج خاص، فالوقاية بمكافحة البعوض هي الأهم.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0658",
+  "verdict": "fixed",
+  "question": "لماذا يُعتبر كوكب عطارد أسرع الكواكب دورانًا حول الشمس؟",
+  "options": [
+   "لأنه الأقرب إلى الشمس",
+   "لأنه يمتلك غلافًا جويًا",
+   "لأنه الأصغر حجمًا",
+   "لأنه الأكثر حرارة"
+  ],
+  "answer": 0,
+  "explanation": "يتحرك عطارد أسرع من بقية الكواكب لأنه الأقرب إلى الشمس حيث تكون جاذبيتها أقوى. فيكمل دورته في 88 يومًا فقط بسرعة تقارب 47 كيلومترًا في الثانية.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0659",
+  "verdict": "remove",
+  "question": "متى صدرت أول نشرة جوية عن الطقس؟",
+  "options": [
+   "عام 1878م",
+   "عام 1800م",
+   "عام 1900م",
+   "عام 1950م"
+  ],
+  "answer": 0,
+  "explanation": "تختلف المصادر في تحديد أول نشرة جوية، فبعضها يذكر نشرات بريطانية في ستينيات القرن التاسع عشر. ولذلك لا يمكن التحقق من التاريخ المذكور في الإجابة.",
+  "changes": "REMOVE: 'first weather report' is undefined and the marked year 1878 is not verifiable (e.g. FitzRoy's published forecasts date from 1861).",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0660",
+  "verdict": "fixed",
+  "question": "كم جينًا يُشفّر البروتينات في الحمض النووي البشري تقريبًا؟",
+  "options": [
+   "نحو 200,000",
+   "نحو 20,000",
+   "نحو 8,000",
+   "نحو 80,000"
+  ],
+  "answer": 1,
+  "explanation": "يحتوي الجينوم البشري على نحو 20 ألف جين مشفر للبروتينات وفق نتائج مشروع الجينوم البشري. وكان العلماء قبل المشروع يتوقعون عددًا أكبر بكثير.",
+  "changes": "WRONG ANSWER fixed: marked ~80,000 is an old pre-genome estimate; the human genome has ~20,000 protein-coding genes. Grammar.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0661",
+  "verdict": "ok",
+  "question": "من هو العالم الذي قام باختراع الديناميت للمرّة الأولى؟",
+  "options": [
+   "جاليليو",
+   "آينشتاين",
+   "نوبل",
+   "نيوتن"
+  ],
+  "answer": 2,
+  "explanation": "اخترع الكيميائي السويدي ألفريد نوبل الديناميت عام 1867م بمزج النتروغليسرين بمادة ماصة تجعله أكثر أمانًا. وأوصى بمعظم ثروته لتأسيس جوائز نوبل.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0662",
+  "verdict": "fixed",
+  "question": "من المهندس الأسكتلندي الذي طوّر المحرك البخاري تطويرًا كبيرًا في القرن الثامن عشر؟",
+  "options": [
+   "جيمس وات",
+   "إسحاق نيوتن",
+   "توماس إديسون",
+   "ألكسندر غراهام بيل"
+  ],
+  "answer": 0,
+  "explanation": "أضاف جيمس وات مكثفًا منفصلًا إلى المحرك البخاري فرفع كفاءته كثيرًا وأسهم في الثورة الصناعية. وقد سبقه توماس نيوكومن بمحرك بخاري عام 1712م.",
+  "changes": "James Watt did not invent the steam engine (Savery, Newcomen earlier) — question reworded.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0663",
+  "verdict": "fixed",
+  "question": "في عام 1952م أنشأ سلاح الجو الأمريكي مشروع الكتاب الأزرق لدراسة ماذا؟",
+  "options": [
+   "أنماط هجرة الحيوانات",
+   "مخلوقات أعماق البحار",
+   "الأجسام الطائرة المجهولة",
+   "تغير المناخ"
+  ],
+  "answer": 2,
+  "explanation": "درس مشروع الكتاب الأزرق بلاغات الأجسام الطائرة المجهولة بين عامي 1952م و1969م. وخلص إلى أنها لا تشكل تهديدًا ولم يجد دليلًا على أنها مركبات فضائية.",
+  "changes": "Answer 'aliens' corrected to UFO reports (the project studied UFO sightings and found no evidence of alien craft).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0664",
+  "verdict": "fixed",
+  "question": "ما هي العضلة الأسرع في جسم الإنسان؟",
+  "options": [
+   "عضلة الساق",
+   "عضلة القلب",
+   "عضلات العين",
+   "عضلة الفخذ"
+  ],
+  "answer": 2,
+  "explanation": "تُعد العضلات المحيطة بالعين والمحركة لها أسرع عضلات الجسم، فالرمشة تستغرق جزءًا صغيرًا من الثانية. وتنقبض هذه العضلات آلاف المرات يوميًا.",
+  "changes": "Option 'العين' -> 'عضلات العين'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0665",
+  "verdict": "fixed",
+  "question": "من أول امرأة صعدت إلى الفضاء؟",
+  "options": [
+   "سالي رايد",
+   "إيلين كولينز",
+   "كريستا ماكوليف",
+   "فالنتينا تيريشكوفا"
+  ],
+  "answer": 3,
+  "explanation": "صعدت السوفيتية فالنتينا تيريشكوفا إلى الفضاء عام 1963م. أما سالي رايد فكانت أول امرأة أمريكية في الفضاء عام 1983م.",
+  "changes": "'فتاة' -> 'امرأة'; fake name 'جانيت كاربنتر' replaced with Eileen Collins. Note: duplicate of ar-science-0249.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0666",
+  "verdict": "fixed",
+  "question": "ما المرض الذي سماه العرب قديمًا الداء الإفرنجي؟",
+  "options": [
+   "الزهري",
+   "التسمم الغذائي",
+   "السكري",
+   "الالتهاب الرئوي"
+  ],
+  "answer": 0,
+  "explanation": "سمى الأطباء العرب الزهري الداء الإفرنجي لأنه انتشر في المشرق قادمًا من أوروبا. وهو عدوى بكتيرية تُعالج اليوم بالبنسلين.",
+  "changes": "Wording; hamza الإلتهاب -> الالتهاب.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0667",
+  "verdict": "ok",
+  "question": "من العالم الذي اكتشف الميكروب المسبب لمرض السل الرئوي؟",
+  "options": [
+   "ألكسندر فليمنغ",
+   "روبرت كوخ",
+   "لويس باستور",
+   "إدوارد جينر"
+  ],
+  "answer": 1,
+  "explanation": "اكتشف الطبيب الألماني روبرت كوخ عام 1882م البكتيريا المسببة للسل. ونال جائزة نوبل في الطب عام 1905م على أبحاثه في هذا المرض.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0668",
+  "verdict": "fixed",
+  "question": "ما الآلة التي تُنسب إلى أرخميدس لرفع الماء؟",
+  "options": [
+   "لولب أرخميدس",
+   "المدفع",
+   "قدر الضغط",
+   "المحرك البخاري"
+  ],
+  "answer": 0,
+  "explanation": "لولب أرخميدس أنبوب حلزوني يدور فيرفع الماء من مستوى منخفض إلى مستوى أعلى. وما زال يُستخدم حتى اليوم في الري ومحطات معالجة المياه.",
+  "changes": "Original was ambiguous (Archimedes is also credited with catapults; 'pliers' likely referred to the 'Claw of Archimedes') — rewritten to the well-attested Archimedes' screw.",
+  "confidence": "high",
+  "sources": []
+ }
+]

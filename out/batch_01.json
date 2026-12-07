@@ -1,0 +1,2386 @@
+[
+ {
+  "id": "history-001",
+  "verdict": "ok",
+  "question": "في أي عام سقط جدار برلين؟",
+  "options": [
+   "1985",
+   "1987",
+   "1989",
+   "1991"
+  ],
+  "answer": 2,
+  "explanation": "سقط جدار برلين في 9 نوفمبر 1989 بعد أن فتحت ألمانيا الشرقية المعابر الحدودية. وقد مهّد سقوطه لإعادة توحيد ألمانيا في 3 أكتوبر 1990.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "history-002",
+  "verdict": "ok",
+  "question": "من أول إنسان مشى على سطح القمر؟",
+  "options": [
+   "باز ألدرين",
+   "يوري غاغارين",
+   "مايكل كولينز",
+   "نيل آرمسترونغ"
+  ],
+  "answer": 3,
+  "explanation": "كان نيل آرمسترونغ أول إنسان يمشي على سطح القمر في 20 يوليو 1969 ضمن مهمة أبولو 11. ولحق به باز ألدرين بعد دقائق، بينما بقي مايكل كولينز في المركبة المدارية.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "history-003",
+  "verdict": "ok",
+  "question": "أي حضارة بنت أهرامات الجيزة؟",
+  "options": [
+   "الرومان",
+   "المصريون القدماء",
+   "البابليون",
+   "الإغريق"
+  ],
+  "answer": 1,
+  "explanation": "شيّد المصريون القدماء أهرامات الجيزة في عصر الدولة القديمة قبل أكثر من 4,500 عام. ويُعد الهرم الأكبر منها الوحيد الباقي من عجائب الدنيا السبع القديمة.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "history-004",
+  "verdict": "ok",
+  "question": "في أي عام انتهت الحرب العالمية الثانية؟",
+  "options": [
+   "1939",
+   "1946",
+   "1945",
+   "1944"
+  ],
+  "answer": 2,
+  "explanation": "انتهت الحرب العالمية الثانية عام 1945 باستسلام ألمانيا في مايو ثم اليابان في سبتمبر. وكانت الحرب قد بدأت عام 1939 بغزو ألمانيا لبولندا.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "history-005",
+  "verdict": "ok",
+  "question": "أي مدينة أسسها الخليفة العباسي أبو جعفر المنصور عاصمةً له عام 762م؟",
+  "options": [
+   "القاهرة",
+   "بغداد",
+   "دمشق",
+   "قرطبة"
+  ],
+  "answer": 1,
+  "explanation": "بدأ أبو جعفر المنصور بناء بغداد عام 762م لتكون عاصمة للدولة العباسية، وسمّاها مدينة السلام. وقد صُممت على شكل دائري فعُرفت بالمدينة المدورة.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "history-006",
+  "verdict": "ok",
+  "question": "في أي عام قام اتحاد دولة الإمارات العربية المتحدة؟",
+  "options": [
+   "1974",
+   "1981",
+   "1971",
+   "1968"
+  ],
+  "answer": 2,
+  "explanation": "قام اتحاد دولة الإمارات العربية المتحدة في 2 ديسمبر 1971 بقيادة الشيخ زايد بن سلطان آل نهيان. وانضمت رأس الخيمة إلى الاتحاد في فبراير 1972 ليكتمل بسبع إمارات.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "history-007",
+  "verdict": "ok",
+  "question": "من قاد الحملة الإسبانية عام 1519 التي أصبحت أول رحلة تدور حول العالم؟",
+  "options": [
+   "كريستوفر كولومبوس",
+   "جيمس كوك",
+   "فاسكو دا غاما",
+   "فرديناند ماجلان"
+  ],
+  "answer": 3,
+  "explanation": "قاد فرديناند ماجلان الحملة الإسبانية التي انطلقت عام 1519، لكنه قُتل في الفلبين عام 1521. وأكمل خوان سيباستيان إلكانو الرحلة وعاد إلى إسبانيا عام 1522.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "history-008",
+  "verdict": "ok",
+  "question": "من اخترع آلة الطباعة بالحروف المتحركة في أوروبا نحو عام 1440؟",
+  "options": [
+   "إسحاق نيوتن",
+   "يوهانس غوتنبرغ",
+   "غاليليو غاليلي",
+   "ليوناردو دا فينشي"
+  ],
+  "answer": 1,
+  "explanation": "طوّر يوهانس غوتنبرغ في ألمانيا الطباعة بالحروف المعدنية المتحركة نحو عام 1440. ويُعد «إنجيل غوتنبرغ» أشهر ما طُبع بآلته، وقد أسهم اختراعه في نشر المعرفة في أوروبا.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "history-009",
+  "verdict": "ok",
+  "question": "أي دولة فتحت القسطنطينية عام 1453؟",
+  "options": [
+   "دولة المماليك",
+   "الدولة الصفوية",
+   "الدولة العثمانية",
+   "الإمبراطورية المغولية"
+  ],
+  "answer": 2,
+  "explanation": "فتحت الدولة العثمانية القسطنطينية عام 1453 بقيادة السلطان محمد الثاني الملقب بالفاتح. وأصبحت المدينة عاصمة للدولة العثمانية، وعُرفت لاحقًا باسم إسطنبول.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "history-010",
+  "verdict": "ok",
+  "question": "في أي عام غرقت السفينة تيتانيك؟",
+  "options": [
+   "1905",
+   "1921",
+   "1915",
+   "1912"
+  ],
+  "answer": 3,
+  "explanation": "غرقت السفينة تيتانيك في 15 أبريل 1912 بعد اصطدامها بجبل جليدي في رحلتها الأولى. وكانت متجهة من ساوثهامبتون إلى نيويورك، ولقي أكثر من 1,500 شخص حتفهم.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "science-011",
+  "verdict": "ok",
+  "question": "ما الرمز الكيميائي للذهب؟",
+  "options": [
+   "Go",
+   "Au",
+   "Ag",
+   "Gd"
+  ],
+  "answer": 1,
+  "explanation": "رمز الذهب الكيميائي Au مأخوذ من اسمه اللاتيني Aurum. أما الرمز Ag فهو رمز الفضة، والرمز Gd رمز عنصر الغادولينيوم.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "science-012",
+  "verdict": "ok",
+  "question": "ما أقرب كوكب إلى الشمس؟",
+  "options": [
+   "الأرض",
+   "الزهرة",
+   "المريخ",
+   "عطارد"
+  ],
+  "answer": 3,
+  "explanation": "عطارد هو أقرب كواكب المجموعة الشمسية إلى الشمس. وهو أيضًا أصغر كواكب المجموعة، ويكمل دورته حول الشمس في نحو 88 يومًا.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "science-013",
+  "verdict": "ok",
+  "question": "كم عدد عظام جسم الإنسان البالغ؟",
+  "options": [
+   "256",
+   "216",
+   "206",
+   "186"
+  ],
+  "answer": 2,
+  "explanation": "يحتوي هيكل الإنسان البالغ عادةً على 206 عظمات. ويولد الطفل بعدد أكبر من العظام يلتحم بعضها ببعض مع النمو.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "science-014",
+  "verdict": "ok",
+  "question": "ما الغاز الذي تمتصه النباتات لتقوم بعملية البناء الضوئي؟",
+  "options": [
+   "الأكسجين",
+   "الهيدروجين",
+   "ثاني أكسيد الكربون",
+   "النيتروجين"
+  ],
+  "answer": 2,
+  "explanation": "تمتص النباتات غاز ثاني أكسيد الكربون والماء، وتستخدم طاقة ضوء الشمس لصنع السكر في عملية البناء الضوئي. ويُطلق غاز الأكسجين ناتجًا ثانويًا لهذه العملية.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "science-015",
+  "verdict": "ok",
+  "question": "ما أكبر كواكب المجموعة الشمسية؟",
+  "options": [
+   "زحل",
+   "الأرض",
+   "نبتون",
+   "المشتري"
+  ],
+  "answer": 3,
+  "explanation": "المشتري أكبر كواكب المجموعة الشمسية حجمًا وكتلة. وتزيد كتلته على ضعفي كتلة بقية الكواكب مجتمعة.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "science-016",
+  "verdict": "ok",
+  "question": "عند أي درجة حرارة يغلي الماء عند مستوى سطح البحر؟",
+  "options": [
+   "100 درجة مئوية",
+   "90 درجة مئوية",
+   "110 درجات مئوية",
+   "120 درجة مئوية"
+  ],
+  "answer": 0,
+  "explanation": "يغلي الماء النقي عند 100 درجة مئوية تحت الضغط الجوي العادي عند مستوى سطح البحر. وتنخفض درجة غليانه في المرتفعات بسبب انخفاض الضغط الجوي.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "science-017",
+  "verdict": "ok",
+  "question": "أي عضو يضخ الدم إلى جميع أنحاء الجسم؟",
+  "options": [
+   "القلب",
+   "الكليتان",
+   "الكبد",
+   "الرئتان"
+  ],
+  "answer": 0,
+  "explanation": "القلب عضلة مجوفة تضخ الدم عبر الأوعية الدموية إلى جميع أنحاء الجسم. وهو يوصل الأكسجين والغذاء إلى الخلايا، وينبض لدى البالغ في الراحة بين 60 و100 مرة في الدقيقة.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "science-018",
+  "verdict": "ok",
+  "question": "ما أصلب مادة طبيعية معروفة؟",
+  "options": [
+   "الكوارتز",
+   "الألماس",
+   "الذهب",
+   "الحديد"
+  ],
+  "answer": 1,
+  "explanation": "الألماس أصلب مادة طبيعية معروفة، ويحتل الدرجة 10 على مقياس موس للصلابة. ويتكون من ذرات كربون مترابطة بقوة في شبكة بلورية.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "science-019",
+  "verdict": "ok",
+  "question": "كم يستغرق ضوء الشمس تقريبًا للوصول إلى الأرض؟",
+  "options": [
+   "نحو يوم",
+   "نحو 8 دقائق",
+   "نحو ساعة",
+   "نحو 8 ثوانٍ"
+  ],
+  "answer": 1,
+  "explanation": "يستغرق ضوء الشمس نحو 8 دقائق و20 ثانية ليصل إلى الأرض. ويقطع في ذلك مسافة تقارب 150 مليون كيلومتر بسرعة تقارب 300 ألف كيلومتر في الثانية.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "science-020",
+  "verdict": "ok",
+  "question": "ما الغاز الأكثر وفرة في الغلاف الجوي للأرض؟",
+  "options": [
+   "الأرجون",
+   "الأكسجين",
+   "ثاني أكسيد الكربون",
+   "النيتروجين"
+  ],
+  "answer": 3,
+  "explanation": "يشكّل النيتروجين نحو 78% من حجم الغلاف الجوي للأرض، فهو أكثر غازاته وفرة. ويليه الأكسجين بنحو 21%، ثم الأرجون بنحو 1%.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "sports-021",
+  "verdict": "ok",
+  "question": "كم لاعبًا لكل فريق داخل الملعب في كرة القدم؟",
+  "options": [
+   "11",
+   "9",
+   "10",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "يلعب كل فريق في كرة القدم بأحد عشر لاعبًا داخل الملعب، من بينهم حارس المرمى. ولا تبدأ المباراة إذا قلّ عدد لاعبي أي فريق عن سبعة.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "sports-022",
+  "verdict": "ok",
+  "question": "أي منتخب فاز بكأس العالم لكرة القدم 2022 في قطر؟",
+  "options": [
+   "فرنسا",
+   "الأرجنتين",
+   "كرواتيا",
+   "البرازيل"
+  ],
+  "answer": 1,
+  "explanation": "فازت الأرجنتين بكأس العالم 2022 في قطر بعد تغلبها على فرنسا بركلات الترجيح إثر التعادل 3-3 في النهائي. وكان ذلك لقبها الثالث بعد عامي 1978 و1986.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "sports-023",
+  "verdict": "ok",
+  "question": "كل كم سنة تُقام دورة الألعاب الأولمبية الصيفية عادةً؟",
+  "options": [
+   "كل 5 سنوات",
+   "كل سنتين",
+   "كل 3 سنوات",
+   "كل 4 سنوات"
+  ],
+  "answer": 3,
+  "explanation": "تُقام دورة الألعاب الأولمبية الصيفية عادةً كل أربع سنوات. وقد أُجّلت دورة طوكيو 2020 إلى عام 2021 بسبب جائحة كورونا.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "sports-024",
+  "verdict": "ok",
+  "question": "في أي رياضة يُستخدم مصطلح «سلام دانك»؟",
+  "options": [
+   "التنس",
+   "كرة السلة",
+   "كرة اليد",
+   "الكرة الطائرة"
+  ],
+  "answer": 1,
+  "explanation": "السلام دانك مصطلح في كرة السلة يعني إدخال الكرة في السلة بقوة من الأعلى باليد. وهو من أكثر الحركات إثارة للجماهير، وتُقام له مسابقات خاصة.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "sports-025",
+  "verdict": "ok",
+  "question": "كم عدد الحلقات في العلم الأولمبي؟",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "يضم العلم الأولمبي خمس حلقات متشابكة بالألوان الأزرق والأصفر والأسود والأخضر والأحمر. وترمز الحلقات إلى اتحاد القارات الخمس المأهولة والتقاء رياضيي العالم.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "sports-026",
+  "verdict": "ok",
+  "question": "على أي نوع من الأرضيات تُقام بطولة ويمبلدون للتنس؟",
+  "options": [
+   "السجاد",
+   "الطين",
+   "الأرضية الصلبة",
+   "العشب"
+  ],
+  "answer": 3,
+  "explanation": "تُقام بطولة ويمبلدون في لندن على الملاعب العشبية، وهي البطولة الكبرى الوحيدة التي تُلعب على العشب. وتُعد أقدم بطولات التنس في العالم، إذ انطلقت عام 1877.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "sports-027",
+  "verdict": "ok",
+  "question": "أي دولة استضافت أول كأس عالم لكرة القدم عام 1930؟",
+  "options": [
+   "الأوروغواي",
+   "البرازيل",
+   "الأرجنتين",
+   "إيطاليا"
+  ],
+  "answer": 0,
+  "explanation": "استضافت الأوروغواي أول بطولة لكأس العالم لكرة القدم عام 1930. وفازت باللقب بعد تغلبها على الأرجنتين 4-2 في المباراة النهائية.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "sports-028",
+  "verdict": "ok",
+  "question": "كم تبلغ مسافة سباق الماراثون؟",
+  "options": [
+   "42.195 كم",
+   "21.1 كم",
+   "30 كم",
+   "50 كم"
+  ],
+  "answer": 0,
+  "explanation": "تبلغ المسافة الرسمية لسباق الماراثون 42.195 كيلومترًا. أما مسافة 21.1 كيلومترًا تقريبًا فهي مسافة سباق نصف الماراثون.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "sports-029",
+  "verdict": "ok",
+  "question": "كم نقطة تُحتسب للرمية الناجحة من خارج القوس في كرة السلة؟",
+  "options": [
+   "4 نقاط",
+   "نقطتان",
+   "نقطة واحدة",
+   "3 نقاط"
+  ],
+  "answer": 3,
+  "explanation": "تُحتسب الرمية الناجحة من خارج قوس الثلاث نقاط في كرة السلة بثلاث نقاط. أما الرمية الناجحة من داخل القوس فتُحتسب بنقطتين، والرمية الحرة بنقطة واحدة.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "sports-030",
+  "verdict": "ok",
+  "question": "في أي رياضة تُستخدم الريشة؟",
+  "options": [
+   "الإسكواش",
+   "الريشة الطائرة",
+   "تنس الطاولة",
+   "التنس"
+  ],
+  "answer": 1,
+  "explanation": "تُستخدم الريشة في رياضة الريشة الطائرة المعروفة باسم البادمنتون بدلًا من الكرة. ويتبادل اللاعبون ضربها بالمضارب فوق شبكة دون أن تلمس الأرض.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "general-031",
+  "verdict": "ok",
+  "question": "ما عاصمة اليابان؟",
+  "options": [
+   "سيول",
+   "كيوتو",
+   "أوساكا",
+   "طوكيو"
+  ],
+  "answer": 3,
+  "explanation": "طوكيو هي عاصمة اليابان وأكبر مدنها. وكانت كيوتو عاصمة البلاد قرونًا طويلة قبل انتقال العاصمة إلى طوكيو في القرن التاسع عشر.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "general-032",
+  "verdict": "ok",
+  "question": "ما أكبر محيطات العالم؟",
+  "options": [
+   "المحيط الهادئ",
+   "المحيط الهندي",
+   "المحيط الأطلسي",
+   "المحيط المتجمد الشمالي"
+  ],
+  "answer": 0,
+  "explanation": "المحيط الهادئ أكبر محيطات العالم وأعمقها، ويغطي نحو ثلث سطح الأرض. ويقع فيه خندق ماريانا الذي يضم أعمق نقطة معروفة في المحيطات.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "general-033",
+  "verdict": "ok",
+  "question": "ما أطول نهر في قارة أفريقيا؟",
+  "options": [
+   "الزمبيزي",
+   "الكونغو",
+   "النيل",
+   "النيجر"
+  ],
+  "answer": 2,
+  "explanation": "نهر النيل أطول أنهار قارة أفريقيا، إذ يزيد طوله على 6,600 كيلومتر. ويجري شمالًا عبر عدة دول ليصب في البحر الأبيض المتوسط.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "general-034",
+  "verdict": "fixed",
+  "question": "ما أطول مبنى في العالم حتى عام 2026؟",
+  "options": [
+   "برج شنغهاي",
+   "أبراج البيت",
+   "برج خليفة",
+   "تايبيه 101"
+  ],
+  "answer": 2,
+  "explanation": "برج خليفة في دبي أطول مبنى في العالم منذ افتتاحه عام 2010، ويبلغ ارتفاعه 828 مترًا. ويليه في الارتفاع برج ميرديكا 118 في كوالالمبور.",
+  "changes": "Added «حتى عام 2026» (time-dependent fact; Burj Khalifa still tallest, Jeddah Tower unfinished). Explanation rewritten.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "general-035",
+  "verdict": "ok",
+  "question": "ما عملة دولة الإمارات العربية المتحدة؟",
+  "options": [
+   "الريال",
+   "الدينار",
+   "الدرهم",
+   "الجنيه"
+  ],
+  "answer": 2,
+  "explanation": "الدرهم هو العملة الرسمية لدولة الإمارات العربية المتحدة منذ عام 1973. ويصدره مصرف الإمارات العربية المتحدة المركزي، وينقسم إلى 100 فلس.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "general-036",
+  "verdict": "ok",
+  "question": "كم يومًا في السنة الكبيسة؟",
+  "options": [
+   "365",
+   "360",
+   "366",
+   "364"
+  ],
+  "answer": 2,
+  "explanation": "السنة الكبيسة 366 يومًا بإضافة يوم 29 فبراير إلى التقويم الميلادي. وتتكرر غالبًا كل أربع سنوات لتعويض الفرق بين السنة التقويمية والسنة الشمسية.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "general-037",
+  "verdict": "ok",
+  "question": "ما أكبر صحراء حارة في العالم؟",
+  "options": [
+   "الصحراء الكبرى",
+   "صحراء غوبي",
+   "صحراء الربع الخالي",
+   "صحراء كالاهاري"
+  ],
+  "answer": 0,
+  "explanation": "الصحراء الكبرى في شمال أفريقيا أكبر صحراء حارة في العالم، وتزيد مساحتها على 9 ملايين كيلومتر مربع. أما القارة القطبية الجنوبية فهي أكبر صحراء باردة في العالم.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "general-038",
+  "verdict": "ok",
+  "question": "ما أصغر دولة في العالم من حيث المساحة؟",
+  "options": [
+   "سان مارينو",
+   "موناكو",
+   "ليختنشتاين",
+   "الفاتيكان"
+  ],
+  "answer": 3,
+  "explanation": "الفاتيكان أصغر دولة في العالم مساحةً، إذ تقل مساحتها عن نصف كيلومتر مربع. وتقع داخل مدينة روما، وهي مقر البابا ورئاسة الكنيسة الكاثوليكية.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "general-039",
+  "verdict": "ok",
+  "question": "من رسم لوحة الموناليزا؟",
+  "options": [
+   "ليوناردو دا فينشي",
+   "مايكل أنجلو",
+   "رافائيل",
+   "بابلو بيكاسو"
+  ],
+  "answer": 0,
+  "explanation": "رسم الفنان الإيطالي ليوناردو دا فينشي لوحة الموناليزا في أوائل القرن السادس عشر. وهي معروضة في متحف اللوفر بباريس، وتُعد من أشهر اللوحات في العالم.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "general-040",
+  "verdict": "ok",
+  "question": "ما عاصمة أستراليا؟",
+  "options": [
+   "كانبرا",
+   "ملبورن",
+   "بيرث",
+   "سيدني"
+  ],
+  "answer": 0,
+  "explanation": "كانبرا هي عاصمة أستراليا، وقد اختيرت حلًا وسطًا بين سيدني وملبورن. وتُعد سيدني أكبر مدن أستراليا من حيث عدد السكان.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0001",
+  "verdict": "fixed",
+  "question": "في أي عاصمة عربية تقع ساحة «السبع بحرات»؟",
+  "options": [
+   "تونس",
+   "دمشق",
+   "بغداد",
+   "القاهرة"
+  ],
+  "answer": 1,
+  "explanation": "تقع ساحة السبع بحرات في وسط دمشق، وتحيط بها مبانٍ رسمية مهمة منها مصرف سورية المركزي. وقد أُنشئت أيام الانتداب الفرنسي عام 1925، ثم أُعيدت تسميتها بعد الاستقلال.",
+  "changes": "Rewrote question: the claim that a 'Moroccan detachment (التجريدة المغربية)' monument stands at the square could not be verified, so the question now asks only where the square is. Added explanation.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sabaa_Bahrat_Square_(Damascus)"
+  ]
+ },
+ {
+  "id": "ar-history-0002",
+  "verdict": "fixed",
+  "question": "أي ملك إنجليزي أُعدم في 30 يناير 1649 خلال الحرب الأهلية الإنجليزية؟",
+  "options": [
+   "هنري الثامن",
+   "تشارلز الأول",
+   "إدوارد الثالث",
+   "ريتشارد الثاني"
+  ],
+  "answer": 1,
+  "explanation": "أُعدم الملك تشارلز الأول في لندن يوم 30 يناير 1649 بعد هزيمته في الحرب الأهلية الإنجليزية. ويُروى أنه ارتدى قميصين يوم إعدامه كي لا يرتجف من البرد فيظن الناس أنه خائف.",
+  "changes": "Shortened over-long question (Latin comma, run-on text); details moved to explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0003",
+  "verdict": "fixed",
+  "question": "من هي الفتاة الفلاحة التي قادت الجيش الفرنسي في أورليان خلال حرب المائة عام؟",
+  "options": [
+   "ماريا تيريزا",
+   "جان دارك",
+   "إليزابيث الأولى",
+   "إليزابيث الثانية"
+  ],
+  "answer": 1,
+  "explanation": "جان دارك فتاة فرنسية ريفية قادت القوات الفرنسية إلى فك حصار أورليان عام 1429 خلال حرب المائة عام. وقد أسرها خصومها وأُحرقت عام 1431، ثم أعلنتها الكنيسة الكاثوليكية قديسة عام 1920.",
+  "changes": "Correct option spelled in standard Arabic form «جان دارك».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0004",
+  "verdict": "fixed",
+  "question": "ما المدينة التي اتخذها أحمد شاه دراني أول عاصمة لأفغانستان قبل نقلها إلى كابل؟",
+  "options": [
+   "باميان",
+   "قندهار",
+   "كابول",
+   "هرات"
+  ],
+  "answer": 1,
+  "explanation": "اتخذ أحمد شاه دراني مؤسس الدولة الأفغانية الحديثة مدينة قندهار عاصمة له عام 1747. ثم نقل ابنه تيمور شاه العاصمة إلى كابل في سبعينيات القرن الثامن عشر.",
+  "changes": "'Ancient capital of Afghanistan' was ambiguous (Kabul, Herat etc.); question made specific to the Durrani capital.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0005",
+  "verdict": "fixed",
+  "question": "ما الجزيرة التي أُعلن ضمها إلى إنجلترا عام 1583 فعُدّت أول مستعمراتها فيما وراء البحار؟",
+  "options": [
+   "رودس",
+   "أيسلندا",
+   "نيوفاوندلاند",
+   "غرينلاند"
+  ],
+  "answer": 2,
+  "explanation": "أعلن السير همفري غيلبرت ضم جزيرة نيوفاوندلاند إلى التاج الإنجليزي عام 1583، فعُدّت أول مستعمرة إنجليزية فيما وراء البحار. وأصبحت الجزيرة جزءًا من كندا عام 1949.",
+  "changes": "Statement turned into a question with the 1583 date for precision; «الأرض الخضراء» replaced by the standard name «غرينلاند».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0006",
+  "verdict": "ok",
+  "question": "من كان الفرعون المصري الذي بنى الهرم الأكبر؟",
+  "options": [
+   "خوفو",
+   "توت عنخ آمون",
+   "رمسيس الثاني",
+   "أخناتون"
+  ],
+  "answer": 0,
+  "explanation": "بنى الفرعون خوفو من الأسرة الرابعة الهرم الأكبر في الجيزة نحو القرن السادس والعشرين قبل الميلاد. وهو أكبر أهرامات مصر، والوحيد الباقي من عجائب الدنيا السبع القديمة.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0007",
+  "verdict": "ok",
+  "question": "متى وقعت حادثة سقوط جدار برلين؟",
+  "options": [
+   "في عام 1987",
+   "في عام 1989",
+   "في عام 1990",
+   "في عام 1991"
+  ],
+  "answer": 1,
+  "explanation": "سقط جدار برلين في 9 نوفمبر 1989 بعد أن فتحت ألمانيا الشرقية المعابر نحو برلين الغربية. وكان الجدار قد بُني عام 1961 ليفصل شطري المدينة.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0008",
+  "verdict": "fixed",
+  "question": "ما المملكة اليمنية القديمة التي عاصرت مملكتي معين وسبأ، وكانت عاصمتها مدينة تمنع؟",
+  "options": [
+   "بابل",
+   "عدن",
+   "قريش",
+   "قتبان"
+  ],
+  "answer": 3,
+  "explanation": "قتبان مملكة يمنية قديمة عاصرت مملكتي معين وسبأ، واتخذت مدينة تمنع في وادي بيحان عاصمة لها. وقد اشتهرت بتجارة البخور واللبان.",
+  "changes": "Shortened run-on question and removed Latin comma.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0009",
+  "verdict": "fixed",
+  "question": "ماذا ألغى الدستور الجزائري الجديد في عام 1989؟",
+  "options": [
+   "الاستقلال",
+   "مبدأ دولة الحزب الواحد",
+   "الرأسمالية",
+   "النظام الجمهوري"
+  ],
+  "answer": 1,
+  "explanation": "أقرّ الدستور الجزائري الصادر عام 1989 التعددية الحزبية، فألغى مبدأ دولة الحزب الواحد. وكانت جبهة التحرير الوطني قبل ذلك الحزب الوحيد المسموح به منذ الاستقلال.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0010",
+  "verdict": "fixed",
+  "question": "من هو آخر حاكم للدولة السعودية الأولى؟",
+  "options": [
+   "الإمام عبد الرحمن بن فيصل",
+   "الإمام عبد الله بن سعود",
+   "الإمام سعود بن عبد العزيز",
+   "الإمام تركي بن عبد الله"
+  ],
+  "answer": 1,
+  "explanation": "الإمام عبد الله بن سعود آخر حكام الدولة السعودية الأولى، وقد سقطت الدرعية في عهده عام 1818 على يد إبراهيم باشا. أما الإمام تركي بن عبد الله فهو مؤسس الدولة السعودية الثانية.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0011",
+  "verdict": "fixed",
+  "question": "في أي عام احتلت فرنسا الجزائر؟",
+  "options": [
+   "1939",
+   "1962",
+   "1830",
+   "1798"
+  ],
+  "answer": 2,
+  "explanation": "بدأ الاحتلال الفرنسي للجزائر عام 1830 بإنزال القوات الفرنسية قرب مدينة الجزائر. واستمر الاحتلال حتى نالت الجزائر استقلالها عام 1962.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0012",
+  "verdict": "fixed",
+  "question": "من أول أمير ولّاه النبي ﷺ على مكة بعد فتحها؟",
+  "options": [
+   "أبو سفيان بن حرب",
+   "عتاب بن أسيد رضي الله عنه",
+   "عبد الله بن أبي زيد",
+   "أسامة بن زيد"
+  ],
+  "answer": 1,
+  "explanation": "ولّى النبي ﷺ عتّاب بن أسيد على مكة بعد فتحها سنة 8 للهجرة وهو شاب. وظل واليًا عليها حتى وفاته في عهد أبي بكر الصديق رضي الله عنه.",
+  "changes": "Question made specific ('first emir of Mecca' was ambiguous); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0013",
+  "verdict": "ok",
+  "question": "في عهد أي من رؤساء فرنسا نال الجزائريون استقلالهم؟",
+  "options": [
+   "فرانسوا هولاند",
+   "شارل ديغول",
+   "جاك شيراك",
+   "نابليون بونابرت"
+  ],
+  "answer": 1,
+  "explanation": "نالت الجزائر استقلالها عام 1962 في عهد الرئيس الفرنسي شارل ديغول بعد اتفاقيات إيفيان. وجاء الاستقلال إثر حرب تحرير بدأت عام 1954 واستفتاء شعبي.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0014",
+  "verdict": "fixed",
+  "question": "ما اسم المكتبة الشهيرة التي أسسها هارون الرشيد في بغداد؟",
+  "options": [
+   "مكتبة هارون",
+   "المكتبة الكبرى",
+   "دار الكتب",
+   "بيت الحكمة"
+  ],
+  "answer": 3,
+  "explanation": "بيت الحكمة مكتبة ومركز علمي ارتبط تأسيسه في بغداد بالخليفة هارون الرشيد. وقد ازدهر في عهد ابنه المأمون، وصار مركزًا كبيرًا للترجمة والتأليف.",
+  "changes": "Removed space before «؟»; minor wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0015",
+  "verdict": "fixed",
+  "question": "أي حرب أسهمت في توقف بناء نصب واشنطن التذكاري في واشنطن العاصمة؟",
+  "options": [
+   "الحرب الأهلية الأمريكية",
+   "حرب 1812",
+   "حرب الخليج",
+   "الحرب العالمية الثانية"
+  ],
+  "answer": 0,
+  "explanation": "توقف بناء نصب واشنطن عام 1854 بسبب نقص التمويل، ثم زادت الحرب الأهلية الأمريكية من تأخيره. واستؤنف البناء عام 1879 واكتمل عام 1884.",
+  "changes": "Question softened (halt began 1854 due to funds; Civil War prolonged it); fixed option wording «حرب العالم الثاني».",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Washington_Monument"
+  ]
+ },
+ {
+  "id": "ar-history-0016",
+  "verdict": "fixed",
+  "question": "أي شعب يُنسب إليه أول استخراج للسكر المتبلور من قصب السكر؟",
+  "options": [
+   "الصينيون",
+   "العرب",
+   "اليونانيون",
+   "الهنود"
+  ],
+  "answer": 3,
+  "explanation": "يُنسب إلى الهنود القدماء أول استخراج للسكر المتبلور من عصير قصب السكر. ومنهم انتقلت صناعة السكر إلى الفرس ثم العرب الذين نشروها في حوض البحر المتوسط.",
+  "changes": "'First people to know sugarcane' is inaccurate (sugarcane was domesticated in New Guinea); rephrased to crystallized sugar, which was first produced in India.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0017",
+  "verdict": "fixed",
+  "question": "من الدكتاتور الذي حكم إسبانيا حتى وفاته عام 1975؟",
+  "options": [
+   "إينيريكي لوبيز",
+   "فرانسيسكو فرانكو",
+   "جوزيه أوريا",
+   "خوان كارلوس الأول"
+  ],
+  "answer": 1,
+  "explanation": "حكم الجنرال فرانسيسكو فرانكو إسبانيا حكمًا دكتاتوريًا منذ نهاية الحرب الأهلية عام 1939 حتى وفاته عام 1975. وبعد وفاته تولى خوان كارلوس الأول العرش وبدأ التحول الديمقراطي.",
+  "changes": "Rephrased awkward question; fixed spacing and spelling «أسبانيا».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0018",
+  "verdict": "fixed",
+  "question": "ما أول معركة كبرى بين المسلمين بقيادة طارق بن زياد والقوط بقيادة الملك لذريق في الأندلس؟",
+  "options": [
+   "حطين",
+   "بدر",
+   "شذونة (وادي لكة)",
+   "الزلاقة"
+  ],
+  "answer": 2,
+  "explanation": "انتصر المسلمون بقيادة طارق بن زياد على جيش القوط بقيادة الملك لذريق في معركة وادي لكة، وتُعرف أيضًا بمعركة شذونة، عام 92 للهجرة (711م). وفتح هذا النصر الطريق أمام الفتح الإسلامي للأندلس.",
+  "changes": "Shortened question (Latin comma); answer option shows both names; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0019",
+  "verdict": "fixed",
+  "question": "في أي عام خضعت مالقة للقوات المسيحية؟",
+  "options": [
+   "1212م",
+   "1487م",
+   "1492م",
+   "1236م"
+  ],
+  "answer": 1,
+  "explanation": "سقطت مالقة عام 1487م بعد حصار طويل فرضه الملكان الكاثوليكيان فرديناند وإيزابيلا. وبعد خمس سنوات سقطت غرناطة عام 1492م لينتهي الحكم الإسلامي في الأندلس.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0020",
+  "verdict": "ok",
+  "question": "متى تم اكتشاف حطام التايتانك؟",
+  "options": [
+   "1991",
+   "2000",
+   "1985",
+   "1969"
+  ],
+  "answer": 2,
+  "explanation": "اكتُشف حطام تيتانيك عام 1985 في قاع المحيط الأطلسي على عمق يقارب 3,800 متر. وقاد عملية الاكتشاف فريق فرنسي أمريكي برئاسة روبرت بالارد.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0021",
+  "verdict": "fixed",
+  "question": "من أول قاضية في العالم العربي، وفي أي بلد عُيّنت؟",
+  "options": [
+   "مصر، فاطمة علي",
+   "لبنان، مريم يوسف",
+   "العراق، زكية حقي",
+   "الأردن، سلمى خالد"
+  ],
+  "answer": 2,
+  "explanation": "عُيّنت زكية حقي قاضيةً في العراق عام 1959، فكانت أول امرأة تتولى القضاء في العالم العربي. وكانت محامية وناشطة بارزة في الدفاع عن حقوق المرأة.",
+  "changes": "Question tightened; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0022",
+  "verdict": "fixed",
+  "question": "من الصحابي الذي يُروى أنه أول من أرّخ الكتب والرسائل أيام ولايته على اليمن؟",
+  "options": [
+   "عمر بن الخطاب",
+   "عثمان بن عفان",
+   "سلمة بن أمية",
+   "يعلى بن أمية"
+  ],
+  "answer": 3,
+  "explanation": "تذكر بعض الروايات أن يعلى بن أمية أول من أرّخ الكتب حين كان واليًا على اليمن، وكان من أجواد الصحابة. أما اعتماد التقويم الهجري رسميًا فكان في عهد عمر بن الخطاب.",
+  "changes": "Shortened question (Latin comma); spelling «يعلي»→«يعلى». Medium: the claim rests on a report about Ya'la; general dating of letters is usually credited to Umar, so question framed as 'يُروى'.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0023",
+  "verdict": "fixed",
+  "question": "أي ملك حمل لقب «السادس» في اسكتلندا ثم صار «الأول» حين تولى عرش إنجلترا؟",
+  "options": [
+   "ريتشارد السادس",
+   "هنري السابع",
+   "جيمس السادس",
+   "هنري السادس"
+  ],
+  "answer": 2,
+  "explanation": "كان جيمس السادس ملكًا على اسكتلندا، ثم ورث عرش إنجلترا عام 1603 بعد وفاة إليزابيث الأولى فعُرف هناك بجيمس الأول. وبذلك اجتمع التاجان الاسكتلندي والإنجليزي تحت حكم ملك واحد.",
+  "changes": "Marked answer «إدوارد السادس» was wrong; the riddle refers to James VI of Scotland / James I of England. Replaced that option with «جيمس السادس» and clarified the question.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/James_VI_and_I"
+  ]
+ },
+ {
+  "id": "ar-history-0024",
+  "verdict": "fixed",
+  "question": "ما المدينة التي اقتحمها نابليون في مارس 1799 وأعدم فيها آلاف الأسرى بعد استسلامهم؟",
+  "options": [
+   "عكا",
+   "روما",
+   "غزة",
+   "يافا"
+  ],
+  "answer": 3,
+  "explanation": "اقتحم نابليون مدينة يافا في مارس 1799 خلال حملته على الشام، وأمر بإعدام آلاف الأسرى رغم استسلامهم. ثم توجه إلى عكا لكنه فشل في فتحها واضطر إلى الانسحاب.",
+  "changes": "Shortened over-long question; removed Latin comma and double punctuation «.؟».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0025",
+  "verdict": "fixed",
+  "question": "ما التيار الفكري الذي كان له الأثر الأكبر في إلهام الثورة الفرنسية؟",
+  "options": [
+   "فلسفة عصر التنوير",
+   "الفكر الماركسي",
+   "نظرية الحق الإلهي للملوك",
+   "الفلسفة المدرسية في العصور الوسطى"
+  ],
+  "answer": 0,
+  "explanation": "تأثرت الثورة الفرنسية بأفكار فلاسفة عصر التنوير مثل روسو وفولتير ومونتسكيو حول الحرية والمساواة. وقد تجلى ذلك في إعلان حقوق الإنسان والمواطن الصادر عام 1789.",
+  "changes": "Original 'main goal' was subjective and «تأسيس ملكية دستورية» was arguably correct (early revolutionary aim). Rewrote question and replaced options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0026",
+  "verdict": "fixed",
+  "question": "من هو مولى عبد الله بن جدعان؟",
+  "options": [
+   "عمرو بن العاص",
+   "صهيب الرومي",
+   "خالد بن الوليد",
+   "النعمان بن المنذر"
+  ],
+  "answer": 1,
+  "explanation": "صهيب الرومي صحابي عربي النسب أسره الروم صغيرًا، ثم اشتراه عبد الله بن جدعان في مكة وأعتقه فصار مولى له. وقد أسلم مبكرًا وهاجر إلى المدينة تاركًا ماله لقريش.",
+  "changes": "Removed space before «؟»; «عبدالله» spaced.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0027",
+  "verdict": "fixed",
+  "question": "في أي فترة دارت حرب الاستقلال الأمريكية؟",
+  "options": [
+   "1775 - 1784",
+   "1770 - 1780",
+   "1775 - 1783",
+   "1777 - 1783"
+  ],
+  "answer": 2,
+  "explanation": "بدأت حرب الاستقلال الأمريكية عام 1775 بمعركتي ليكسينغتون وكونكورد، وانتهت رسميًا عام 1783 بمعاهدة باريس. واعترفت بريطانيا بموجب المعاهدة باستقلال الولايات المتحدة.",
+  "changes": "Fill-in-the-blank statement turned into a question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0028",
+  "verdict": "fixed",
+  "question": "من المهندس الذي بنى ضريح السلطان الظاهر بيبرس في دمشق؟",
+  "options": [
+   "الخوارزمي",
+   "إبراهيم بن غنائم",
+   "أيوب بن سيار",
+   "أبو حيان التوحيدي"
+  ],
+  "answer": 1,
+  "explanation": "يُنسب بناء المدرسة الظاهرية التي تضم ضريح الظاهر بيبرس في دمشق إلى المهندس إبراهيم بن غنائم. وقد شُيّدت بأمر ابنه الملك السعيد بركة بعد وفاة بيبرس عام 1277م.",
+  "changes": "Fixed hamza «ابراهيم» and space before «؟». Medium: architect attribution could not be confirmed online, though other options are clearly wrong.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0029",
+  "verdict": "ok",
+  "question": "أي رئيس للولايات المتحدة ألغى الرق؟",
+  "options": [
+   "توماس جيفرسون",
+   "أبراهام لينكولن",
+   "جورج واشنطن",
+   "أندرو جاكسون"
+  ],
+  "answer": 1,
+  "explanation": "أصدر الرئيس أبراهام لينكولن إعلان تحرير العبيد عام 1863 خلال الحرب الأهلية، ودعم التعديل الثالث عشر للدستور. وقد أُقرّ هذا التعديل الذي ألغى الرق نهائيًا عام 1865 بعد اغتياله بأشهر.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0030",
+  "verdict": "ok",
+  "question": "من هو القائد العسكري الذي هزم نابليون في معركة واترلو؟",
+  "options": [
+   "ولنجتون",
+   "غريفيل",
+   "نلسون",
+   "بونابرت"
+  ],
+  "answer": 0,
+  "explanation": "هزم دوق ولنجتون البريطاني نابليون في معركة واترلو عام 1815 بمساندة الجيش البروسي بقيادة بلوخر. وأنهت هذه الهزيمة حكم نابليون، فنُفي إلى جزيرة سانت هيلينا حتى وفاته.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0031",
+  "verdict": "fixed",
+  "question": "أي سلطان مملوكي لقي حتفه في معركة مرج دابق شمال حلب عام 922 للهجرة أمام السلطان العثماني سليم الأول؟",
+  "options": [
+   "الظاهر بيبرس",
+   "قانصوه الغوري",
+   "طومان باي",
+   "الأشرف برسباي"
+  ],
+  "answer": 1,
+  "explanation": "لقي السلطان قانصوه الغوري حتفه في معركة مرج دابق شمال حلب عام 922 للهجرة (1516م) أمام جيش السلطان سليم الأول. أما آخر سلاطين المماليك فهو طومان باي الذي أُعدم في القاهرة عام 1517م.",
+  "changes": "Question wrongly called al-Ghawri the 'last' Circassian Mamluk (that was Tuman Bay); rewrote question, fixed spelling «قنصوة»→«قانصوه», replaced invented distractor names with real sultans.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0032",
+  "verdict": "fixed",
+  "question": "من الذي اغتال الأرشيدوق فرانز فرديناند ولي عهد النمسا-المجر عام 1914؟",
+  "options": [
+   "جيهان برنسيب",
+   "جيمس برنسيب",
+   "جافريلو برنسيب",
+   "جانيس برنسيب"
+  ],
+  "answer": 2,
+  "explanation": "اغتال الطالب الصربي البوسني غافريلو برنسيب الأرشيدوق فرانز فرديناند وزوجته في سراييفو يوم 28 يونيو 1914. وكانت هذه الحادثة الشرارة التي أشعلت الحرب العالمية الأولى.",
+  "changes": "Clarified question ('Archduke of Austria' was vague).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0033",
+  "verdict": "fixed",
+  "question": "من مؤلف كتاب «الأمير» الذي يقدم نصائح للحكام في كيفية الوصول إلى السلطة والحفاظ عليها؟",
+  "options": [
+   "سيزاري بورجيا",
+   "أوغستو فريولي",
+   "نيكولو مكيافيلي",
+   "دانتي أليغييري"
+  ],
+  "answer": 2,
+  "explanation": "ألّف المفكر والسياسي الإيطالي نيكولو مكيافيلي كتاب «الأمير» نحو عام 1513، ونُشر بعد وفاته عام 1532. ويُعد من أشهر كتب الفكر السياسي، ومنه اشتُق وصف «المكيافيلية».",
+  "changes": "Shortened over-long question and removed unverifiable claims; options simplified to author names, two invented names replaced.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0034",
+  "verdict": "fixed",
+  "question": "وفق ما ورد في بعض الآثار، من أول من ركب الخيل؟",
+  "options": [
+   "سيدنا إبراهيم عليه السلام",
+   "سيدنا إسماعيل عليه السلام",
+   "سيدنا آدم عليه السلام",
+   "سيدنا نوح عليه السلام"
+  ],
+  "answer": 1,
+  "explanation": "ورد في بعض الآثار أن إسماعيل عليه السلام أول من ركب الخيل وروّضها بعد أن كانت وحشية. وهذه من أخبار السير والتاريخ التي لا يُقطع بصحتها.",
+  "changes": "Framed as a narration (it is a report in some athar, not established fact; archaeology dates horse riding much earlier). Medium for that reason.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0035",
+  "verdict": "ok",
+  "question": "أي من هذه الحضارات القديمة كانت معروفة بنظام الكتابة المسمارية؟",
+  "options": [
+   "الحضارة اليونانية",
+   "الحضارة السومرية",
+   "الحضارة الهندية",
+   "الحضارة المصرية"
+  ],
+  "answer": 1,
+  "explanation": "ابتكر السومريون في جنوب بلاد الرافدين الكتابة المسمارية في أواخر الألف الرابع قبل الميلاد. وسُميت بذلك لأن رموزها تشبه المسامير، وكانت تُنقش على ألواح الطين.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0036",
+  "verdict": "fixed",
+  "question": "من تولى منصب عمدة لندن أربع مرات بين عامي 1397 و1419؟",
+  "options": [
+   "جورج كونينغهام",
+   "جون سميث",
+   "ريتشارد (ديك) ويتنغتون",
+   "هنري فلمينغ"
+  ],
+  "answer": 2,
+  "explanation": "تولى ريتشارد ويتنغتون المعروف بديك ويتنغتون منصب عمدة لندن أربع مرات بين عامي 1397 و1419. وكان تاجرًا ثريًا، وأصبحت سيرته أساسًا لحكاية شعبية إنجليزية شهيرة.",
+  "changes": "Simplified question wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0037",
+  "verdict": "fixed",
+  "question": "ما هو اسم الحدث الذي أدى إلى استقلال أمريكا اللاتينية عن إسبانيا؟",
+  "options": [
+   "حرب الخلافة الإسبانية",
+   "ثورة هايتي",
+   "حرب العشر سنوات",
+   "حروب الاستقلال في أمريكا الإسبانية"
+  ],
+  "answer": 3,
+  "explanation": "استقلت معظم مستعمرات إسبانيا في أمريكا اللاتينية عبر سلسلة حروب استقلال امتدت بين عامي 1808 و1826 تقريبًا. وكان من أبرز قادتها سيمون بوليفار وخوسيه دي سان مارتين.",
+  "changes": "Replaced «ثورة المكسيك» (could be confused with Mexico's war of independence) with a clearly wrong option; answer option renamed to cover all Spanish America, not only South America.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0038",
+  "verdict": "ok",
+  "question": "ما اسم القاتل الذي اغتال فرانز فيرديناند؟",
+  "options": [
+   "لي هارفي أوزوالد",
+   "لي هارفي عوالد",
+   "غافريلو برينسيب",
+   "لي هارفي آيفانس"
+  ],
+  "answer": 2,
+  "explanation": "اغتال غافريلو برنسيب ولي عهد النمسا-المجر الأرشيدوق فرانز فرديناند في سراييفو عام 1914. أما لي هارفي أوزوالد فهو المتهم باغتيال الرئيس الأمريكي جون كينيدي عام 1963.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0039",
+  "verdict": "ok",
+  "question": "متى بدأت الحرب العالمية الأولى؟",
+  "options": [
+   "1914",
+   "1917",
+   "1916",
+   "1915"
+  ],
+  "answer": 0,
+  "explanation": "بدأت الحرب العالمية الأولى عام 1914 بإعلان النمسا-المجر الحرب على صربيا في 28 يوليو. واستمرت حتى توقيع هدنة 11 نوفمبر 1918.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0040",
+  "verdict": "ok",
+  "question": "من هو أول رئيس أمريكي ظهر على التلفزيون؟",
+  "options": [
+   "دوايت د. أيزنهاور",
+   "جون كينيدي",
+   "رونالد ريغان",
+   "فرانكلين د. روزفلت"
+  ],
+  "answer": 3,
+  "explanation": "كان فرانكلين روزفلت أول رئيس أمريكي يظهر على التلفزيون خلال افتتاح معرض نيويورك العالمي عام 1939. وكان البث آنذاك محدودًا لا يصل إلا إلى عدد قليل من أجهزة الاستقبال.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0041",
+  "verdict": "ok",
+  "question": "في أي سنة أعلنت المملكة المتحدة الحرب على ألمانيا في الحرب العالمية الأولى؟",
+  "options": [
+   "1914",
+   "1917",
+   "1918",
+   "1916"
+  ],
+  "answer": 0,
+  "explanation": "أعلنت المملكة المتحدة الحرب على ألمانيا في 4 أغسطس 1914 بعد اجتياح الجيش الألماني لبلجيكا. وكانت بريطانيا ضامنة لحياد بلجيكا بموجب معاهدة لندن لعام 1839.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0042",
+  "verdict": "ok",
+  "question": "ماذا تسمى مشية العسكر النازية في عهد هتلر؟",
+  "options": [
+   "مشية الأوزة",
+   "مشية النسر",
+   "مشية الثور",
+   "مشية الأسود"
+  ],
+  "answer": 0,
+  "explanation": "مشية الأوزة خطوة عسكرية استعراضية تُرفع فيها الساق مستقيمة، واشتهر بها الجيش الألماني في العهد النازي. وتعود أصولها إلى الجيش البروسي في القرن الثامن عشر، واستخدمتها جيوش أخرى أيضًا.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0043",
+  "verdict": "fixed",
+  "question": "ما اسم المدينة التي أسسها القائد الفاطمي جوهر الصقلي؟",
+  "options": [
+   "مدينة القاهرة",
+   "مدينة بغداد",
+   "مدينة الكوفة",
+   "مدينة المهدية"
+  ],
+  "answer": 0,
+  "explanation": "أسس القائد جوهر الصقلي مدينة القاهرة عام 969م بعد فتح الفاطميين لمصر لتكون عاصمة لدولتهم. وفي العام التالي بدأ بناء الجامع الأزهر فيها.",
+  "changes": "Fixed «أسم»→«اسم»; Jawhar was not Arab, so «العربي»→«الفاطمي»; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0044",
+  "verdict": "fixed",
+  "question": "ما الاسم القديم الذي أُطلق على منطقة سوريا ويعني «عبر النهر»؟",
+  "options": [
+   "آشور",
+   "إبر ناري",
+   "سيريون",
+   "أكاد"
+  ],
+  "answer": 1,
+  "explanation": "إبر ناري اسم معناه «عبر النهر»، ويقصد به الإقليم الواقع غرب نهر الفرات. وقد أُطلق على منطقة سوريا وفلسطين، وصار اسمًا لإحدى ولايات الدولة الأخمينية الفارسية.",
+  "changes": "Original question was ambiguous (Syria had several ancient names, e.g. Aram); made specific to the 'Beyond the River' name; added 4th option.",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eber-Nari"
+  ]
+ },
+ {
+  "id": "ar-history-0045",
+  "verdict": "ok",
+  "question": "من كان آخر إمبراطور للإمبراطورية الرومانية المقدسة؟",
+  "options": [
+   "ماكسيميليان الأول",
+   "فرانسيس الثاني",
+   "شارلمان",
+   "فريدريك بارباروسا"
+  ],
+  "answer": 1,
+  "explanation": "كان فرانسيس الثاني آخر أباطرة الإمبراطورية الرومانية المقدسة، إذ حلّها عام 1806 تحت ضغط نابليون. وكان قد اتخذ قبل ذلك لقب إمبراطور النمسا باسم فرانسيس الأول عام 1804.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0046",
+  "verdict": "fixed",
+  "question": "إلى من يشير مصطلح «الموالي» في التاريخ الإسلامي؟",
+  "options": [
+   "قادة الجيوش العرب",
+   "المسلمون من غير العرب",
+   "المسلمون العرب",
+   "أهل الذمة من غير المسلمين"
+  ],
+  "answer": 1,
+  "explanation": "أُطلق مصطلح الموالي في صدر الإسلام والعصر الأموي على المسلمين من غير العرب كالفرس والأمازيغ وغيرهم. وكان كثير منهم يرتبط بالولاء مع قبيلة عربية، وبرز منهم علماء كبار.",
+  "changes": "Grammar fix «الموالين»→«الموالي»; removed «الأفارقة/الآسيويين» options because African and Asian non-Arab Muslims were also mawali (partially correct).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0047",
+  "verdict": "fixed",
+  "question": "ما الضريح الرخامي الأبيض الذي شيّده الإمبراطور المغولي شاه جهان في أغرا تخليدًا لذكرى زوجته؟",
+  "options": [
+   "ضريح همايون",
+   "تاج محل",
+   "الأهرام",
+   "قطب منار"
+  ],
+  "answer": 1,
+  "explanation": "شيّد الإمبراطور المغولي شاه جهان تاج محل في مدينة أغرا الهندية تخليدًا لذكرى زوجته ممتاز محل. واستغرق بناؤه نحو عقدين، وأُدرج في قائمة التراث العالمي لليونسكو عام 1983.",
+  "changes": "Statement turned into a question; fixed «الاهرام»; replaced vague option «مقبرة الأموات»; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0048",
+  "verdict": "fixed",
+  "question": "في أي مدينة ليبية وقع الهجوم على المجمع الدبلوماسي الأمريكي في سبتمبر 2012؟",
+  "options": [
+   "طرابلس",
+   "سرت",
+   "مصراتة",
+   "بنغازي"
+  ],
+  "answer": 3,
+  "explanation": "وقع الهجوم على المجمع الدبلوماسي الأمريكي في بنغازي يوم 11 سبتمبر 2012. وقُتل فيه السفير الأمريكي كريستوفر ستيفنز وثلاثة أمريكيين آخرين.",
+  "changes": "Grammar fix «تمت هجوم»; replaced Egyptian city «مرسى مطروح» with Libyan city «سرت».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0049",
+  "verdict": "fixed",
+  "question": "ما الاسم الشائع للمومياء الجليدية التي يزيد عمرها على 5,000 عام وعُثر عليها في جبال الألب؟",
+  "options": [
+   "أوتزي",
+   "ساسكواتش",
+   "رجل تولوند",
+   "نيسي"
+  ],
+  "answer": 0,
+  "explanation": "أوتزي هو الاسم الشائع لمومياء رجل من العصر النحاسي عُثر عليها عام 1991 في جبال الألب على الحدود بين النمسا وإيطاليا. ويحمل جسده عشرات الوشوم التي يُرجّح أن لها غرضًا علاجيًا.",
+  "changes": "Garbled question ('when' but answer is a name) rewritten; «اوتزي» hamza fixed; «قدم كبيرة» duplicated Sasquatch, replaced by «رجل تولوند».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0050",
+  "verdict": "fixed",
+  "question": "أين نشأت دولة الموحدين؟",
+  "options": [
+   "في تونس",
+   "في اليمن",
+   "في المغرب",
+   "في مصر"
+  ],
+  "answer": 2,
+  "explanation": "نشأت دولة الموحدين في المغرب الأقصى على يد محمد بن تومرت وخليفته عبد المؤمن بن علي في القرن الثاني عشر الميلادي. واتخذت مراكش عاصمة لها، وامتد نفوذها إلى الأندلس.",
+  "changes": "«قامت»→«نشأت» (Almohads also ruled Tunisia); removed trailing periods and «دولة» from options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0051",
+  "verdict": "fixed",
+  "question": "ما أول دولة عربية خليجية اكتُشف فيها النفط عام 1932؟",
+  "options": [
+   "السعودية",
+   "الكويت",
+   "البحرين",
+   "قطر"
+  ],
+  "answer": 2,
+  "explanation": "اكتُشف النفط في البحرين عام 1932 في بئر قرب جبل الدخان، فكانت أول دولة عربية خليجية يُكتشف فيها. وتلتها السعودية التي اكتُشف النفط فيها بكميات تجارية عام 1938.",
+  "changes": "Added «عربية» (Iran found oil in 1908); fixed spacing; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0052",
+  "verdict": "fixed",
+  "question": "ما المعركة التي دارت عام 1066 بين النورمان بقيادة الدوق وليم والإنجليز بقيادة الملك هارولد الثاني؟",
+  "options": [
+   "معركة هاستينغز",
+   "معركة بوسورث",
+   "معركة ستامفورد بريدج",
+   "معركة أجينكور"
+  ],
+  "answer": 0,
+  "explanation": "انتصر الدوق وليم النورماندي على الملك هارولد الثاني في معركة هاستينغز عام 1066، وقُتل هارولد في المعركة. وأصبح وليم ملكًا على إنجلترا ولُقّب بوليم الفاتح.",
+  "changes": "Question wrongly said Harold led 'Normandy' forces; corrected. Replaced invented options «أورس/تيدبورث» with real battles; removed «..».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0053",
+  "verdict": "fixed",
+  "question": "جيش التيراكوتا الصيني صُنع لحراسة قبر أي إمبراطور؟",
+  "options": [
+   "الإمبراطور تشين شي هوانغ",
+   "إمبراطور هان",
+   "إمبراطور تانغ",
+   "إمبراطور سوي"
+  ],
+  "answer": 0,
+  "explanation": "صُنع جيش التيراكوتا من آلاف التماثيل الطينية لحراسة قبر الإمبراطور تشين شي هوانغ أول أباطرة الصين الموحدة. واكتُشف عام 1974 قرب مدينة شيآن.",
+  "changes": "Clarified question; corrected answer name «شي هوانغ»→«تشين شي هوانغ».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0054",
+  "verdict": "fixed",
+  "question": "كم ملكًا فرنسيًا حمل اسم لويس وفق الترقيم المعتمد؟",
+  "options": [
+   "10 ملوك",
+   "20 ملكاً",
+   "15 ملكاً",
+   "18 ملكاً"
+  ],
+  "answer": 3,
+  "explanation": "حمل اسم لويس 18 ملكًا وفق الترقيم الفرنسي المعتمد، آخرهم لويس الثامن عشر الذي توفي عام 1824. ويُحتسب في هذا الترقيم لويس السابع عشر رغم أنه توفي طفلًا دون أن يحكم فعليًا.",
+  "changes": "Grammar fix «ما هي عدد»; added 'per official numbering'. Medium because Louis XVII never actually reigned.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0055",
+  "verdict": "fixed",
+  "question": "ما الاسم الرمزي لعملية غزو الحلفاء لنورماندي في يونيو 1944؟",
+  "options": [
+   "عملية أوفرلورد",
+   "عملية باربروسا",
+   "عملية الشعلة",
+   "عملية دينامو"
+  ],
+  "answer": 0,
+  "explanation": "أوفرلورد هو الاسم الرمزي لعملية غزو الحلفاء لنورماندي التي بدأت بإنزالات 6 يونيو 1944. وكان الاسم الرمزي لمرحلة الإنزال البحري نفسها «نبتون».",
+  "changes": "Marked answer «عملية نورماندي» is not a real codename; correct codename is Operation Overlord. Replaced it and the weak distractors with real (wrong) operation names.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Operation_Overlord"
+  ]
+ },
+ {
+  "id": "ar-history-0056",
+  "verdict": "fixed",
+  "question": "من القائد الثوري الذي قاد حملة «الألف» ضمن حركة توحيد إيطاليا؟",
+  "options": [
+   "فيكتور إيمانويل الثالث",
+   "فيكتور إيمانويل الثاني",
+   "جوزيبي غاريبالدي",
+   "فيليس أورسيني"
+  ],
+  "answer": 2,
+  "explanation": "قاد جوزيبي غاريبالدي حملة «الألف» عام 1860 فاستولى على صقلية ونابولي وضمهما إلى مملكة إيطاليا الناشئة. ويُعد مع كافور ومازيني من أبرز رموز حركة توحيد إيطاليا.",
+  "changes": "Question made specific (several figures led unification); removed trailing periods in options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0057",
+  "verdict": "fixed",
+  "question": "أي ملك بريطاني باسم إدوارد تنازل عن العرش قبل تتويجه؟",
+  "options": [
+   "إدوارد الثاني",
+   "إدوارد السادس",
+   "إدوارد الثامن",
+   "إدوارد الثالث"
+  ],
+  "answer": 2,
+  "explanation": "تنازل إدوارد الثامن عن العرش في ديسمبر 1936 قبل تتويجه ليتزوج الأمريكية المطلقة واليس سيمبسون. وخلفه أخوه جورج السادس والد الملكة إليزابيث الثانية.",
+  "changes": "Rephrased unclear question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0058",
+  "verdict": "fixed",
+  "question": "ماذا أطلق البريطانيون على غانا؟",
+  "options": [
+   "ساحل العبيد",
+   "غانا البريطانية",
+   "ساحل الذهب",
+   "جنة الذهب"
+  ],
+  "answer": 2,
+  "explanation": "أطلق البريطانيون على غانا اسم «ساحل الذهب» لغناها بالذهب الذي اشتهرت به تجارتها. واتخذت البلاد اسم غانا عند استقلالها عام 1957.",
+  "changes": "Removed space before «؟»; answer option simplified to «ساحل الذهب».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0059",
+  "verdict": "fixed",
+  "question": "قبل أن تصبح جامايكا مستعمرة بريطانية، أي دولة كانت تحكمها؟",
+  "options": [
+   "البرتغال",
+   "إيطاليا",
+   "روسيا",
+   "إسبانيا"
+  ],
+  "answer": 3,
+  "explanation": "حكمت إسبانيا جامايكا منذ أوائل القرن السادس عشر حتى استولى عليها الإنجليز عام 1655. وظلت مستعمرة بريطانية حتى نالت استقلالها عام 1962.",
+  "changes": "Statement turned into a question; Latin commas removed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0060",
+  "verdict": "fixed",
+  "question": "من الضابط الذي وضع القنبلة في محاولة اغتيال هتلر في 20 يوليو 1944؟",
+  "options": [
+   "هاينريش هيملر",
+   "يواخيم فون ريبنتروب",
+   "كلاوس فون شتاوفنبرغ",
+   "هيرمان غورينغ"
+  ],
+  "answer": 2,
+  "explanation": "وضع الضابط الألماني كلاوس فون شتاوفنبرغ قنبلة في مقر هتلر في 20 يوليو 1944 ضمن مؤامرة لاغتياله. ونجا هتلر من الانفجار، فأُعدم شتاوفنبرغ مساء اليوم نفسه.",
+  "changes": "Marked answer «رومل» was wrong; correct is Stauffenberg. Removed Rommel (loosely linked to plotters) and garbled names; replaced with clearly wrong Nazi leaders.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/20_July_plot"
+  ]
+ },
+ {
+  "id": "ar-history-0061",
+  "verdict": "fixed",
+  "question": "ما اسم والدة الخليفة العباسي المكتفي بالله علي بن المعتضد؟",
+  "options": [
+   "زهرة",
+   "سفيانة",
+   "جيجك",
+   "قبيحة"
+  ],
+  "answer": 2,
+  "explanation": "والدة الخليفة المكتفي بالله جارية تركية اسمها جيجك، وكان يُضرب بجمالها المثل. أما قبيحة فهي والدة الخليفة المعتز بالله.",
+  "changes": "Correct option misspelled «جنجق»→«جيجك»; removed «ابو محمد» (hamza error) from question.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jijak",
+   "https://www.marefa.org/%D8%A7%D9%84%D9%85%D9%83%D8%AA%D9%81%D9%8A"
+  ]
+ },
+ {
+  "id": "ar-history-0062",
+  "verdict": "ok",
+  "question": "ما هو اسم المدينة الإنجليزية التي كانت معروفة سابقًا باسم دوروليبونت؟",
+  "options": [
+   "كانتربري",
+   "كامبردج",
+   "ليدز",
+   "أكسفورد"
+  ],
+  "answer": 1,
+  "explanation": "دوروليبونت هو الاسم الروماني للمستوطنة التي قامت في موضع مدينة كامبردج الحالية. وتشتهر كامبردج اليوم بجامعتها العريقة التي تأسست في القرن الثالث عشر.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0063",
+  "verdict": "fixed",
+  "question": "كم بلغ عدد قتلى إسرائيل تقريبًا في حرب أكتوبر 1973؟",
+  "options": [
+   "3500 قتيل",
+   "2700 قتيل",
+   "2000 قتيل",
+   "1500 قتيل"
+  ],
+  "answer": 1,
+  "explanation": "تشير معظم التقديرات إلى مقتل نحو 2,700 جندي إسرائيلي في حرب أكتوبر 1973. وقد بدأت الحرب في 6 أكتوبر بهجوم مصري سوري مفاجئ على جبهتي سيناء والجولان.",
+  "changes": "Added 'approximately'; replaced «2500» because estimates range ~2,520–2,800 so it was arguably correct. Medium: figures vary by source.",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+  ]
+ },
+ {
+  "id": "ar-history-0064",
+  "verdict": "fixed",
+  "question": "ما الوحدة العسكرية التي أسسها البابا يوليوس الثاني عام 1506 ولا تزال في الخدمة حتى اليوم؟",
+  "options": [
+   "الجيش الفرنسي",
+   "الجيش الألماني",
+   "الحرس البريطاني",
+   "الحرس السويسري في الفاتيكان"
+  ],
+  "answer": 3,
+  "explanation": "تأسس الحرس السويسري البابوي عام 1506 بأمر البابا يوليوس الثاني لحماية البابا. ولا يزال يؤدي مهامه في الفاتيكان، ويُختار أفراده من الرجال السويسريين الكاثوليك.",
+  "changes": "'Oldest European regular army' is a disputed claim; question rephrased to a verifiable fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0065",
+  "verdict": "fixed",
+  "question": "في أي عام تأسست الدولة العثمانية؟",
+  "options": [
+   "في عام 1517",
+   "في عام 1924",
+   "في عام 1453",
+   "في عام 1299"
+  ],
+  "answer": 3,
+  "explanation": "تأسست الدولة العثمانية نحو عام 1299 على يد عثمان الأول في الأناضول. أما لقب الخلافة فقد انتقل إلى العثمانيين بعد فتح مصر عام 1517، وأُلغيت الخلافة عام 1924.",
+  "changes": "'Start of the Ottoman caliphate' was ambiguous (1517 option arguably correct for the caliphate title); question changed to founding of the Ottoman state.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0066",
+  "verdict": "fixed",
+  "question": "ما الذي حدث في 14 يوليو 1789؟",
+  "options": [
+   "حصلت الأرجنتين على استقلالها من الحكم الإسباني",
+   "اقتحام سجن الباستيل وبداية الثورة الفرنسية",
+   "انتهت الثورة الأمريكية",
+   "فتحت اليابان الموانئ للشحن الدولي"
+  ],
+  "answer": 1,
+  "explanation": "اقتحم حشد من أهالي باريس سجن الباستيل في 14 يوليو 1789، فصار ذلك رمزًا لانطلاق الثورة الفرنسية. ويُحتفل بهذا اليوم عيدًا وطنيًا لفرنسا.",
+  "changes": "Correct option said the Bastille was stormed by 'peasants' (it was a Parisian crowd); reworded.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0067",
+  "verdict": "fixed",
+  "question": "في أي بلدة وُلد الملاح العربي الشهير أحمد بن ماجد؟",
+  "options": [
+   "الخرج",
+   "جلفار",
+   "الرياض",
+   "عدن"
+  ],
+  "answer": 1,
+  "explanation": "وُلد الملاح أحمد بن ماجد في جلفار، وهي منطقة رأس الخيمة الحالية في دولة الإمارات. واشتهر بمؤلفاته في علم الملاحة، وأشهرها كتاب «الفوائد في أصول علم البحر والقواعد».",
+  "changes": "Original claimed his town is Tharmada near Riyadh; that rests only on a remark by Hamad al-Jasser about his family's origin. He is generally said to have been born in Julfar (Ras al-Khaimah). Rewrote question to birthplace; replaced «ثرمداء» with «جلفار». Medium: birthplace widely stated but some sources dispute.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.marefa.org/%D8%AB%D8%B1%D9%85%D8%AF%D8%A7%D8%A1",
+   "https://en.wikipedia.org/wiki/Ahmad_ibn_Majid"
+  ]
+ },
+ {
+  "id": "ar-history-0068",
+  "verdict": "fixed",
+  "question": "أين نشأت حركة «الباتاريا» الدينية في القرن الحادي عشر؟",
+  "options": [
+   "ميلانو، إيطاليا",
+   "باريس، فرنسا",
+   "روما، إيطاليا",
+   "فلورنسا، إيطاليا"
+  ],
+  "answer": 0,
+  "explanation": "الباتاريا حركة دينية شعبية نشأت في ميلانو في القرن الحادي عشر لمواجهة فساد رجال الدين. وقد حظيت بدعم البابوية ضمن حركة الإصلاح الغريغوري.",
+  "changes": "Replaced Latin quotes with «»; 'uprising' → 'movement'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0069",
+  "verdict": "fixed",
+  "question": "ما الاسم الحقيقي لسيف الدين قطز قائد معركة عين جالوت؟",
+  "options": [
+   "محمد بن قاسم",
+   "عبدالله بن مسعود",
+   "عثمان بن عفان",
+   "محمود بن ممدود"
+  ],
+  "answer": 3,
+  "explanation": "ذكرت المصادر أن قطز كان يقول إن اسمه الحقيقي محمود بن ممدود، وإن أمه أخت السلطان الخوارزمي جلال الدين منكبرتي. وقد بيع رقيقًا بعد سقوط الدولة الخوارزمية ثم صار سلطانًا لمصر.",
+  "changes": "Fixed «ماهو» and «لـ سيف».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0070",
+  "verdict": "ok",
+  "question": "من قرر ضرب اليابان بالقنبلة الذرية؟",
+  "options": [
+   "كينيدي",
+   "نيكسون",
+   "روزفلت",
+   "ترومان"
+  ],
+  "answer": 3,
+  "explanation": "اتخذ الرئيس الأمريكي هاري ترومان قرار إلقاء القنبلتين الذريتين على هيروشيما وناغازاكي في أغسطس 1945. وكان قد تولى الرئاسة في أبريل من العام نفسه بعد وفاة فرانكلين روزفلت.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0071",
+  "verdict": "fixed",
+  "question": "كان بول بوت زعيم أي نظام متطرف؟",
+  "options": [
+   "الخمير الحمر",
+   "العهد الجديد",
+   "جمهورية الخمير",
+   "الفيت كونغ"
+  ],
+  "answer": 0,
+  "explanation": "قاد بول بوت نظام الخمير الحمر الذي حكم كمبوديا بين عامي 1975 و1979. وتسبب حكمه في وفاة ما يقارب مليوني شخص بالإعدام والجوع والعمل القسري.",
+  "changes": "Replaced nonsensical option «المسار الصوتي».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0072",
+  "verdict": "fixed",
+  "question": "أين قضى جبلة بن الأيهم آخر حياته بعد لحاقه بالروم؟",
+  "options": [
+   "مكة المكرمة",
+   "القسطنطينية",
+   "المدينة المنورة",
+   "دمشق"
+  ],
+  "answer": 1,
+  "explanation": "جبلة بن الأيهم آخر ملوك الغساسنة، أسلم ثم ارتد ولحق بالروم بعد خلافه مع عمر بن الخطاب. وأقام في بلاد الروم حتى وفاته، والمشهور أنه عاش في القسطنطينية.",
+  "changes": "«اسطنبول» is anachronistic → «القسطنطينية»; fixed space before «؟». Medium: sources say he died in Byzantine lands, Constantinople being the common account.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0073",
+  "verdict": "fixed",
+  "question": "ما الدول الثلاث التي شكّلت «الوفاق الثلاثي» في الحرب العالمية الأولى؟",
+  "options": [
+   "الولايات المتحدة وروسيا وإيطاليا",
+   "بريطانيا وفرنسا وروسيا",
+   "بريطانيا وألمانيا وفرنسا",
+   "ألمانيا والنمسا والإمبراطورية العثمانية"
+  ],
+  "answer": 1,
+  "explanation": "تكوّن الوفاق الثلاثي من بريطانيا وفرنسا وروسيا، وقد اكتمل عام 1907. أما التحالف الثلاثي فكان يضم ألمانيا والنمسا-المجر وإيطاليا.",
+  "changes": "Question said 'Triple Alliance' (Germany, Austria-Hungary, Italy) but marked answer is the Triple Entente; changed term to «الوفاق الثلاثي» so the marked answer is correct.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0074",
+  "verdict": "ok",
+  "question": "من كان أصغر رئيس وزراء بريطاني؟",
+  "options": [
+   "توماس مور",
+   "توني بلير",
+   "ويليام بيت (الأصغر)",
+   "بنجامن ديزرائيلي"
+  ],
+  "answer": 2,
+  "explanation": "تولى ويليام بيت الأصغر رئاسة وزراء بريطانيا عام 1783 وعمره 24 عامًا، فكان أصغر من شغل هذا المنصب. وقد قاد بريطانيا في سنوات حروبها مع فرنسا الثورية.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0075",
+  "verdict": "ok",
+  "question": "من هو آخر شخص قتله الحجاج بن يوسف الثقفي؟",
+  "options": [
+   "أحمد بن حنبل",
+   "سعيد بن جبير",
+   "مالك بن أنس",
+   "علي بن أبي طالب"
+  ],
+  "answer": 1,
+  "explanation": "كان التابعي سعيد بن جبير آخر من قتله الحجاج بن يوسف الثقفي سنة 95 للهجرة. وتوفي الحجاج بعده بمدة قصيرة في السنة نفسها.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0076",
+  "verdict": "ok",
+  "question": "ما هو اسم الحرب التي دارت بين الشمال والجنوب في الولايات المتحدة؟",
+  "options": [
+   "حرب الاستقلال الأمريكية",
+   "الحرب العالمية الأولى",
+   "الحرب العالمية الثانية",
+   "الحرب الأهلية الأمريكية"
+  ],
+  "answer": 3,
+  "explanation": "دارت الحرب الأهلية الأمريكية بين الولايات الشمالية والولايات الجنوبية الانفصالية بين عامي 1861 و1865. وانتهت بانتصار الشمال وإلغاء الرق في الولايات المتحدة.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0077",
+  "verdict": "fixed",
+  "question": "ما الإقليم الإيراني الذي قاعدته رشت، وتُعرف مناطقه الجبلية بالديلم؟",
+  "options": [
+   "بلوشستان",
+   "جيلان",
+   "فارس",
+   "كردستان"
+  ],
+  "answer": 1,
+  "explanation": "جيلان إقليم إيراني يقع على الساحل الجنوبي الغربي لبحر قزوين، وعاصمته مدينة رشت. وعُرفت مناطقه الجبلية قديمًا ببلاد الديلم التي خرج منها البويهيون.",
+  "changes": "Fixed hamza «إسمه» by rephrasing.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0078",
+  "verdict": "fixed",
+  "question": "تقول إحدى النظريات إن اسم سوريا مشتق من «سيريون»، فما الذي كان يدل عليه هذا الاسم؟",
+  "options": [
+   "جبل الشيخ (حرمون) عند الصيدونيين",
+   "نهر العاصي",
+   "مدينة دمشق",
+   "ساحل فينيقيا"
+  ],
+  "answer": 1,
+  "explanation": "ترى إحدى النظريات أن اسم سوريا مشتق من «سيريون»، وهو الاسم الذي أطلقه الصيدونيون على جبل الشيخ (حرمون). أما النظرية الأشهر فترى أن الاسم مشتق من «آشور».",
+  "changes": "Original depended on missing context ('another theory'); rewritten as a self-contained question with new options.",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Name_of_Syria"
+  ]
+ },
+ {
+  "id": "ar-history-0079",
+  "verdict": "ok",
+  "question": "من كان أول إمبراطور للصين؟",
+  "options": [
+   "كونفوشيوس",
+   "تشين شي هوانغ",
+   "سون يات سين",
+   "هان وو دي"
+  ],
+  "answer": 1,
+  "explanation": "تشين شي هوانغ أول إمبراطور للصين الموحدة، وقد وحّد الممالك المتحاربة عام 221 قبل الميلاد. ووحّد المقاييس والكتابة والعملة، وبدأ ربط أجزاء من سور الصين العظيم.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0080",
+  "verdict": "fixed",
+  "question": "في أي دولة حالية تقع منطقة معركة واترلو؟",
+  "options": [
+   "بلجيكا",
+   "هولندا",
+   "ألمانيا",
+   "فرنسا"
+  ],
+  "answer": 0,
+  "explanation": "وقعت معركة واترلو عام 1815 قرب بلدة واترلو جنوب بروكسل في بلجيكا الحالية. وكانت المنطقة آنذاك جزءًا من المملكة المتحدة للأراضي المنخفضة.",
+  "changes": "Added 'present-day' because in 1815 the site belonged to the United Kingdom of the Netherlands (option «هولندا» would be arguable).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0081",
+  "verdict": "fixed",
+  "question": "أين أجرت فرنسا آخر تجاربها النووية؟",
+  "options": [
+   "سريلانكا",
+   "بولينيزيا الفرنسية",
+   "جزر الكناري",
+   "الجزائر"
+  ],
+  "answer": 1,
+  "explanation": "أجرت فرنسا آخر تجاربها النووية عام 1996 في جزيرة موروروا المرجانية ببولينيزيا الفرنسية في المحيط الهادئ. أما أولى تجاربها فكانت في صحراء الجزائر عام 1960.",
+  "changes": "Marked answer «جزر غوايانا» was wrong; last French tests (1996) were at Mururoa, French Polynesia. Replaced option text; fixed question spacing.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/France_and_weapons_of_mass_destruction"
+  ]
+ },
+ {
+  "id": "ar-history-0082",
+  "verdict": "fixed",
+  "question": "كان تقاسم مياه نهر الغانج المقدس لدى الهندوس محل نزاع كبير بين أي دولتين؟",
+  "options": [
+   "الهند والصين",
+   "الهند وباكستان",
+   "الهند وميانمار",
+   "الهند وبنغلاديش"
+  ],
+  "answer": 3,
+  "explanation": "نشأ نزاع طويل بين الهند وبنغلاديش حول تقاسم مياه نهر الغانج بعد بناء الهند سد فاراكا. وقد وقّع البلدان معاهدة لتقاسم المياه عام 1996.",
+  "changes": "Removed Latin commas; clarified wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0083",
+  "verdict": "fixed",
+  "question": "من مؤسس الإمارة الأموية في الأندلس بعد دخوله قرطبة عام 756م؟",
+  "options": [
+   "الوليد الأول",
+   "محمد الأول",
+   "عبد الرحمن الأول",
+   "يوسف بن تاشفين"
+  ],
+  "answer": 2,
+  "explanation": "دخل عبد الرحمن الأول المعروف بعبد الرحمن الداخل قرطبة عام 756م وأسس الإمارة الأموية في الأندلس. وقد لُقّب بصقر قريش لنجاته من العباسيين وإحيائه الحكم الأموي.",
+  "changes": "Question wrongly said his arrival ended the Umayyad caliphate of Córdoba (he founded the Umayyad emirate); rewritten. Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0084",
+  "verdict": "fixed",
+  "question": "ما أول عاصمة لمملكة إيطاليا بعد إعلان توحيدها عام 1861؟",
+  "options": [
+   "بولونيا",
+   "تورين",
+   "روما",
+   "نابولي"
+  ],
+  "answer": 1,
+  "explanation": "كانت تورينو أول عاصمة لمملكة إيطاليا عند إعلانها عام 1861، ثم انتقلت العاصمة إلى فلورنسا عام 1865. وأصبحت روما العاصمة بعد ضمها عام 1871.",
+  "changes": "'Old capital of Italy' was ambiguous (Rome is also ancient capital); made specific.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0085",
+  "verdict": "ok",
+  "question": "ما هو اسم المعركة التي انتصر فيها صلاح الدين الأيوبي على الصليبيين؟",
+  "options": [
+   "معركة حطين",
+   "معركة القادسية",
+   "معركة عين جالوت",
+   "معركة اليرموك"
+  ],
+  "answer": 0,
+  "explanation": "انتصر صلاح الدين الأيوبي على الصليبيين في معركة حطين عام 1187م. ومهّد هذا النصر لاستعادة بيت المقدس في العام نفسه.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0086",
+  "verdict": "fixed",
+  "question": "في أي مدينة نشأ مصطلح «البورصة» نسبة إلى عائلة فان دير بورس؟",
+  "options": [
+   "نيويورك",
+   "لندن",
+   "طوكيو",
+   "بروج"
+  ],
+  "answer": 3,
+  "explanation": "كان التجار في مدينة بروج يجتمعون في القرن الخامس عشر أمام نزل عائلة فان دير بورس، ومنها اشتُق مصطلح البورصة. أما أول بورصة حديثة للأسهم فقد ظهرت في أمستردام عام 1602.",
+  "changes": "Marked answer «بروكسل» was wrong and 'first financial market' is ambiguous (Bruges/Antwerp/Amsterdam). Rewrote question to the origin of the term 'bourse' (Bruges).",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stock_exchange"
+  ]
+ },
+ {
+  "id": "ar-history-0087",
+  "verdict": "fixed",
+  "question": "من أي أسرة حاكمة كان مؤسس الإمبراطورية الصينية الموحدة عام 221 قبل الميلاد؟",
+  "options": [
+   "أسرة تانغ",
+   "أسرة هان",
+   "أسرة تشين",
+   "أسرة مينغ"
+  ],
+  "answer": 2,
+  "explanation": "أسس تشين شي هوانغ من أسرة تشين الإمبراطورية الصينية الموحدة عام 221 قبل الميلاد. ويُعتقد أن اسم «الصين» في اللغات الأوروبية مشتق من اسم هذه الأسرة.",
+  "changes": "Options used «قيصر» (Caesar), which is wrong for Chinese rulers; rewrote as dynasties.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0088",
+  "verdict": "fixed",
+  "question": "ما المدينة التي صارت عاصمة الإمارة الأموية في الأندلس؟",
+  "options": [
+   "إشبيلية",
+   "غرناطة",
+   "قرطبة",
+   "طليطلة"
+  ],
+  "answer": 2,
+  "explanation": "اتخذ عبد الرحمن الداخل قرطبة عاصمة للإمارة الأموية في الأندلس عام 756م. وبلغت المدينة أوج ازدهارها في عهد الخلافة الأموية في القرن العاشر الميلادي.",
+  "changes": "Original said the capital was 'founded' after Tariq's victory (Córdoba already existed; Seville was briefly the first seat). Rephrased; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0089",
+  "verdict": "fixed",
+  "question": "عندما زحف الروم نحو الشام قبيل معركة اليرموك، ماذا اقترح يزيد بن أبي سفيان وفق بعض الروايات؟",
+  "options": [
+   "إرسالهم إلى مدينة أنطاكية",
+   "إدخال النساء والأطفال إلى مدينة حمص لحمايتهم",
+   "التفاوض مع الروم لتجنب القتال",
+   "إحراق المدينة قبل الخروج منها"
+  ],
+  "answer": 1,
+  "explanation": "تذكر بعض روايات الفتوح أن يزيد بن أبي سفيان أشار بإدخال النساء والأطفال مدينة حمص لحمايتهم قبل مواجهة الروم. وانتهى الأمر بتجمع المسلمين قرب اليرموك حيث هزموا الروم عام 15 للهجرة.",
+  "changes": "Vague 'nearby battle' clarified; added 4th option. LOW: could not verify this report online; based on narrations in futuh literature.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0090",
+  "verdict": "fixed",
+  "question": "من القائد الياباني الذي أكمل توحيد اليابان عام 1590؟",
+  "options": [
+   "تويوتومي هيديوشي",
+   "توكوغاوا إياسو",
+   "أودا نوبوناغا",
+   "ميناموتو يوريتومو"
+  ],
+  "answer": 0,
+  "explanation": "أكمل تويوتومي هيديوشي توحيد اليابان عام 1590 مستكملًا ما بدأه أودا نوبوناغا. ثم أسس توكوغاوا إياسو بعدهما حكم الشوغونية الذي استمر حتى عام 1868.",
+  "changes": "Ambiguous: Nobunaga, Hideyoshi and Ieyasu are all called unifiers. Question now specifies completing unification in 1590, so answer changed from Oda Nobunaga to Toyotomi Hideyoshi.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi"
+  ]
+ },
+ {
+  "id": "ar-history-0091",
+  "verdict": "fixed",
+  "question": "بمَ اشتهر الملك سرجون الأكدي في التاريخ؟",
+  "options": [
+   "تأسيس أول إمبراطورية موحدة في بلاد الرافدين",
+   "اختراع الكتابة المسمارية",
+   "بناء الأهرامات",
+   "سنّ شريعة قانونية منقوشة على مسلة"
+  ],
+  "answer": 0,
+  "explanation": "أسس سرجون الأكدي في القرن الرابع والعشرين قبل الميلاد الإمبراطورية الأكدية التي تُعد أول إمبراطورية وحّدت مدن بلاد الرافدين. واتخذ مدينة أكاد عاصمة له، وامتد نفوذه من الخليج العربي إلى البحر المتوسط.",
+  "changes": "Original options were vague and the marked one was unverifiable (reign length/architecture); rewrote question and options around his best-known achievement. [Main check: answer index corrected from 2 (pyramids) to 0.]",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0092",
+  "verdict": "fixed",
+  "question": "كم سنة تقريبًا استغرقت رحلة السير فرانسيس دريك حول العالم التي انتهت عام 1580؟",
+  "options": [
+   "7 سنوات",
+   "3 سنوات",
+   "10 سنوات",
+   "5 سنوات"
+  ],
+  "answer": 1,
+  "explanation": "أبحر فرانسيس دريك من إنجلترا عام 1577 وعاد إليها عام 1580، فاستغرقت رحلته نحو 3 سنوات. وكانت ثاني رحلة تدور حول العالم بعد حملة ماجلان، وأول رحلة يكملها قائدها حتى نهايتها.",
+  "changes": "Question wrongly called Drake's voyage the 'first' around the world (Magellan-Elcano was first); rephrased; removed trailing periods in options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0093",
+  "verdict": "fixed",
+  "question": "من صاحب الشريعة القانونية الشهيرة المنقوشة على مسلة حجرية في بابل القديمة؟",
+  "options": [
+   "سولون في اليونان",
+   "رمسيس في مصر",
+   "حمورابي في العراق",
+   "أشوكا في الهند"
+  ],
+  "answer": 2,
+  "explanation": "وضع الملك البابلي حمورابي في القرن الثامن عشر قبل الميلاد شريعته الشهيرة المنقوشة على مسلة من البازلت المحفوظة في متحف اللوفر. وتوجد شرائع أقدم منها، مثل شريعة أور نمو السومرية.",
+  "changes": "Original claimed Hammurabi made the 'first legal code' (Ur-Nammu's is older); rephrased; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0094",
+  "verdict": "ok",
+  "question": "من هو عضو الحزب النازي الذي كان يُعرف بأنه المهندس الأول للرايخ الثالث لأدولف هتلر؟",
+  "options": [
+   "ألبرت سبير",
+   "رودولف هيس",
+   "هيرمان جورينج",
+   "جوزيف منجيل"
+  ],
+  "answer": 0,
+  "explanation": "كان ألبرت شبير المهندس المعماري المفضل لدى هتلر، ثم تولى وزارة التسليح والإنتاج الحربي. وحُكم عليه في محاكمات نورنبرغ بالسجن عشرين عامًا.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0095",
+  "verdict": "fixed",
+  "question": "أي بلد في الكاريبي أدى دورًا رئيسيًا في أزمة الصواريخ أثناء الحرب الباردة؟",
+  "options": [
+   "بورتوريكو",
+   "كوبا",
+   "الدومينيكان",
+   "هايتي"
+  ],
+  "answer": 1,
+  "explanation": "اندلعت أزمة الصواريخ الكوبية عام 1962 عندما نشر الاتحاد السوفيتي صواريخ نووية في كوبا. وانتهت الأزمة بسحب الصواريخ مقابل تعهد أمريكي بعدم غزو الجزيرة.",
+  "changes": "«مشكلة الصواريخ»→«أزمة الصواريخ»; «شغل دورًا»→«أدى دورًا».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0096",
+  "verdict": "fixed",
+  "question": "ما الوحدة العسكرية المكلفة بحماية البابا منذ عام 1506؟",
+  "options": [
+   "اللواء الأجنبي الفرنسي",
+   "الحرس السويسري في الفاتيكان",
+   "حرس اسكتلندي",
+   "الحرس الملكي الإسباني"
+  ],
+  "answer": 1,
+  "explanation": "يتولى الحرس السويسري حماية البابا منذ تأسيسه عام 1506، ويُعد من أقدم الوحدات العسكرية العاملة في العالم. ويشتهر أفراده بزيهم المخطط بالأزرق والأحمر والأصفر.",
+  "changes": "Original date 1400 was wrong (founded 1506) and 'oldest official European army' disputed; rephrased.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pontifical_Swiss_Guard"
+  ]
+ },
+ {
+  "id": "ar-history-0097",
+  "verdict": "fixed",
+  "question": "ما الدولة الأوروبية التي كانت تستعمر فيتنام حين أُعلن استقلالها عام 1945؟",
+  "options": [
+   "الصين",
+   "اليابان",
+   "بريطانيا",
+   "فرنسا"
+  ],
+  "answer": 3,
+  "explanation": "كانت فيتنام جزءًا من الهند الصينية الفرنسية، وأعلن هو تشي منه استقلالها في 2 سبتمبر 1945. ولم تعترف فرنسا بذلك، فاندلعت حرب الهند الصينية التي انتهت بهزيمتها عام 1954.",
+  "changes": "Japan occupied Vietnam in 1945 (and Ho said independence was wrested from Japan), so 'Japan' was arguable; added «الأوروبية».",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0098",
+  "verdict": "remove",
+  "question": "كم كان عدد الجنود في كل جيش من الجيوش الإسلامية الأربعة التي وُجِّهت إلى بلاد الشام؟",
+  "options": [
+   "15,000 مقاتل",
+   "8,000 مقاتل",
+   "12,000 مقاتل",
+   "10,000 مقاتل"
+  ],
+  "answer": 1,
+  "explanation": "تختلف المصادر التاريخية في عدد جنود كل جيش من الجيوش الأربعة التي وجهها أبو بكر الصديق إلى الشام. ولذلك لا يمكن الجزم برقم واحد صحيح لكل جيش.",
+  "changes": "REMOVE: sources disagree on the size of each of the four armies (figures such as 5,000, 7,000, 7,500 are given); 8,000 cannot be confirmed as the single correct answer.",
+  "confidence": "low",
+  "sources": [
+   "https://ar.wikisource.org/wiki/%D8%B5%D9%81%D8%AD%D8%A9:%D8%A3%D8%A8%D9%88_%D8%A8%D9%83%D8%B1_%D8%A7%D9%84%D8%B5%D8%AF%D9%8A%D9%82_%D8%A3%D9%88%D9%84_%D8%A7%D9%84%D8%AE%D9%84%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B4%D8%AF%D9%8A%D9%86.pdf/148"
+  ]
+ },
+ {
+  "id": "ar-history-0099",
+  "verdict": "ok",
+  "question": "ما هي آخر سلالة في الصين؟",
+  "options": [
+   "سلالة هان",
+   "سلالة سونغ",
+   "سلالة تانغ",
+   "سلالة تشينغ"
+  ],
+  "answer": 3,
+  "explanation": "كانت سلالة تشينغ آخر سلالة إمبراطورية حكمت الصين من عام 1644 حتى 1912. وسقطت إثر ثورة شينهاي، وكان بويي آخر أباطرتها.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0100",
+  "verdict": "fixed",
+  "question": "من الرحالة والجغرافي صاحب كتاب «وصف إفريقيا»؟",
+  "options": [
+   "الخوارزمي",
+   "ابن بطوطة",
+   "الحسن الوزان (ليون الإفريقي)",
+   "الإدريسي"
+  ],
+  "answer": 2,
+  "explanation": "ألّف الحسن بن محمد الوزان كتاب «وصف إفريقيا» في القرن السادس عشر، وعُرف في أوروبا باسم ليون الإفريقي. وقد وُلد في غرناطة ونشأ في فاس، ثم أسره قراصنة وقُدّم إلى البابا في روما.",
+  "changes": "Statement turned into question; fixed «افريقيا»; answer option renamed to his standard names; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0101",
+  "verdict": "ok",
+  "question": "من قاد القوات البولندية - الألمانية - النمساوية في معركة فيينا؟",
+  "options": [
+   "الإمبراطور تشارلز الخامس",
+   "القيصر بيتر العظيم",
+   "الملك يوحنا الثالث سوبيسكي",
+   "الملك لويس الرابع عشر"
+  ],
+  "answer": 2,
+  "explanation": "قاد ملك بولندا يوحنا الثالث سوبيسكي القوات المتحالفة التي فكّت الحصار العثماني عن فيينا عام 1683. وكان انتصاره بداية تراجع التوسع العثماني في وسط أوروبا.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0102",
+  "verdict": "ok",
+  "question": "في أي بلد ولد ابن خلدون؟",
+  "options": [
+   "في تونس",
+   "في فرنسا",
+   "في اليونان",
+   "في الهند"
+  ],
+  "answer": 0,
+  "explanation": "وُلد العلامة عبد الرحمن بن خلدون في مدينة تونس عام 1332م. ويُعد من مؤسسي علم الاجتماع، وأشهر مؤلفاته «المقدمة».",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0103",
+  "verdict": "fixed",
+  "question": "من أي ميناء فرنسي جرى الإجلاء البريطاني عام 1940 المعروف بعملية دينامو؟",
+  "options": [
+   "شيربورج",
+   "دونكيرك",
+   "بريست",
+   "طولون"
+  ],
+  "answer": 1,
+  "explanation": "جرت عملية دينامو بين أواخر مايو وأوائل يونيو 1940، وأُجلي خلالها أكثر من 330 ألف جندي من الحلفاء من ميناء دونكيرك وشواطئه. وشاركت فيها مئات السفن المدنية الصغيرة إلى جانب السفن الحربية.",
+  "changes": "Rewrote garbled question; removed Latin commas.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0104",
+  "verdict": "ok",
+  "question": "من كان القائد العسكري البريطاني الذي هزم نابليون في معركة واترلو؟",
+  "options": [
+   "الأدميرال نيلسون",
+   "اللورد كيتشنر",
+   "الجنرال مونتغمري",
+   "الدوق ويلينغتون"
+  ],
+  "answer": 3,
+  "explanation": "هزم دوق ولينغتون نابليون في معركة واترلو عام 1815 بمساعدة الجيش البروسي. أما الأدميرال نيلسون فقد اشتهر بانتصاره البحري في معركة الطرف الأغر عام 1805.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0105",
+  "verdict": "fixed",
+  "question": "في أي عام أعلنت الولايات المتحدة استقلالها عن بريطانيا؟",
+  "options": [
+   "في عام 1765",
+   "في عام 1776",
+   "في عام 1799",
+   "في عام 1783"
+  ],
+  "answer": 1,
+  "explanation": "أُعلن استقلال الولايات المتحدة في 4 يوليو 1776 بإقرار وثيقة إعلان الاستقلال. أما اعتراف بريطانيا الرسمي بالاستقلال فجاء بمعاهدة باريس عام 1783.",
+  "changes": "Grammar fix «تمت الاستقلال»; specified 'declared' because 1783 (recognition) was arguably correct.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0106",
+  "verdict": "ok",
+  "question": "من كان القائد العسكري الذي عبر جبال الألب بالفيلة؟",
+  "options": [
+   "يوليوس قيصر",
+   "الإسكندر الأكبر",
+   "أتيلا الهوني",
+   "هانيبال"
+  ],
+  "answer": 3,
+  "explanation": "عبر القائد القرطاجي هانيبال جبال الألب بجيشه وفيلته عام 218 قبل الميلاد لمهاجمة روما. وكان ذلك خلال الحرب البونيقية الثانية بين قرطاج وروما.",
+  "changes": "Added explanation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0107",
+  "verdict": "fixed",
+  "question": "أي دولة انتصرت في معركة ميدواي البحرية عام 1942 خلال الحرب العالمية الثانية؟",
+  "options": [
+   "الولايات المتحدة",
+   "اليابان",
+   "بريطانيا",
+   "ألمانيا"
+  ],
+  "answer": 0,
+  "explanation": "انتصرت البحرية الأمريكية في معركة ميدواي في يونيو 1942 وأغرقت أربع حاملات طائرات يابانية. وتُعد المعركة نقطة تحول في حرب المحيط الهادئ.",
+  "changes": "True/false question rewritten into a 4-option question with the same fact (Japan lost; US won).",
+  "confidence": "high",
+  "sources": []
+ }
+]

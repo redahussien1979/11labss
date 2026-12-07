@@ -1,0 +1,2377 @@
+[
+ {
+  "id": "ar-history-1284",
+  "verdict": "fixed",
+  "question": "ما الحزب السوداني الذي تأسس عام 1945م؟",
+  "options": [
+   "الحزب الوطني الاتحادي",
+   "الحزب الشيوعي السوداني",
+   "حزب الأمة السوداني",
+   "حزب المؤتمر الوطني"
+  ],
+  "answer": 2,
+  "explanation": "تأسس حزب الأمة السوداني عام 1945م بدعم من السيد عبد الرحمن المهدي ورفع شعار السودان للسودانيين. وقد صار من أبرز الأحزاب السياسية في السودان بعد الاستقلال عام 1956م.",
+  "changes": "Replaced vague 'حزب الاتحاد' (several unionist groups existed in the 1940s) with National Unionist Party (1952); clarified Communist Party; added 4th option (NCP).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1285",
+  "verdict": "fixed",
+  "question": "من رئيس الوزراء المصري الذي اغتيل عام 1945م؟",
+  "options": [
+   "بطرس غالي",
+   "محمود فهمي النقراشي",
+   "أحمد ماهر باشا",
+   "مصطفى النحاس"
+  ],
+  "answer": 2,
+  "explanation": "اغتيل أحمد ماهر باشا في فبراير 1945م داخل مبنى البرلمان بعد إعلانه دخول مصر الحرب ضد دول المحور. وقد خلفه في رئاسة الوزراء محمود فهمي النقراشي الذي اغتيل بدوره عام 1948م.",
+  "changes": "Minor wording; full name for Nuqrashi; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1286",
+  "verdict": "fixed",
+  "question": "متى استقل لبنان؟",
+  "options": [
+   "في مايو 1948م",
+   "في يناير 1950م",
+   "في 22 نوفمبر 1943م",
+   "في أبريل 1920م"
+  ],
+  "answer": 2,
+  "explanation": "أعلن استقلال لبنان عن الانتداب الفرنسي في 22 نوفمبر 1943م بعد الإفراج عن رجال الاستقلال المعتقلين في قلعة راشيا. أما جلاء آخر الجنود الفرنسيين عن لبنان فتم في ديسمبر 1946م.",
+  "changes": "WRONG ANSWER fixed: marked option 'December 1946' (French troop evacuation) replaced with correct independence date 22 Nov 1943; added 4th option; grammar استقلت->استقل.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1287",
+  "verdict": "fixed",
+  "question": "متى انضم المغرب إلى جامعة الدول العربية؟",
+  "options": [
+   "في مايو 1950م",
+   "في يناير 1960م",
+   "في أكتوبر 1958م",
+   "في مارس 1945م"
+  ],
+  "answer": 2,
+  "explanation": "انضم المغرب إلى جامعة الدول العربية في الأول من أكتوبر 1958م بعد نحو عامين من استقلاله عن فرنسا. وقد انضمت تونس إلى الجامعة في العام نفسه.",
+  "changes": "WRONG ANSWER fixed: marked 'April 1958' corrected to October 1958 (joined 1 Oct 1958); added 4th option; grammar.",
+  "confidence": "high",
+  "sources": [
+   "https://www.britannica.com/topic/Arab-League",
+   "https://areq.net/m/الدول_الأعضاء_في_جامعة_الدول_العربية.html"
+  ]
+ },
+ {
+  "id": "ar-history-1288",
+  "verdict": "fixed",
+  "question": "ما المجزرة التي وقعت في فلسطين في أبريل 1948م؟",
+  "options": [
+   "مجزرة صبرا وشاتيلا",
+   "مجزرة كفر قاسم",
+   "مجزرة دير ياسين",
+   "مجزرة قبية"
+  ],
+  "answer": 2,
+  "explanation": "وقعت مجزرة دير ياسين في 9 أبريل 1948م حين هاجمت عصابات صهيونية القرية الواقعة غرب القدس وقتلت عددًا كبيرًا من سكانها. وقد أسهمت أخبارها في تهجير كثير من الفلسطينيين من قراهم.",
+  "changes": "Spelling إبريل->أبريل; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1289",
+  "verdict": "fixed",
+  "question": "في أي يوم أُعلن قيام دولة إسرائيل؟",
+  "options": [
+   "في 1 يناير 1948م",
+   "في 5 يونيو 1967م",
+   "في 14 مايو 1948م",
+   "في 29 نوفمبر 1947م"
+  ],
+  "answer": 2,
+  "explanation": "أعلن ديفيد بن غوريون رئيس الوكالة اليهودية قيام دولة إسرائيل في 14 مايو 1948م قبيل انتهاء الانتداب البريطاني على فلسطين. وفي اليوم التالي بدأت الحرب العربية الإسرائيلية الأولى.",
+  "changes": "Simplified question wording (declaration was read by Ben-Gurion at the People's Council); added 4th option (partition resolution date).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1290",
+  "verdict": "fixed",
+  "question": "من رئيس الوزراء المصري الذي اغتيل في ديسمبر 1948م؟",
+  "options": [
+   "أحمد ماهر باشا",
+   "مصطفى النحاس",
+   "محمود فهمي النقراشي",
+   "إسماعيل صدقي"
+  ],
+  "answer": 2,
+  "explanation": "اغتيل محمود فهمي النقراشي في 28 ديسمبر 1948م داخل مبنى وزارة الداخلية بالقاهرة. وجاء اغتياله بعد أيام من إصداره قرارًا بحل جماعة الإخوان المسلمين.",
+  "changes": "Full name; minor wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1291",
+  "verdict": "fixed",
+  "question": "متى قُبلت إسرائيل عضوًا في الأمم المتحدة؟",
+  "options": [
+   "في مايو 1948م",
+   "في أكتوبر 1973م",
+   "في 11 مايو 1949م",
+   "في يونيو 1967م"
+  ],
+  "answer": 2,
+  "explanation": "قُبلت إسرائيل عضوًا في الأمم المتحدة في 11 مايو 1949م بموجب قرار الجمعية العامة رقم 273. وكانت محاولتها الأولى للانضمام قد رُفضت في مجلس الأمن أواخر عام 1948م.",
+  "changes": "WRONG DATE fixed: admission was 11 May 1949 (not 12 May); added 4th option; wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1292",
+  "verdict": "fixed",
+  "question": "متى أُلغيت الملكية رسميًا في مصر؟",
+  "options": [
+   "في 23 يوليو 1952م",
+   "في 15 مايو 1971م",
+   "في 18 يونيو 1953م",
+   "في 26 يوليو 1956م"
+  ],
+  "answer": 2,
+  "explanation": "أعلن مجلس قيادة الثورة إلغاء الملكية وقيام الجمهورية في 18 يونيو 1953م وتولى محمد نجيب رئاستها. وبذلك انتهى حكم أسرة محمد علي الذي استمر نحو 148 عامًا.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1293",
+  "verdict": "fixed",
+  "question": "من مؤسس المملكة العربية السعودية؟",
+  "options": [
+   "الملك فهد",
+   "الملك فيصل",
+   "الملك عبد العزيز آل سعود",
+   "الملك سعود"
+  ],
+  "answer": 2,
+  "explanation": "وحّد الملك عبد العزيز آل سعود معظم أنحاء شبه الجزيرة العربية بعد استعادة الرياض عام 1902م. ثم أعلن قيام المملكة العربية السعودية باسمها الحالي عام 1932م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1294",
+  "verdict": "fixed",
+  "question": "في أي عام توفي الملك عبد العزيز آل سعود؟",
+  "options": [
+   "عام 1932م",
+   "عام 1945م",
+   "عام 1953م",
+   "عام 1964م"
+  ],
+  "answer": 2,
+  "explanation": "توفي الملك عبد العزيز آل سعود في 9 نوفمبر 1953م في الطائف ودُفن في الرياض. وقد خلفه في الحكم ابنه الملك سعود بن عبد العزيز.",
+  "changes": "Birth date is disputed in sources (1875/1876/1880), so question rewritten to ask only the undisputed death year; options rebuilt as years.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1295",
+  "verdict": "fixed",
+  "question": "ما القرار الذي اتخذه مجلس قيادة الثورة في مصر في يناير 1953م؟",
+  "options": [
+   "تأميم قناة السويس",
+   "إعلان الجمهورية",
+   "حل جميع الأحزاب السياسية",
+   "توقيع اتفاقية الجلاء"
+  ],
+  "answer": 2,
+  "explanation": "أصدر مجلس قيادة الثورة في يناير 1953م قرارًا بحل جميع الأحزاب السياسية وأعلن فترة انتقالية مدتها ثلاث سنوات. وبعدها أسس هيئة التحرير تنظيمًا سياسيًا بديلًا.",
+  "changes": "Sources differ on the exact day (15-18 Jan 1953), so date changed to 'January 1953'; shortened option; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Egyptian_Revolutionary_Command_Council"
+  ]
+ },
+ {
+  "id": "ar-history-1296",
+  "verdict": "fixed",
+  "question": "متى أُعفي اللواء محمد نجيب نهائيًا من رئاسة الجمهورية؟",
+  "options": [
+   "عام 1952م",
+   "عام 1956م",
+   "في 14 نوفمبر 1954م",
+   "عام 1958م"
+  ],
+  "answer": 2,
+  "explanation": "أعفى مجلس قيادة الثورة محمد نجيب نهائيًا من منصبه في 14 نوفمبر 1954م ووُضع تحت الإقامة الجبرية. وكان قد قدّم استقالته في فبراير 1954م ثم عاد إلى منصبه بعد أيام.",
+  "changes": "WRONG ANSWER fixed: marked 24 Feb 1954 was a brief resignation crisis (he was reinstated); final removal was 14 Nov 1954; added 'نهائيًا'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1297",
+  "verdict": "fixed",
+  "question": "ما سبب وفاة المشير عبد الحكيم عامر عام 1967م وفق الرواية الرسمية؟",
+  "options": [
+   "الاغتيال بالرصاص",
+   "حادث طائرة",
+   "الانتحار",
+   "الإعدام"
+  ],
+  "answer": 2,
+  "explanation": "أعلنت السلطات المصرية أن المشير عبد الحكيم عامر انتحر بالسم في 14 سبتمبر 1967م بعد اتهامه بالتآمر عقب هزيمة يونيو. ولا تزال أسرته تشكك في هذه الرواية الرسمية.",
+  "changes": "Cause of death is disputed (family alleges murder), so question now asks for the official account; options made parallel; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1298",
+  "verdict": "fixed",
+  "question": "من الذي أضرم النار في المسجد الأقصى في 21 أغسطس 1969م؟",
+  "options": [
+   "جندي إسرائيلي",
+   "مستوطن فرنسي",
+   "أسترالي يدعى دينيس مايكل روهان",
+   "سائح بريطاني"
+  ],
+  "answer": 2,
+  "explanation": "أضرم الأسترالي دينيس مايكل روهان النار في المسجد الأقصى فأتت على منبر صلاح الدين الأيوبي. وقد كان هذا الحريق دافعًا لتأسيس منظمة المؤتمر الإسلامي في العام نفسه.",
+  "changes": "FACT fixed: Rohan was an Australian Christian, not Jewish; replaced vague 'مجهول'; full name; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1299",
+  "verdict": "fixed",
+  "question": "متى توفي الرئيس جمال عبد الناصر؟",
+  "options": [
+   "عام 1967م",
+   "عام 1973م",
+   "في 28 سبتمبر 1970م",
+   "عام 1975م"
+  ],
+  "answer": 2,
+  "explanation": "توفي جمال عبد الناصر في 28 سبتمبر 1970م إثر نوبة قلبية بعد انتهاء القمة العربية الطارئة بالقاهرة. وقد خلفه في رئاسة مصر نائبه محمد أنور السادات.",
+  "changes": "Format; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1300",
+  "verdict": "fixed",
+  "question": "من الذي اغتال الملك فيصل بن عبد العزيز عام 1975م؟",
+  "options": [
+   "ضابط في الجيش",
+   "أحد حراسه الشخصيين",
+   "ابن أخيه الأمير فيصل بن مساعد",
+   "دبلوماسي أجنبي"
+  ],
+  "answer": 2,
+  "explanation": "اغتال الأمير فيصل بن مساعد بن عبد العزيز عمَّه الملك فيصل في 25 مارس 1975م بالرياض. وقد نُفّذ فيه حكم الإعدام في العام نفسه.",
+  "changes": "FACT fixed: the assassin was Faisal bin Musaid (nephew), not Musaid bin Abdulaziz; replaced vague 'مجهول'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1301",
+  "verdict": "fixed",
+  "question": "من الذي تولى الحكم بعد الملك فيصل بن عبد العزيز؟",
+  "options": [
+   "الملك فهد",
+   "الملك عبد الله",
+   "الملك خالد بن عبد العزيز",
+   "الملك سعود"
+  ],
+  "answer": 2,
+  "explanation": "تولى الملك خالد بن عبد العزيز الحكم بعد اغتيال أخيه الملك فيصل عام 1975م. واستمر حكمه حتى وفاته عام 1982م فخلفه الملك فهد.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1302",
+  "verdict": "fixed",
+  "question": "متى بدأت الحرب الأهلية في لبنان؟",
+  "options": [
+   "عام 1980م",
+   "عام 1970م",
+   "في 13 أبريل 1975م",
+   "عام 1982م"
+  ],
+  "answer": 2,
+  "explanation": "اندلعت الحرب الأهلية اللبنانية في 13 أبريل 1975م بحادثة حافلة عين الرمانة في ضواحي بيروت. واستمرت الحرب نحو خمسة عشر عامًا حتى انتهت فعليًا بعد اتفاق الطائف.",
+  "changes": "WRONG DATE fixed: war began 13 April 1975 (not 27 July 1975); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1303",
+  "verdict": "fixed",
+  "question": "كم استغرقت زيارة الرئيس السادات لإسرائيل عام 1977م؟",
+  "options": [
+   "24 ساعة",
+   "يومين كاملين",
+   "44 ساعة",
+   "أسبوعًا"
+  ],
+  "answer": 2,
+  "explanation": "استمرت زيارة السادات لإسرائيل نحو 44 ساعة بين 19 و21 نوفمبر 1977م وألقى خلالها خطابًا أمام الكنيست. وقد مهدت الزيارة لاتفاقيتي كامب ديفيد ثم لمعاهدة السلام عام 1979م.",
+  "changes": "Added year to question; clarified option; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://www.jta.org/archive/israel-bids-sadat-shalom-vlehitraot"
+  ]
+ },
+ {
+  "id": "ar-history-1304",
+  "verdict": "fixed",
+  "question": "متى وُقّعت اتفاقيتا كامب ديفيد؟",
+  "options": [
+   "عام 1973م",
+   "عام 1979م",
+   "في 17 سبتمبر 1978م",
+   "عام 1981م"
+  ],
+  "answer": 2,
+  "explanation": "وقّع السادات وبيغن اتفاقيتي كامب ديفيد في 17 سبتمبر 1978م في البيت الأبيض برعاية الرئيس الأمريكي جيمي كارتر. وتلتها معاهدة السلام المصرية الإسرائيلية في مارس 1979م.",
+  "changes": "Wording (Camp David Accords are two frameworks); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1305",
+  "verdict": "fixed",
+  "question": "متى توفي آية الله الخميني قائد الثورة الإسلامية الإيرانية؟",
+  "options": [
+   "عام 1980م",
+   "عام 1985م",
+   "في 3 يونيو 1989م",
+   "عام 1979م"
+  ],
+  "answer": 2,
+  "explanation": "توفي آية الله روح الله الخميني في 3 يونيو 1989م بعد عشر سنوات من قيادته الثورة الإيرانية. وقد خلفه علي خامنئي في منصب المرشد الأعلى.",
+  "changes": "Date format normalized; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1306",
+  "verdict": "fixed",
+  "question": "متى غزا العراق الكويت؟",
+  "options": [
+   "عام 1980م",
+   "عام 1991م",
+   "في 2 أغسطس 1990م",
+   "عام 1988م"
+  ],
+  "answer": 2,
+  "explanation": "اجتاحت القوات العراقية الكويت فجر 2 أغسطس 1990م بأمر من صدام حسين. وقد حُررت الكويت في فبراير 1991م على يد تحالف دولي.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1307",
+  "verdict": "fixed",
+  "question": "متى وقعت مجزرة الحرم الإبراهيمي في الخليل؟",
+  "options": [
+   "عام 1948م",
+   "عام 1967م",
+   "في 25 فبراير 1994م",
+   "عام 1982م"
+  ],
+  "answer": 2,
+  "explanation": "وقعت مجزرة الحرم الإبراهيمي فجر 25 فبراير 1994م حين أطلق المستوطن باروخ غولدشتاين النار على المصلين في صلاة الفجر خلال شهر رمضان. وقد قُتل فيها 29 مصليًا وجُرح العشرات.",
+  "changes": "Format; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1308",
+  "verdict": "fixed",
+  "question": "أين توفي الرئيس الصومالي السابق محمد سياد بري؟",
+  "options": [
+   "في الصومال",
+   "في كينيا",
+   "في نيجيريا",
+   "في مصر"
+  ],
+  "answer": 2,
+  "explanation": "توفي محمد سياد بري في المنفى بمدينة لاغوس النيجيرية في 2 يناير 1995م. وكان قد أُطيح بحكمه عام 1991م بعد أكثر من عشرين عامًا في السلطة.",
+  "changes": "Shortened correct option (moved date to explanation); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1309",
+  "verdict": "fixed",
+  "question": "متى ولد موسى أبو مرزوق القيادي في حركة حماس؟",
+  "options": [
+   "عام 1948م",
+   "عام 1960م",
+   "عام 1951م",
+   "عام 1956م"
+  ],
+  "answer": 2,
+  "explanation": "ولد موسى أبو مرزوق في 9 يناير 1951م في مخيم رفح لأسرة لاجئة من قرية يبنا. وقد كان أول رئيس للمكتب السياسي لحركة حماس.",
+  "changes": "WRONG ANSWER fixed: born 1951 (not 1953); added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mousa_Abu_Marzook"
+  ]
+ },
+ {
+  "id": "ar-history-1310",
+  "verdict": "fixed",
+  "question": "متى ولد الرئيس السوفيتي ميخائيل غورباتشوف؟",
+  "options": [
+   "عام 1920م",
+   "عام 1940م",
+   "عام 1931م",
+   "عام 1945م"
+  ],
+  "answer": 2,
+  "explanation": "ولد ميخائيل غورباتشوف في 2 مارس 1931م وكان آخر زعيم للاتحاد السوفيتي. وقد نال جائزة نوبل للسلام عام 1990م.",
+  "changes": "FACT fixed: Gorbachev was Soviet (not Russian) president; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1311",
+  "verdict": "fixed",
+  "question": "متى ولد الرئيس البنغلاديشي الأسبق ضياء الرحمن؟",
+  "options": [
+   "عام 1930م",
+   "عام 1940م",
+   "عام 1936م",
+   "عام 1945م"
+  ],
+  "answer": 2,
+  "explanation": "ولد ضياء الرحمن عام 1936م وتولى رئاسة بنغلاديش من 1977م حتى اغتياله عام 1981م. وهو مؤسس الحزب الوطني البنغلاديشي.",
+  "changes": "Spelling; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1312",
+  "verdict": "fixed",
+  "question": "متى ولد الملك الحسين بن طلال ملك الأردن الأسبق؟",
+  "options": [
+   "عام 1930م",
+   "عام 1940م",
+   "عام 1935م",
+   "عام 1945م"
+  ],
+  "answer": 2,
+  "explanation": "ولد الملك الحسين بن طلال في عمّان في 14 نوفمبر 1935م وتولى العرش عام 1953م. وقد حكم الأردن حتى وفاته عام 1999م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1313",
+  "verdict": "fixed",
+  "question": "متى ولد الرئيس الروسي الأسبق بوريس يلتسين؟",
+  "options": [
+   "عام 1925م",
+   "عام 1940م",
+   "عام 1931م",
+   "عام 1945م"
+  ],
+  "answer": 2,
+  "explanation": "ولد بوريس يلتسين في الأول من فبراير 1931م وكان أول رئيس لروسيا الاتحادية بعد تفكك الاتحاد السوفيتي. وقد استقال من منصبه في آخر يوم من عام 1999م.",
+  "changes": "Spelling; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1314",
+  "verdict": "fixed",
+  "question": "متى ولد رئيس وزراء مصر الأسبق محمود فهمي النقراشي؟",
+  "options": [
+   "عام 1870م",
+   "عام 1900م",
+   "عام 1888م",
+   "عام 1910م"
+  ],
+  "answer": 2,
+  "explanation": "ولد محمود فهمي النقراشي عام 1888م في الإسكندرية وترأس الحكومة المصرية مرتين. وقد اغتيل في ديسمبر 1948م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1315",
+  "verdict": "fixed",
+  "question": "في عهد أي رئيس أمريكي وقعت فضيحة إيران كونترا (إيران جيت)؟",
+  "options": [
+   "نيكسون",
+   "بوش الأب",
+   "ريغان",
+   "كارتر"
+  ],
+  "answer": 2,
+  "explanation": "تفجرت فضيحة إيران كونترا عام 1986م في عهد الرئيس رونالد ريغان. وقد كشفت عن بيع أسلحة سرًا لإيران وتحويل جزء من عائداتها لدعم متمردي الكونترا في نيكاراغوا.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1316",
+  "verdict": "fixed",
+  "question": "من مؤسس دولة باكستان الحديثة؟",
+  "options": [
+   "ذو الفقار علي بوتو",
+   "نواز شريف",
+   "محمد علي جناح",
+   "برويز مشرف"
+  ],
+  "answer": 2,
+  "explanation": "قاد محمد علي جناح الرابطة الإسلامية حتى قيام باكستان عام 1947م وصار أول حاكم عام لها. ويلقبه الباكستانيون بالقائد الأعظم.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1317",
+  "verdict": "fixed",
+  "question": "من قائد جيش المسلمين في معركة القادسية؟",
+  "options": [
+   "خالد بن الوليد",
+   "القعقاع بن عمرو",
+   "سعد بن أبي وقاص",
+   "المثنى بن حارثة"
+  ],
+  "answer": 2,
+  "explanation": "قاد سعد بن أبي وقاص جيش المسلمين في معركة القادسية بأمر من الخليفة عمر بن الخطاب فهزم الفرس هزيمة حاسمة. ثم فتح المدائن عاصمة الفرس بعد ذلك.",
+  "changes": "Original 'قاهر الفرس' is an informal epithet also applied to other commanders (e.g. Khalid); rewritten to the unambiguous fact (commander at Qadisiyyah); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1318",
+  "verdict": "fixed",
+  "question": "متى أُعدم رئيس الوزراء الباكستاني الأسبق ذو الفقار علي بوتو؟",
+  "options": [
+   "عام 1970م",
+   "عام 1985م",
+   "عام 1979م",
+   "عام 1975م"
+  ],
+  "answer": 2,
+  "explanation": "أُعدم ذو الفقار علي بوتو شنقًا في 4 أبريل 1979م في عهد الجنرال ضياء الحق. وكان قد شغل منصبي رئيس الجمهورية ورئيس الوزراء في باكستان.",
+  "changes": "At execution he was former PM (and earlier president); title adjusted; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1319",
+  "verdict": "fixed",
+  "question": "متى انضم الصومال إلى جامعة الدول العربية؟",
+  "options": [
+   "في يناير 1960م",
+   "في أكتوبر 1973م",
+   "في 14 فبراير 1974م",
+   "في مارس 1945م"
+  ],
+  "answer": 2,
+  "explanation": "انضم الصومال إلى جامعة الدول العربية في 14 فبراير 1974م بعد نحو أربعة عشر عامًا من استقلاله. وكانت موريتانيا قد انضمت قبله في نوفمبر 1973م.",
+  "changes": "Grammar; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1320",
+  "verdict": "fixed",
+  "question": "من طرفا معركة ملاذكرد عام 1071م؟",
+  "options": [
+   "المسلمون والفرس",
+   "العرب والتتار",
+   "السلاجقة والروم البيزنطيون",
+   "الأيوبيون والصليبيون"
+  ],
+  "answer": 2,
+  "explanation": "وقعت معركة ملاذكرد عام 1071م بين السلاجقة بقيادة السلطان ألب أرسلان والروم البيزنطيين بقيادة الإمبراطور رومانوس الرابع. وقد فتحت المعركة أبواب الأناضول أمام المسلمين.",
+  "changes": "Added year; options made parallel; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1321",
+  "verdict": "fixed",
+  "question": "من انتصر في معركة ملاذكرد عام 1071م؟",
+  "options": [
+   "الروم البيزنطيون",
+   "الفاطميون",
+   "السلاجقة",
+   "الصليبيون"
+  ],
+  "answer": 2,
+  "explanation": "انتصر السلاجقة بقيادة ألب أرسلان في معركة ملاذكرد وأسروا الإمبراطور البيزنطي رومانوس الرابع. وتُعد هذه المعركة بداية الوجود الإسلامي الدائم في الأناضول.",
+  "changes": "Options 'الروم' and 'البيزنطيون' were the same party; replaced; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1322",
+  "verdict": "fixed",
+  "question": "من أول ملك وحّد بلاد الرافدين في إمبراطورية واحدة؟",
+  "options": [
+   "حمورابي",
+   "نبوخذ نصر",
+   "سرجون الأكدي",
+   "آشور بانيبال"
+  ],
+  "answer": 2,
+  "explanation": "أسس سرجون الأكدي في القرن الرابع والعشرين قبل الميلاد تقريبًا أول إمبراطورية وحدت مدن بلاد الرافدين. وجاء حمورابي بعده بقرون فوحدها مرة أخرى تحت حكم بابل.",
+  "changes": "Clarified wording and name; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1323",
+  "verdict": "fixed",
+  "question": "من الملك الفارسي الذي استولى على بابل عام 539 ق.م وأنهى الدولة البابلية الحديثة؟",
+  "options": [
+   "شابور الأول",
+   "كسرى أنوشروان",
+   "كورش الكبير",
+   "أردشير الأول"
+  ],
+  "answer": 2,
+  "explanation": "استولى كورش الكبير مؤسس الدولة الأخمينية على بابل عام 539 ق.م فأنهى حكم آخر ملوكها نبونيد. وقد سمح بعدها لليهود المسبيين بالعودة إلى فلسطين.",
+  "changes": "Replaced 'دارا الأول' (he later crushed Babylonian revolts, making 'finally ended' arguable) with clearly wrong Sasanian kings; question made precise; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1324",
+  "verdict": "fixed",
+  "question": "من مؤسس أول أسرة حاكمة في تاريخ مصر الفرعونية؟",
+  "options": [
+   "رمسيس الثاني",
+   "خفرع",
+   "الملك مينا",
+   "أحمس الأول"
+  ],
+  "answer": 2,
+  "explanation": "يُنسب إلى الملك مينا توحيد مصر العليا والسفلى نحو عام 3100 ق.م وتأسيس الأسرة الأولى. ويرى كثير من المؤرخين أنه هو نفسه الملك نارمر.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1325",
+  "verdict": "fixed",
+  "question": "من الذين أدخلوا العجلة الحربية التي تجرها الخيول إلى مصر القديمة؟",
+  "options": [
+   "الهكسوس",
+   "الآشوريون",
+   "الرومان",
+   "الإغريق"
+  ],
+  "answer": 0,
+  "explanation": "أدخل الهكسوس العجلة الحربية والخيول إلى مصر حين سيطروا على شمالها نحو القرن السابع عشر قبل الميلاد. ثم استخدمها المصريون بقيادة أحمس الأول في طردهم.",
+  "changes": "WRONG ANSWER fixed: marked Ahmose I; chariots were introduced to Egypt by the Hyksos (and 'first ever' was not Ahmose); question rewritten precisely; options rebuilt.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1326",
+  "verdict": "fixed",
+  "question": "من الملك الذي بُني له هرم سقارة المدرج؟",
+  "options": [
+   "خوفو",
+   "منقرع",
+   "الملك زوسر",
+   "أمنمحات الثالث"
+  ],
+  "answer": 2,
+  "explanation": "بُني هرم سقارة المدرج للملك زوسر من الأسرة الثالثة وصممه وزيره إمحوتب. ويُعد أقدم هرم مصري وأقدم بناء حجري ضخم معروف.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1327",
+  "verdict": "fixed",
+  "question": "من الملكة التي حكمت مصر بلقب فرعون وبُني لها معبد الدير البحري؟",
+  "options": [
+   "كليوباترا السابعة",
+   "شجر الدر",
+   "حتشبسوت",
+   "نفرتيتي"
+  ],
+  "answer": 2,
+  "explanation": "حكمت حتشبسوت مصر في عهد الأسرة الثامنة عشرة واتخذت لقب فرعون. ويُعد معبدها في الدير البحري بالأقصر من أروع المعابد الجنائزية.",
+  "changes": "Original premise wrong: Hatshepsut was not the first woman to rule Egypt (e.g. Sobekneferu earlier); rewritten to an unambiguous fact; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1328",
+  "verdict": "ok",
+  "question": "من المهندس الذي صمّم هرم سقارة المدرج للملك زوسر؟",
+  "options": [
+   "أمنحتب بن حابو",
+   "سننموت",
+   "حم إيونو",
+   "إمحوتب"
+  ],
+  "answer": 3,
+  "explanation": "كان إمحوتب وزيرًا للملك زوسر وهو الذي صمّم هرم سقارة المدرج. ويُعد هذا الهرم أقدم بناء حجري ضخم معروف في مصر.",
+  "changes": "Explanation split into two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1329",
+  "verdict": "fixed",
+  "question": "من الذي قال في معركة اليمامة: «يا أهل القرآن زينوا القرآن بالفعال»؟",
+  "options": [
+   "خالد بن الوليد",
+   "شرحبيل بن حسنة",
+   "أبو حذيفة بن عتبة",
+   "زيد بن الخطاب"
+  ],
+  "answer": 2,
+  "explanation": "قال أبو حذيفة بن عتبة هذه العبارة يحث المسلمين على القتال في معركة اليمامة ضد مسيلمة الكذاب سنة 12ه. وقد استُشهد فيها هو ومولاه سالم.",
+  "changes": "FACT fixed: the saying is from the Battle of Yamama (Abu Hudhayfa was martyred there, before Yarmouk); question corrected; added 4th option; removed honorific from option for parallelism.",
+  "confidence": "high",
+  "sources": [
+   "https://ar.wikisource.org/wiki/صفحة:أبو_بكر_الصديق_أول_الخلفاء_الراشدين.pdf/83"
+  ]
+ },
+ {
+  "id": "ar-history-1330",
+  "verdict": "fixed",
+  "question": "من طرفا معركة ذات السلاسل التي قادها خالد بن الوليد سنة 12ه؟",
+  "options": [
+   "المسلمون والروم",
+   "المسلمون وقريش",
+   "المسلمون والفرس",
+   "المسلمون والمرتدون"
+  ],
+  "answer": 2,
+  "explanation": "وقعت معركة ذات السلاسل سنة 12ه بين المسلمين بقيادة خالد بن الوليد والفرس بقيادة هرمز قرب كاظمة. وكانت أولى معارك فتح العراق في عهد أبي بكر الصديق.",
+  "changes": "Disambiguated from the earlier expedition 'ذات السلاسل' (8 AH, led by Amr ibn al-As against Arab tribes); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1331",
+  "verdict": "fixed",
+  "question": "لماذا سُميت معركة ذات السلاسل (سنة 12ه) بهذا الاسم؟",
+  "options": [
+   "لكثرة القيود فيها",
+   "لاستخدام السلاسل في الحصار",
+   "لأن الفرس ربطوا أنفسهم بالسلاسل حتى لا يفروا",
+   "لأن المسلمين غنموا فيها سلاسل الذهب"
+  ],
+  "answer": 2,
+  "explanation": "سُميت بذات السلاسل لأن جنود الفرس قيّدوا أنفسهم بالسلاسل حتى لا يفروا من المعركة. ومع ذلك انتصر المسلمون بقيادة خالد بن الوليد وقُتل القائد الفارسي هرمز.",
+  "changes": "Question disambiguated (12 AH battle vs 8 AH expedition); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1332",
+  "verdict": "fixed",
+  "question": "في أي عام ميلادي وقعت معركة اليرموك؟",
+  "options": [
+   "622م",
+   "632م",
+   "636م",
+   "711م"
+  ],
+  "answer": 2,
+  "explanation": "وقعت معركة اليرموك في أغسطس 636م الموافق سنة 15ه على الأرجح بين المسلمين والروم البيزنطيين. وقد أنهت فعليًا الحكم البيزنطي في بلاد الشام.",
+  "changes": "Hijri date is disputed (13 vs 15 AH; marked '4 Rajab 13 AH' is not the standard date), so rewritten to the standard Gregorian year 636; options rebuilt.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1333",
+  "verdict": "fixed",
+  "question": "ضد أي دولة خاض المسلمون معركة اليرموك؟",
+  "options": [
+   "الدولة الساسانية الفارسية",
+   "الدولة البيزنطية",
+   "مملكة القوط الغربيين",
+   "الإمارات الصليبية"
+  ],
+  "answer": 1,
+  "explanation": "خاض المسلمون معركة اليرموك ضد جيش الدولة البيزنطية الذي أرسله الإمبراطور هرقل. وكان النصر فيها من أهم أسباب فتح بلاد الشام.",
+  "changes": "Troop numbers at Yarmouk are heavily disputed across sources; rewritten to an undisputed fact about the battle; options rebuilt.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1334",
+  "verdict": "fixed",
+  "question": "من القائد الذي تولّى القيادة الميدانية العامة لجيش المسلمين في معركة اليرموك؟",
+  "options": [
+   "سعد بن أبي وقاص",
+   "عمرو بن العاص",
+   "خالد بن الوليد",
+   "المثنى بن حارثة"
+  ],
+  "answer": 2,
+  "explanation": "تولى خالد بن الوليد القيادة الميدانية العامة في اليرموك بعد أن اتفق قادة الجيوش على توحيد القيادة تحت إمرته. ويُعد انتصاره فيها من أعظم إنجازاته العسكرية.",
+  "changes": "Replaced 'أبو عبيدة بن الجراح' (arguably overall commander) to avoid ambiguity; specified 'field command'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1335",
+  "verdict": "fixed",
+  "question": "لماذا سُميت حرب الفجار بهذا الاسم؟",
+  "options": [
+   "لكثرة القتلى فيها",
+   "لأنها بدأت عند الفجر",
+   "لما استُحل فيها من حرمة الحرم والشهر الحرام",
+   "لأن أطرافها كانوا من قطاع الطرق"
+  ],
+  "answer": 2,
+  "explanation": "سُميت حرب الفجار بذلك لأن العرب استحلوا فيها حرمة الشهر الحرام والحرم فعدّوا ذلك فجورًا. وقد شهدها النبي محمد صلى الله عليه وسلم في شبابه مع أعمامه.",
+  "changes": "Option 'لوقوعها في الأشهر الحرم' was essentially also correct; replaced; shortened correct option; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1336",
+  "verdict": "fixed",
+  "question": "لأي دولة كانت إسطنبول (القسطنطينية) عاصمة لأطول فترة؟",
+  "options": [
+   "العثمانية",
+   "السلجوقية",
+   "البيزنطية",
+   "الفارسية"
+  ],
+  "answer": 2,
+  "explanation": "كانت القسطنطينية عاصمة للدولة البيزنطية نحو 1100 عام منذ عام 330م حتى فتحها العثمانيون عام 1453م. أما الدولة العثمانية فاتخذتها عاصمة نحو 470 عامًا.",
+  "changes": "Option 'الرومانية' overlapped with Byzantine (Eastern Roman) Empire; replaced; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1337",
+  "verdict": "fixed",
+  "question": "كم عامًا تقريبًا دامت المملكة المصرية من إعلانها عام 1922م حتى إلغاء الملكية؟",
+  "options": [
+   "50 عامًا",
+   "40 عامًا",
+   "نحو 30 عامًا",
+   "20 عامًا"
+  ],
+  "answer": 2,
+  "explanation": "أُعلنت المملكة المصرية في فبراير 1922م وأُلغيت الملكية بإعلان الجمهورية في يونيو 1953م أي بعد نحو 31 عامًا. وتعاقب على عرشها الملوك فؤاد الأول وفاروق وأحمد فؤاد الثاني.",
+  "changes": "Clarified period (Kingdom of Egypt 1922-1953, ~31 years; the dynasty itself ruled since 1805); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1338",
+  "verdict": "fixed",
+  "question": "في أي عام ميلادي وقعت موقعة داثن قرب غزة؟",
+  "options": [
+   "630م",
+   "636م",
+   "634م",
+   "640م"
+  ],
+  "answer": 2,
+  "explanation": "وقعت موقعة داثن قرب غزة في فبراير 634م وانتصر فيها المسلمون على قوة بيزنطية. وتُعد من أولى المعارك بين المسلمين والروم في فتوح الشام.",
+  "changes": "Spelling داتن->داثن; Hijri year varies between sources (12/13 AH), so rewritten to the Gregorian date (Feb 634); options rebuilt.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Dathin"
+  ]
+ },
+ {
+  "id": "ar-history-1339",
+  "verdict": "fixed",
+  "question": "ضد من قاتل المسلمون في موقعة داثن؟",
+  "options": [
+   "الفرس",
+   "الروم البيزنطيين",
+   "المرتدين",
+   "القوط الغربيين"
+  ],
+  "answer": 1,
+  "explanation": "قاتل المسلمون في داثن قوة من الروم البيزنطيين خرجت من قيسارية لصد غاراتهم حول غزة. وتختلف المصادر في اسم قائد المسلمين فيها.",
+  "changes": "Options 'المسلمون والروم' and the marked option were both correct, and the Muslim commander's name is disputed (Abu Umama / Yazid / Amr); rewritten; options rebuilt.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Dathin"
+  ]
+ },
+ {
+  "id": "ar-history-1340",
+  "verdict": "fixed",
+  "question": "متى بدأت حرب السنوات السبع؟",
+  "options": [
+   "عام 1800م",
+   "عام 1900م",
+   "عام 1756م",
+   "عام 1689م"
+  ],
+  "answer": 2,
+  "explanation": "بدأت حرب السنوات السبع عام 1756م واستمرت حتى عام 1763م. وشاركت فيها معظم القوى الأوروبية الكبرى وامتدت إلى المستعمرات في أمريكا الشمالية والهند.",
+  "changes": "Asked start year (war lasted 1756-1763); name spelling; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1341",
+  "verdict": "fixed",
+  "question": "من طرفا الحرب الأهلية الأردنية (أحداث أيلول الأسود)؟",
+  "options": [
+   "الأردن ومصر",
+   "الأردن والعراق",
+   "الجيش الأردني والفصائل الفلسطينية",
+   "الأردن وإسرائيل"
+  ],
+  "answer": 2,
+  "explanation": "دارت أحداث أيلول الأسود بين الجيش الأردني وفصائل منظمة التحرير الفلسطينية. وانتهت بخروج الفصائل الفلسطينية من الأردن إلى لبنان.",
+  "changes": "Replaced 'الأردن وسوريا' (Syria did intervene briefly, making it arguable); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1342",
+  "verdict": "fixed",
+  "question": "متى وقعت الحرب الأهلية الأردنية (أحداث أيلول الأسود)؟",
+  "options": [
+   "عام 1960م",
+   "عام 1980م",
+   "عام 1970م",
+   "عام 1967م"
+  ],
+  "answer": 2,
+  "explanation": "اندلعت أحداث أيلول الأسود في سبتمبر 1970م بين الجيش الأردني والفصائل الفلسطينية. وقد توسط الرئيس جمال عبد الناصر لوقف القتال قبل وفاته بأيام.",
+  "changes": "Removed leading 'و'; disambiguated; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1343",
+  "verdict": "fixed",
+  "question": "في عهد أي خليفة فتح المسلمون مدينة أصفهان؟",
+  "options": [
+   "أبو بكر الصديق",
+   "عمر بن الخطاب",
+   "عثمان بن عفان",
+   "علي بن أبي طالب"
+  ],
+  "answer": 1,
+  "explanation": "فُتحت أصفهان في عهد الخليفة عمر بن الخطاب بعد انتصار المسلمين في نهاوند سنة 21ه. وتختلف المصادر في اسم القائد الذي فتحها.",
+  "changes": "Conqueror of Isfahan is disputed (Abdullah ibn Abdullah ibn Itban vs Abu Musa al-Ash'ari); rewritten to the undisputed caliphate; options rebuilt.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1344",
+  "verdict": "fixed",
+  "question": "أين اغتيل رئيس الوزراء الإسرائيلي إسحاق رابين عام 1995م؟",
+  "options": [
+   "في تل أبيب",
+   "في واشنطن",
+   "في القدس",
+   "في حيفا"
+  ],
+  "answer": 0,
+  "explanation": "اغتيل إسحاق رابين في 4 نوفمبر 1995م في تل أبيب على يد المتطرف اليهودي إيغال عمير. وقد وقع الاغتيال عقب تجمع جماهيري مؤيد لاتفاقيات أوسلو.",
+  "changes": "WRONG ANSWER fixed: Rabin was assassinated in Tel Aviv, not Jerusalem; answer index changed 2->0; neutral wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1345",
+  "verdict": "fixed",
+  "question": "متى قُتل الجنرال الفرنسي جان باتيست كليبر في القاهرة؟",
+  "options": [
+   "عام 1798م",
+   "عام 1805م",
+   "في 14 يونيو 1800م",
+   "عام 1801م"
+  ],
+  "answer": 2,
+  "explanation": "قتل سليمان الحلبي الجنرال كليبر قائد الحملة الفرنسية في القاهرة في 14 يونيو 1800م. وتولى بعده الجنرال مينو قيادة الحملة حتى خروجها من مصر.",
+  "changes": "Wording; added 4th option (1801 is the French withdrawal year, not Kléber's death).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1346",
+  "verdict": "fixed",
+  "question": "كم سنة ميلادية تقريبًا امتدت الخلافة العباسية في بغداد (750-1258م)؟",
+  "options": [
+   "400 سنة",
+   "600 سنة",
+   "508 سنوات",
+   "300 سنة"
+  ],
+  "answer": 2,
+  "explanation": "قامت الخلافة العباسية عام 750م وسقطت بغداد في يد المغول عام 1258م فتكون مدتها نحو 508 سنوات ميلادية. وقد استمرت بعدها خلافة عباسية اسمية في القاهرة تحت حكم المماليك.",
+  "changes": "Spelling العباسيا->العباسية; clarified Gregorian years and Baghdad period (Hijri count is ~524; a nominal Cairo caliphate continued to 1517); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1347",
+  "verdict": "fixed",
+  "question": "ما الدولة التي انسحبت من الكومنولث عام 1972م؟",
+  "options": [
+   "الهند",
+   "كندا",
+   "باكستان",
+   "أستراليا"
+  ],
+  "answer": 2,
+  "explanation": "انسحبت باكستان من الكومنولث عام 1972م احتجاجًا على اعتراف دوله ببنغلاديش. ثم عادت إلى عضويته عام 1989م.",
+  "changes": "Spelling; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1348",
+  "verdict": "fixed",
+  "question": "ما الدولة التي سحبت قواتها من القيادة العسكرية لحلف الناتو عام 1974م؟",
+  "options": [
+   "فرنسا",
+   "تركيا",
+   "اليونان",
+   "إيطاليا"
+  ],
+  "answer": 2,
+  "explanation": "انسحبت اليونان من الجناح العسكري لحلف الناتو في أغسطس 1974م احتجاجًا على الغزو التركي لقبرص. ثم عادت إلى القيادة العسكرية للحلف عام 1980م.",
+  "changes": "FACT fixed: Greece withdrew in August 1974, not 1975; clarified military command; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://history.state.gov/historicaldocuments/frus1977-80v21/d198"
+  ]
+ },
+ {
+  "id": "ar-history-1349",
+  "verdict": "fixed",
+  "question": "كم عدد الدول المؤسسة لحلف وارسو عام 1955م؟",
+  "options": [
+   "خمس",
+   "عشر",
+   "سبع",
+   "ثمانٍ"
+  ],
+  "answer": 3,
+  "explanation": "أسس حلف وارسو عام 1955م ثماني دول هي الاتحاد السوفيتي وبولندا وألمانيا الشرقية وتشيكوسلوفاكيا والمجر ورومانيا وبلغاريا وألبانيا. وقد انسحبت ألبانيا رسميًا عام 1968م.",
+  "changes": "WRONG ANSWER fixed: founding members were eight (seven only after Albania left in 1968); question specified founding members; added correct option 'ثمانٍ' as 4th and answer set to 3.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1350",
+  "verdict": "fixed",
+  "question": "ما الحرب التي جرت بين إسبانيا وبريطانيا في القرن الثامن عشر؟",
+  "options": [
+   "حرب المائة عام",
+   "حرب الوردتين",
+   "حرب أذن جنكينز",
+   "حرب القرم"
+  ],
+  "answer": 2,
+  "explanation": "اندلعت حرب أذن جنكينز بين بريطانيا وإسبانيا عام 1739م بسبب نزاعات التجارة في البحر الكاريبي. وسُميت بذلك نسبة إلى قبطان بريطاني قُطعت أذنه على يد خفر السواحل الإسبان.",
+  "changes": "Spelling إسبانيا; added century (other Anglo-Spanish wars exist); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0001",
+  "verdict": "ok",
+  "question": "ما هو الهرمون الذي تفرزه المعدة؟",
+  "options": [
+   "الإنسولين",
+   "هرمون الجاسترين",
+   "الغلوكاجون",
+   "الكورتيزول"
+  ],
+  "answer": 1,
+  "explanation": "تفرز خلايا G في جدار المعدة هرمون الجاسترين الذي يحفز إفراز حمض المعدة. أما الإنسولين والغلوكاجون فيفرزهما البنكرياس والكورتيزول تفرزه الغدة الكظرية.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0002",
+  "verdict": "ok",
+  "question": "ما هو النجم الأقرب إلى الأرض؟",
+  "options": [
+   "القمر",
+   "الزهرة",
+   "الشمس",
+   "المريخ"
+  ],
+  "answer": 2,
+  "explanation": "الشمس هي أقرب نجم إلى الأرض إذ تبعد عنها نحو 150 مليون كيلومتر. أما القمر فتابع للأرض والزهرة والمريخ كوكبان لا نجمان.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0003",
+  "verdict": "fixed",
+  "question": "ما الأجرام التي يصفها الفلكيون بأنها كرات من الثلج المتسخ؟",
+  "options": [
+   "النيازك",
+   "المذنبات",
+   "الكواكب",
+   "البراكين"
+  ],
+  "answer": 1,
+  "explanation": "تتكون نواة المذنب من جليد مختلط بالغبار والصخور لذلك يصفها الفلكيون بكرات الثلج المتسخة. وعندما يقترب المذنب من الشمس يتبخر جليده فيتكون له ذيل طويل.",
+  "changes": "Rephrased question; 'المذنب' made plural to match other options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0004",
+  "verdict": "fixed",
+  "question": "ما الحيوان الذي يستخدمه العلماء في أبحاث تطوير لقاح ضد الجذام؟",
+  "options": [
+   "الضفادع السامة",
+   "حيوان المدرع (الأرماديلو)",
+   "الخفافيش",
+   "قنافذ البحر"
+  ],
+  "answer": 1,
+  "explanation": "يُعد حيوان المدرع من الحيوانات القليلة التي تصاب بالجذام طبيعيًا لذلك يستخدمه العلماء في أبحاث المرض ولقاحاته. وتساعد حرارة جسمه المنخفضة نسبيًا على تكاثر بكتيريا الجذام فيه.",
+  "changes": "Converted statement into a question; clarified option name.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0005",
+  "verdict": "fixed",
+  "question": "في أي جزء من جسم الإنسان يقع ما يسمى بجيب دوغلاس (Pouch of Douglas)؟",
+  "options": [
+   "الحوض",
+   "الاثنا عشري",
+   "المعدة",
+   "الأبهر"
+  ],
+  "answer": 0,
+  "explanation": "جيب دوغلاس هو تجويف يقع في الحوض بين المستقيم والرحم عند المرأة. وسُمي باسم الطبيب الإسكتلندي جيمس دوغلاس الذي وصفه.",
+  "changes": "Term حقيبة->جيب (standard translation); 'معدة'->'المعدة'.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0006",
+  "verdict": "fixed",
+  "question": "من صاحب أول صورة فوتوغرافية دائمة التُقطت بآلة تصوير نحو عام 1826م؟",
+  "options": [
+   "أنسل آدامز",
+   "لويس داجير",
+   "هنري فوكس تالبوت",
+   "جوزيف نيسيفور نيبس"
+  ],
+  "answer": 3,
+  "explanation": "التقط الفرنسي جوزيف نيسيفور نيبس أقدم صورة فوتوغرافية باقية من نافذة منزله نحو عام 1826م. وقد تعاون لاحقًا مع لويس داجير الذي طوّر طريقة التصوير الداجيرية.",
+  "changes": "Shortened question; removed stray space before '.'; full names in options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0007",
+  "verdict": "ok",
+  "question": "من يُعتبر مخترع الهاتف؟",
+  "options": [
+   "جيمس واتسون",
+   "أليكسندر غراهام بيل",
+   "توماس إديسون",
+   "جون لوجي بيرد"
+  ],
+  "answer": 1,
+  "explanation": "حصل ألكسندر غراهام بيل على أول براءة اختراع للهاتف عام 1876م لذلك يُعد مخترعه. أما جون لوجي بيرد فارتبط اسمه بتطوير التلفاز.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0008",
+  "verdict": "fixed",
+  "question": "ماذا يحدث عادةً لضغط الدم الانقباضي أثناء ممارسة التمارين المجهدة؟",
+  "options": [
+   "ينخفض بشدة",
+   "يرتفع",
+   "يبقى ثابتًا تمامًا",
+   "ينعدم"
+  ],
+  "answer": 1,
+  "explanation": "يرتفع ضغط الدم الانقباضي أثناء المجهود البدني لأن القلب يضخ كمية أكبر من الدم لتلبية حاجة العضلات إلى الأكسجين. ويعود الضغط إلى مستواه الطبيعي بعد الراحة.",
+  "changes": "True/false question rewritten as a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0009",
+  "verdict": "fixed",
+  "question": "ما الاسم الآخر للغازات النادرة مثل النيون والأرغون؟",
+  "options": [
+   "الغازات الثقيلة",
+   "الغازات النبيلة",
+   "الغازات المشتتة",
+   "الغازات الرئيسية"
+  ],
+  "answer": 1,
+  "explanation": "تُعرف الغازات النادرة باسم الغازات النبيلة لأنها خاملة كيميائيًا ولا تتفاعل بسهولة مع غيرها. وتقع في المجموعة الثامنة عشرة من الجدول الدوري.",
+  "changes": "Original 'rarest gases in nature' was inaccurate (argon is ~0.93% of air); rephrased to the naming fact; removed space before '؟'.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0010",
+  "verdict": "ok",
+  "question": "ما اسم الجهاز المستخدم لقياس كتلة الذرات؟",
+  "options": [
+   "مطياف الكتلة",
+   "كاشف الكتلة",
+   "الثقل الجزيئي",
+   "مقياس الذرات"
+  ],
+  "answer": 0,
+  "explanation": "يقيس مطياف الكتلة كتل الذرات والجزيئات بتأيينها ثم فصلها وفق نسبة الكتلة إلى الشحنة. ويُستخدم في تحديد النظائر وتحليل المركبات الكيميائية.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0011",
+  "verdict": "ok",
+  "question": "ما هو أكبر كوكب في نظامنا الشمسي؟",
+  "options": [
+   "زحل",
+   "الأرض",
+   "كوكب المشتري",
+   "المريخ"
+  ],
+  "answer": 2,
+  "explanation": "المشتري أكبر كواكب المجموعة الشمسية إذ يزيد قطره على قطر الأرض بنحو 11 مرة. وهو كوكب غازي يتكون أساسًا من الهيدروجين والهيليوم.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0012",
+  "verdict": "fixed",
+  "question": "ماذا تعني الحروف المكوِّنة لكلمة ليزر (LASER)؟",
+  "options": [
+   "توليد الضوء بالتحليل الطيفي للإشعاع",
+   "تركيز الضوء بالانعكاس المتكرر للإشعاع",
+   "تحفيز الإشعاع بتشتيت الضوء",
+   "تضخيم الضوء بالانبعاث المحفَّز للإشعاع"
+  ],
+  "answer": 3,
+  "explanation": "كلمة ليزر اختصار للعبارة الإنجليزية Light Amplification by Stimulated Emission of Radiation أي تضخيم الضوء بالانبعاث المحفَّز للإشعاع. وقد صُنع أول جهاز ليزر عام 1960م.",
+  "changes": "Correct option translation fixed (stimulated emission); wrong option 'تكثيف الضوء...' was a near-synonym of the answer, so all wrong options rewritten to be clearly wrong.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0013",
+  "verdict": "fixed",
+  "question": "ما المشكلة الصحية التي قد يزيد خطرها عند الاعتماد على مياه معبأة خالية من الفلورايد بدل المياه المفلورة؟",
+  "options": [
+   "زيادة الوزن",
+   "أمراض القلب",
+   "زيادة الدهون في الجسم",
+   "تسوس الأسنان"
+  ],
+  "answer": 3,
+  "explanation": "كثير من المياه المعبأة يحتوي على نسبة قليلة من الفلورايد الذي يقوي مينا الأسنان ويحميها من التسوس. لذلك قد يزيد الاعتماد عليها وحدها خطر التسوس خاصة عند الأطفال.",
+  "changes": "Original claim ('proven') overstated; question made precise (fluoride-free bottled water vs fluoridated water); statement converted to question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0014",
+  "verdict": "fixed",
+  "question": "أين طُورت أسلحة ميتال ستورم التي يمكنها إطلاق عشرات الآلاف من الطلقات في الدقيقة؟",
+  "options": [
+   "ليفرمور، كاليفورنيا",
+   "بيسكاتوني، نيوجيرسي",
+   "أستراليا",
+   "بلجيكا"
+  ],
+  "answer": 2,
+  "explanation": "طوّر المخترع الأسترالي مايك أودواير تقنية ميتال ستورم التي تطلق المقذوفات كهربائيًا من سبطانات مرصوصة. وقد أُسست الشركة المطورة لها في مدينة بريزبن الأسترالية.",
+  "changes": "Latin commas replaced with Arabic commas; minor wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0015",
+  "verdict": "fixed",
+  "question": "ما اسم التقنية التي تُصمَّم بها الطائرات لتقليل قدرة الرادار على رصدها؟",
+  "options": [
+   "الحارق اللاحق",
+   "تقنية الشبح (ستيلث)",
+   "الدفع الموجَّه",
+   "الجناح متغير الهندسة"
+  ],
+  "answer": 1,
+  "explanation": "تعتمد تقنية الشبح على أشكال هندسية خاصة ومواد تمتص موجات الرادار فتقل قدرة الرادار على رصد الطائرة. ومن أشهر طائراتها القاذفة بي-2 والمقاتلة إف-22 رابتور.",
+  "changes": "Original options included F-22 Raptor (itself a stealth aircraft) and SR-71 (reduced radar signature), making the question ambiguous; rewritten to ask for the technology; options rebuilt.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0016",
+  "verdict": "fixed",
+  "question": "أي مما يلي تُعد المانجو مصدرًا غنيًا به؟",
+  "options": [
+   "فيتامين ب12",
+   "فيتامين سي",
+   "فيتامين د",
+   "البروتين"
+  ],
+  "answer": 1,
+  "explanation": "تُعد المانجو مصدرًا غنيًا بفيتامين سي إذ يوفر كوب واحد منها جزءًا كبيرًا من الحاجة اليومية منه. وتحتوي كذلك على ألياف غذائية ومركبات مضادة للأكسدة.",
+  "changes": "True/false question rewritten as a 4-option question; 'high fiber' claim dropped as overstated.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0017",
+  "verdict": "fixed",
+  "question": "أي مما يلي قد يسببه التسمم بمادة الريسين الموجودة في بذور الخروع؟",
+  "options": [
+   "تلف الأعضاء",
+   "الوفاة",
+   "إسهال حاد",
+   "جميع ما سبق"
+  ],
+  "answer": 3,
+  "explanation": "الريسين سم بروتيني يوقف تصنيع البروتين في الخلايا فقد يسبب الإسهال الحاد وتلف الأعضاء والوفاة. ولا يوجد ترياق معتمد له حتى الآن ويقتصر العلاج على الرعاية الداعمة.",
+  "changes": "Grammar/spelling (اسهال->إسهال; حبوب->بذور); 'كل هذه'->'جميع ما سبق'; simplified option 1.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0018",
+  "verdict": "fixed",
+  "question": "ما القسم الأخلاقي الذي يؤديه الأطباء ويحمل اسم طبيب يوناني قديم؟",
+  "options": [
+   "قسم أبقراط",
+   "قسم جالينوس",
+   "قسم أرسطو",
+   "قسم سقراط"
+  ],
+  "answer": 0,
+  "explanation": "يحمل قسم الأطباء اسم أبقراط الطبيب اليوناني الذي يلقب بأبي الطب. ويتعهد فيه الطبيب بأداء مهنته بأمانة وعدم الإضرار بالمريض.",
+  "changes": "Options 'قسم أبقراط' and 'قسم هيبوكرات' were the same (Hippocrates); answer set to 0 and duplicate replaced; question shortened.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0019",
+  "verdict": "fixed",
+  "question": "ما هو أكبر أقمار أورانوس؟",
+  "options": [
+   "ميراندا",
+   "أرييل",
+   "أوبيرون",
+   "تيتانيا"
+  ],
+  "answer": 3,
+  "explanation": "تيتانيا أكبر أقمار أورانوس إذ يبلغ قطره نحو 1580 كيلومترًا. وقد اكتشفه الفلكي ويليام هيرشل عام 1787م.",
+  "changes": "Removed periods from options; hamza in أرييل.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0020",
+  "verdict": "fixed",
+  "question": "ما الذي أعلن مختبر سيرن (CERN) في يناير 1996م أنه أنتجه لأول مرة؟",
+  "options": [
+   "ثقب أسود مصغر",
+   "ذرة بلا إلكترونات",
+   "ذرات الهيدروجين المضاد",
+   "ذرة بلا بروتونات"
+  ],
+  "answer": 2,
+  "explanation": "أنتج علماء سيرن عام 1995م أول ذرات من الهيدروجين المضاد وأعلنوا ذلك مطلع عام 1996م. وتتكون ذرة الهيدروجين المضاد من بوزيترون يدور حول بروتون مضاد.",
+  "changes": "Precision: antimatter particles were made long before 1996; CERN's first was antihydrogen atoms (made 1995, announced Jan 1996); question and option rewritten.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0021",
+  "verdict": "fixed",
+  "question": "ما الاسم العربي لمرض الدفتيريا؟",
+  "options": [
+   "الخناق",
+   "الحصبة",
+   "الجدري",
+   "السعال الديكي"
+  ],
+  "answer": 0,
+  "explanation": "يُسمى مرض الدفتيريا بالعربية الخناق لأنه يسبب غشاء في الحلق وتورمًا في العنق قد يعيق التنفس. وتسببه بكتيريا الوتدية الخناقية ويمكن الوقاية منه باللقاح.",
+  "changes": "Option spelling fixed (الخنوق->الخناق, the standard Arabic name); question rephrased; replaced odd option 'الخنزير' and 'الخليل' with real disease names; 4 options.",
+  "confidence": "high",
+  "sources": [
+   "https://www.marefa.org/خناق"
+  ]
+ },
+ {
+  "id": "ar-science-0022",
+  "verdict": "fixed",
+  "question": "ما اللقوة؟",
+  "options": [
+   "الضمور العضلي",
+   "الأمراض النسائية",
+   "الأمراض المنقولة جنسيًا",
+   "شلل العصب الوجهي"
+  ],
+  "answer": 3,
+  "explanation": "اللقوة هي شلل العصب الوجهي الذي يؤدي إلى ارتخاء أحد جانبي الوجه وانحراف الفم. ومن أشهر صورها شلل بل الذي يُشفى منه أغلب المرضى.",
+  "changes": "Spelling ماهي/space before '؟'; option text made precise.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0023",
+  "verdict": "ok",
+  "question": "ما هو متوسط درجة الحرارة على سطح عطارد؟",
+  "options": [
+   "-10 درجة فهرنهايت / -23 درجة مئوية",
+   "1500 درجة فهرنهايت / 815 درجة مئوية",
+   "212 درجة فهرنهايت / 100 درجة مئوية",
+   "333 درجة فهرنهايت / 167 درجة مئوية"
+  ],
+  "answer": 3,
+  "explanation": "تقدر ناسا متوسط حرارة سطح عطارد بنحو 167 درجة مئوية. لكن حرارته تتراوح بين نحو 430 درجة نهارًا و180 درجة تحت الصفر ليلًا لعدم وجود غلاف جوي يحفظ الحرارة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0024",
+  "verdict": "fixed",
+  "question": "ما العملية التي نتجت عنها النعجة دوللي عام 1996م بوصفها أول ثديي يُنسخ من خلية بالغة؟",
+  "options": [
+   "زراعة الأعضاء",
+   "جراحة الليزر",
+   "الجراحة بلا دماء",
+   "الاستنساخ"
+  ],
+  "answer": 3,
+  "explanation": "وُلدت النعجة دوللي عام 1996م في إسكتلندا بالاستنساخ من خلية ثدي لنعجة بالغة. وقد أُنهيت حياتها عام 2003م بسبب مرض رئوي متقدم.",
+  "changes": "Long statement rewritten as a concise question; hamza fixes in options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0025",
+  "verdict": "fixed",
+  "question": "ما الاسم العلمي للأسبرين؟",
+  "options": [
+   "حمض أسيتيل الساليسيليك",
+   "الأسيتون",
+   "كحول الإيثانول",
+   "حمض الهيدروكلوريك"
+  ],
+  "answer": 0,
+  "explanation": "الأسبرين هو حمض أسيتيل الساليسيليك ويُحضّر من حمض الساليسيليك. ويُستخدم لتسكين الألم وخفض الحرارة ومنع تجلط الدم.",
+  "changes": "Fixed question typo ('لالـ'); correct option said 'salicylic acid / acetylsalicylic' — salicylic acid is not aspirin, so option corrected.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0026",
+  "verdict": "fixed",
+  "question": "من عالم الرياضيات والمنطق والتشفير الإنجليزي الذي يُعد أبا علوم الحاسوب الحديثة؟",
+  "options": [
+   "جون أتاناسوف",
+   "آلان تورينغ",
+   "آدا لوفلايس",
+   "ماكس نيومان"
+  ],
+  "answer": 1,
+  "explanation": "يُعد آلان تورينغ أبا علوم الحاسوب لأنه وضع مفهوم آلة تورينغ أساسًا نظريًا للحوسبة. كما أسهم في فك شفرة إنيغما الألمانية خلال الحرب العالمية الثانية.",
+  "changes": "Statement converted into a question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0027",
+  "verdict": "fixed",
+  "question": "ماذا يسمى جهاز كشف الكذب؟",
+  "options": [
+   "الجرافولوج",
+   "الرادار",
+   "الساكسفون",
+   "البوليغراف"
+  ],
+  "answer": 3,
+  "explanation": "يسمى جهاز كشف الكذب البوليغراف لأنه يسجل عدة مؤشرات فسيولوجية مثل النبض وضغط الدم والتنفس وتعرق الجلد. ونتائجه غير مقبولة دليلًا قاطعًا في كثير من المحاكم.",
+  "changes": "Spelling of correct option fixed (البلوجراف->البوليغراف); removed space before '؟'.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0028",
+  "verdict": "fixed",
+  "question": "من العالم العربي المشهور الملقب بأبي الكيمياء؟",
+  "options": [
+   "جابر بن حيان",
+   "الخوارزمي",
+   "ابن الهيثم",
+   "البيروني"
+  ],
+  "answer": 0,
+  "explanation": "يُلقب جابر بن حيان بأبي الكيمياء لأنه اعتمد التجربة وطوّر عمليات مثل التقطير والتبلور. وقد عاش في القرن الثاني الهجري وتُرجمت مؤلفاته إلى اللاتينية.",
+  "changes": "Statement converted into a question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0029",
+  "verdict": "fixed",
+  "question": "ماذا تعني عبارة UFO؟",
+  "options": [
+   "الأجسام الطائرة المجهولة",
+   "الأسلحة النووية",
+   "الإنسان الآلي",
+   "القنابل الجوية"
+  ],
+  "answer": 0,
+  "explanation": "UFO اختصار لعبارة Unidentified Flying Object أي الجسم الطائر المجهول. ويُطلق على كل جسم يُرى في السماء ولا يمكن تحديد هويته.",
+  "changes": "Correct option corrected: UFO means 'unidentified flying object', not 'strange objects coming from space'; question wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0030",
+  "verdict": "remove",
+  "question": "كيف يتم تكوين الروائح التي نشمها في أحلامنا؟",
+  "options": [
+   "تنشأ من العالم الخارجي",
+   "تتكون من ذكريات سابقة",
+   "تخلق في عقولنا",
+   "لا توجد روائح في الأحلام"
+  ],
+  "answer": 2,
+  "explanation": "تنشأ الروائح في الأحلام داخل الدماغ نفسه وغالبًا من دون منبه خارجي. ويعتمد الدماغ في ذلك على ذكريات وتجارب سابقة.",
+  "changes": "REMOVE: options 'تتكون من ذكريات سابقة' and 'تخلق في عقولنا' overlap (both arguably correct); the science is not settled enough for one unambiguous answer. Added 4th option only to satisfy format.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0031",
+  "verdict": "ok",
+  "question": "اللانوغو مصطلح متعلق بالشعر. ماذا يعني؟",
+  "options": [
+   "الشعر الناعم الذي ينمو على الأجنة",
+   "حالة طبية مرتبطة بتساقط الشعر",
+   "طفيلي يتغذى على شعر الإنسان",
+   "نوع من الشحوم يستخدمه الإسكيمو للحفاظ على شعرهم مصففاً"
+  ],
+  "answer": 0,
+  "explanation": "اللانوغو هو الزغب الناعم الرقيق الذي يغطي جسم الجنين في الرحم. ويتساقط عادة قبل الولادة أو بعدها بأسابيع قليلة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0032",
+  "verdict": "fixed",
+  "question": "أي من الكائنات التالية يُعد من القشريات؟",
+  "options": [
+   "ذباب الخيل",
+   "براغيث الماء",
+   "قمل الجسد",
+   "سوس الحبوب"
+  ],
+  "answer": 1,
+  "explanation": "براغيث الماء مثل الدافنيا قشريات صغيرة تعيش في المياه العذبة. أما ذباب الخيل والقمل والسوس فهي حشرات.",
+  "changes": "Original premise wrong: water fleas are not the smallest crustaceans (tantulocarids are smaller); rewritten to the correct fact using the same options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0033",
+  "verdict": "fixed",
+  "question": "ما المركب الموجود في الثوم والمعروف بخصائصه المضادة للبكتيريا؟",
+  "options": [
+   "الأليسين",
+   "الكافيين",
+   "الكابسيسين",
+   "النيكوتين"
+  ],
+  "answer": 0,
+  "explanation": "يتكون الأليسين عند هرس الثوم أو تقطيعه وله نشاط مضاد لعدد من أنواع البكتيريا. ولهذا وُصف الثوم قديمًا بأنه مضاد حيوي طبيعي.",
+  "changes": "Original was ambiguous (onion and turmeric also have antimicrobial properties); rewritten to garlic's active compound; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0034",
+  "verdict": "ok",
+  "question": "ما هو الغاز الأقل كثافة في العالم؟",
+  "options": [
+   "النيتروجين",
+   "الهيليوم",
+   "الهيدروجين",
+   "الأكسجين"
+  ],
+  "answer": 2,
+  "explanation": "الهيدروجين أخف العناصر وأقل الغازات كثافة لأن ذرته تتكون من بروتون واحد وإلكترون واحد. ويليه في الخفة غاز الهيليوم.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0035",
+  "verdict": "fixed",
+  "question": "ما الجرم الذي يدرسه أساسًا المرصد المقام على الشاطئ الشمالي لبحيرة بيغ بير في كاليفورنيا؟",
+  "options": [
+   "النجوم النابضة",
+   "الثقوب السوداء",
+   "القمر",
+   "الشمس"
+  ],
+  "answer": 3,
+  "explanation": "مرصد بيغ بير مرصد شمسي متخصص في دراسة الشمس وبقعها وتوهجاتها. وقد بُني وسط البحيرة لأن الماء يقلل الاضطرابات الجوية التي تشوش الرصد.",
+  "changes": "Fixed broken grammar and shortened question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0036",
+  "verdict": "fixed",
+  "question": "ماذا يحيط بكوكب عطارد بدلًا من الغلاف الجوي الحقيقي؟",
+  "options": [
+   "غلاف كثيف من ثاني أكسيد الكربون",
+   "غلاف غني بالنيتروجين والأكسجين",
+   "غلاف خارجي رقيق جدًا (إكزوسفير)",
+   "حلقات من الجليد"
+  ],
+  "answer": 2,
+  "explanation": "لا يملك عطارد غلافًا جويًا حقيقيًا بل غلافًا خارجيًا رقيقًا جدًا من ذرات تطلقها الرياح الشمسية من سطحه. ولهذا تتفاوت حرارته تفاوتًا كبيرًا بين الليل والنهار.",
+  "changes": "Yes/no question was ambiguous (Mercury has a thin exosphere); rewritten as a 4-option question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0037",
+  "verdict": "ok",
+  "question": "ما هو العالم الشهير الذي اكتشف أكبر أربعة أقمار للمشتري؟",
+  "options": [
+   "جاليليو جاليلي",
+   "روبرت هوك",
+   "يوهانس كيبلر",
+   "جيوفاني كاسيني"
+  ],
+  "answer": 0,
+  "explanation": "اكتشف غاليليو غاليلي عام 1610م أكبر أربعة أقمار للمشتري باستخدام تلسكوبه. وتُعرف هذه الأقمار بالأقمار الغاليلية وهي آيو وأوروبا وغانيميد وكاليستو.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0038",
+  "verdict": "fixed",
+  "question": "ما اسم أول محطة فضائية؟",
+  "options": [
+   "مير",
+   "ساليوت 1",
+   "سويوز",
+   "سكايلاب 1"
+  ],
+  "answer": 1,
+  "explanation": "أطلق الاتحاد السوفيتي محطة ساليوت 1 عام 1971م لتكون أول محطة فضائية في التاريخ. أما محطة سكايلاب الأمريكية فأطلقت عام 1973م.",
+  "changes": "Correct option made precise ('ساليوت 1').",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0039",
+  "verdict": "fixed",
+  "question": "أي من هذه الكائنات لديه الرؤية الأكثر تعقيدًا للألوان؟",
+  "options": [
+   "القرش الأبيض العظيم",
+   "قريدس فرس النبي",
+   "النمر البنغالي",
+   "الرتيلاء"
+  ],
+  "answer": 1,
+  "explanation": "يملك قريدس فرس النبي ما بين 12 و16 نوعًا من المستقبلات الضوئية مقابل ثلاثة أنواع فقط عند الإنسان. كما يستطيع رؤية الأشعة فوق البنفسجية والضوء المستقطب.",
+  "changes": "Spelling الابيض->الأبيض; simplified question wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0040",
+  "verdict": "ok",
+  "question": "ما هي سرعة الضوء في الفراغ تقريبًا؟",
+  "options": [
+   "300000 كم/ثانية",
+   "250000 كم/ثانية",
+   "12000 كم/ثانية",
+   "1000000 كم/ثانية"
+  ],
+  "answer": 0,
+  "explanation": "تبلغ سرعة الضوء في الفراغ 299792 كيلومترًا في الثانية أي نحو 300 ألف كيلومتر. ويستغرق ضوء الشمس نحو ثماني دقائق ليصل إلى الأرض.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0041",
+  "verdict": "fixed",
+  "question": "ما النسبة التقريبية التي تمثلها كتلة الشمس من كتلة النظام الشمسي كله؟",
+  "options": [
+   "حوالي 50٪",
+   "حوالي 99.8٪",
+   "حوالي 10٪",
+   "حوالي 86.2٪"
+  ],
+  "answer": 1,
+  "explanation": "تشكل الشمس نحو 99.8٪ من كتلة النظام الشمسي وتتوزع النسبة الباقية أساسًا على الكواكب. ويستحوذ المشتري وحده على معظم هذه النسبة الصغيرة.",
+  "changes": "Options mixed fractions (0.998) and percentages; normalized to percentages; question shortened.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0042",
+  "verdict": "fixed",
+  "question": "من هو مخترع الهاتف؟",
+  "options": [
+   "ألكسندر جراهام بيل",
+   "جون لوجي بيرد",
+   "نيكولا تيسلا",
+   "توماس إديسون"
+  ],
+  "answer": 0,
+  "explanation": "سجّل ألكسندر غراهام بيل براءة اختراع الهاتف عام 1876م. وأجرى أول مكالمة هاتفية مع مساعده توماس واتسون في العام نفسه.",
+  "changes": "Wording (الهواتف->الهاتف); spelling بيردي->بيرد.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0043",
+  "verdict": "fixed",
+  "question": "كم عدد الحويصلات الهوائية في رئتي الإنسان تقريبًا؟",
+  "options": [
+   "حوالي 3 ملايين",
+   "حوالي 30 مليونًا",
+   "مئات الملايين (نحو 300 إلى 500 مليون)",
+   "حوالي 30 مليارًا"
+  ],
+  "answer": 2,
+  "explanation": "تحتوي رئتا الإنسان البالغ على مئات الملايين من الحويصلات الهوائية تقدرها المراجع بين 300 و500 مليون. وتوفر هذه الحويصلات مساحة كبيرة لتبادل الأكسجين وثاني أكسيد الكربون.",
+  "changes": "Original options (150/300/500 million) were ambiguous since estimates range ~300-500 million (one study avg 480M); options rebuilt.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0044",
+  "verdict": "fixed",
+  "question": "متى ظهرت الكائنات الحية على الأرض لأول مرة وفق التقديرات الشائعة؟",
+  "options": [
+   "قبل نحو 4.5 مليار عام",
+   "قبل نحو 3.8 مليار عام",
+   "قبل نحو 2 مليار عام",
+   "قبل نحو 500 مليون عام"
+  ],
+  "answer": 1,
+  "explanation": "تشير الأدلة الأحفورية والكيميائية إلى ظهور الحياة على الأرض قبل نحو 3.5 إلى 4 مليارات عام ويُستشهد كثيرًا بتقدير 3.8 مليار عام. أما 4.5 مليار عام فهو عمر الأرض نفسها.",
+  "changes": "Added 'approx./common estimates' (exact date is debated); added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0045",
+  "verdict": "remove",
+  "question": "كيف يستطيع الثعلب أن يخفي رائحته ؟",
+  "options": [
+   "يبلل نفسه بالتراب",
+   "يبلل نفسه بالماء",
+   "يقفز في الماء",
+   "يستخدم العطور"
+  ],
+  "answer": 1,
+  "explanation": "يُروى أن الثعلب يدخل الماء ليضلل الكلاب التي تتعقب رائحته. لكن هذه المعلومة شائعة في الموروث الشعبي أكثر من الدراسات العلمية.",
+  "changes": "REMOVE: claim is folklore not verifiable in scientific sources; also options 'يبلل نفسه بالماء' and 'يقفز في الماء' overlap (both 'correct').",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0046",
+  "verdict": "ok",
+  "question": "أي مما يلي يعد نسبة السكر الطبيعية في الدم أثناء الصيام؟",
+  "options": [
+   "أقل من 125 مجم/ديسيلتر (6.9 مليمول/لتر)",
+   "أقل من 140 ملغم/ديسيلتر (7.8 ملمول/لتر)",
+   "أقل من 160 ملغم/ديسيلتر (8.9 ملمول/لتر)",
+   "أقل من 100 ملجم/ديسيلتر (5.6 ملي مول/لتر)"
+  ],
+  "answer": 3,
+  "explanation": "يُعد سكر الدم الصائم طبيعيًا إذا كان أقل من 100 ملغم/ديسيلتر. أما القراءة من 100 إلى 125 فتدل على مرحلة ما قبل السكري و126 فأكثر تدل على السكري.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0047",
+  "verdict": "fixed",
+  "question": "ما نوع الدهون الغالب في الجوز (عين الجمل)؟",
+  "options": [
+   "الدهون المشبعة",
+   "الدهون المتحولة",
+   "الدهون المتعددة غير المشبعة",
+   "الكوليسترول"
+  ],
+  "answer": 2,
+  "explanation": "معظم دهون الجوز دهون متعددة غير مشبعة ومنها حمض ألفا لينولينيك من أوميغا 3. لكنه يحتوي أيضًا على نسبة صغيرة من الدهون المشبعة.",
+  "changes": "WRONG ANSWER fixed: statement 'walnuts contain ONLY unsaturated fats' is false (they contain some saturated fat) yet was marked true; rewritten as 4-option question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0048",
+  "verdict": "fixed",
+  "question": "ما الأداة التي استخدمها غاليليو عام 1609م لرصد الأجرام السماوية فطوّرت علم الفلك؟",
+  "options": [
+   "الساعة",
+   "البوصلة",
+   "المجهر",
+   "التلسكوب"
+  ],
+  "answer": 3,
+  "explanation": "طوّر غاليليو التلسكوب عام 1609م ورصد به جبال القمر وأقمار المشتري وأطوار الزهرة. وقد أحدث التلسكوب نقلة كبيرة في فهم الكون.",
+  "changes": "Options 'المنظار' and 'التلسكوب' are synonyms; replaced with 'المجهر'; question made precise (clocks also contributed to astronomy).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0049",
+  "verdict": "fixed",
+  "question": "في أي مرحلة من النوم تحدث معظم الأحلام الواضحة؟",
+  "options": [
+   "مرحلة النوم العميق",
+   "مرحلة حركة العين السريعة",
+   "مرحلة الاستيقاظ",
+   "مرحلة النعاس الأولى"
+  ],
+  "answer": 1,
+  "explanation": "تحدث معظم الأحلام الواضحة في مرحلة حركة العين السريعة حين يكون نشاط الدماغ مرتفعًا. وتتكرر هذه المرحلة عدة مرات في الليلة وتطول قرب الصباح.",
+  "changes": "Added 'most vivid' (dreams can also occur in non-REM sleep); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0050",
+  "verdict": "fixed",
+  "question": "من رائد الفضاء السوفيتي الذي أصبح في 18 مارس 1965م أول إنسان يسبح في الفضاء؟",
+  "options": [
+   "فالنتينا تيريشكوفا",
+   "أليكسي ليونوف",
+   "جيرمان تيتوف",
+   "يوري غاغارين"
+  ],
+  "answer": 1,
+  "explanation": "خرج أليكسي ليونوف من المركبة فوسخود 2 في 18 مارس 1965م وبقي خارجها نحو 12 دقيقة. وبذلك أصبح أول إنسان يسير في الفضاء.",
+  "changes": "Shortened long question (was >25 words).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0051",
+  "verdict": "remove",
+  "question": "من أول من حدد ارتفاع الشمس ؟",
+  "options": [
+   "أرسطو",
+   "الرازي",
+   "أبقراط",
+   "ثابت بن قرة"
+  ],
+  "answer": 3,
+  "explanation": "يُنسب إلى ثابت بن قرة اهتمام كبير بحساب حركة الشمس وارتفاعها. لكن القول بأنه أول من حدد ارتفاع الشمس لا يمكن التحقق منه في المصادر الموثوقة.",
+  "changes": "REMOVE: 'first to determine the sun's altitude' is vague and unverifiable (solar altitude was measured since antiquity, e.g. with gnomons).",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0052",
+  "verdict": "ok",
+  "question": "ما هي المادة التي يتكون منها الشعر والتي نفسها تتكون منها الأظافر؟",
+  "options": [
+   "المياه",
+   "الكولاجين",
+   "الكيراتين",
+   "الهيالورونيك"
+  ],
+  "answer": 2,
+  "explanation": "يتكون الشعر والأظافر أساسًا من الكيراتين وهو بروتين ليفي قوي. ويوجد الكيراتين أيضًا في الطبقة الخارجية من الجلد.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0053",
+  "verdict": "fixed",
+  "question": "إيساو ميوشي متخصص ياباني في إعادة التدوير. ما الذي أعاد تدويره؟",
+  "options": [
+   "عجلات الروليت",
+   "أطقم الأسنان",
+   "أجهزة كمبيوتر ماكنتوش القديمة",
+   "آلات باتشينكو"
+  ],
+  "answer": 1,
+  "explanation": "أسس إيساو ميوشي عام 2006م جمعية يابانية لإعادة تدوير أطقم الأسنان المستعملة واستخراج الذهب والفضة والبلاديوم منها. ويذهب جزء كبير من العائد إلى منظمة اليونيسف.",
+  "changes": "Minor wording (removed 'ذكي للغاية').",
+  "confidence": "high",
+  "sources": [
+   "https://www.japantimes.co.jp/life/2007/02/18/general/solo-initiative-turns-used-dentures-into-a-goldmine-for-needy-children"
+  ]
+ },
+ {
+  "id": "ar-science-0054",
+  "verdict": "ok",
+  "question": "إن الفيتامينات الموجودة في مركب B لها العديد من الوظائف ولكنها بشكل عام تلعب الدور الأكثر أهمية في أي من هذه العمليات في جسم الإنسان؟",
+  "options": [
+   "إفراز الخلية",
+   "استقلاب الخلية",
+   "تكاثر الخلايا",
+   "تجديد الخلايا"
+  ],
+  "answer": 1,
+  "explanation": "تعمل فيتامينات ب مرافقات إنزيمية في تفاعلات الاستقلاب التي تحول الغذاء إلى طاقة. ونقص أي منها قد يسبب مشكلات في الأعصاب والجلد والدم.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0055",
+  "verdict": "fixed",
+  "question": "ما اسم أقدم عملية جراحية معروفة في الرأس؟",
+  "options": [
+   "نقب الجمجمة (التربنة)",
+   "استئصال اللوزتين",
+   "الولادة القيصرية",
+   "قسطرة القلب"
+  ],
+  "answer": 0,
+  "explanation": "نقب الجمجمة عملية يُحدث فيها ثقب في عظم الجمجمة وقد عُثر على جماجم منقوبة تعود إلى العصر الحجري الحديث. وتدل آثار الالتئام فيها على أن كثيرًا من المرضى نجوا بعدها.",
+  "changes": "Original premise unverifiable ('هوتو' as first head surgeon; trepanation is prehistoric); rewritten to the established fact; options rebuilt.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0056",
+  "verdict": "ok",
+  "question": "ما هو المركب الإدماني في التبغ؟",
+  "options": [
+   "الكحول",
+   "النيكوتين",
+   "الكوكايين",
+   "الكافيين"
+  ],
+  "answer": 1,
+  "explanation": "النيكوتين هو المادة المسببة للإدمان في التبغ إذ يحفز إفراز الدوبامين في الدماغ. ويصل إلى الدماغ خلال ثوانٍ من استنشاق دخان السجائر.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0057",
+  "verdict": "fixed",
+  "question": "ما الاسم الآخر لفيتامين ب3؟",
+  "options": [
+   "الثيامين",
+   "الريبوفلافين",
+   "النياسين",
+   "البيوتين"
+  ],
+  "answer": 2,
+  "explanation": "فيتامين ب3 هو النياسين ويؤدي نقصه الشديد إلى مرض البلاغرا. أما الثيامين فهو فيتامين ب1 والريبوفلافين فيتامين ب2 والبيوتين فيتامين ب7.",
+  "changes": "True/false question with a vague claim rewritten as a 4-option question on niacin; Latin comma removed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0058",
+  "verdict": "ok",
+  "question": "من هو العالم الإنجليزي الذي اكتشف قانون الجاذبية؟",
+  "options": [
+   "ستيفن هوكينغ",
+   "إسحاق نيوتن",
+   "غاليليو غاليلي",
+   "ألبرت أينشتاين"
+  ],
+  "answer": 1,
+  "explanation": "صاغ إسحاق نيوتن قانون الجذب العام في كتابه المبادئ الرياضية للفلسفة الطبيعية عام 1687م. وينص على أن كل جسمين يتجاذبان بقوة تتناسب مع كتلتيهما.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0059",
+  "verdict": "fixed",
+  "question": "ما الحجر الكريم الذي يتكون أساسًا من أكسيد الألومنيوم (Al2O3)؟",
+  "options": [
+   "الألماس",
+   "العقيق",
+   "الياقوت",
+   "اليشم"
+  ],
+  "answer": 2,
+  "explanation": "يتكون الياقوت من معدن الكوروندوم وهو أكسيد الألومنيوم المتبلور. ويعود لونه الأحمر إلى شوائب من عنصر الكروم.",
+  "changes": "Name 'ثالث أكسيد الألمنيوم' is incorrect chemistry (it is aluminium oxide, Al2O3); question rephrased; option 'الألومنيوم' (the element) replaced with diamond.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0060",
+  "verdict": "fixed",
+  "question": "ماذا تصنع شركة إيكوبود (Ecopod) في سسكس بإنجلترا من الورق المعاد تدويره؟",
+  "options": [
+   "علب الطعام",
+   "التوابيت",
+   "بيوت الكلاب",
+   "الشقق السكنية"
+  ],
+  "answer": 1,
+  "explanation": "تصنع شركة إيكوبود توابيت صديقة للبيئة من الورق المعاد تدويره. وتتحلل هذه التوابيت سريعًا في التربة مقارنة بالتوابيت الخشبية.",
+  "changes": "Statement converted into a question; Latin comma removed.",
+  "confidence": "high",
+  "sources": [
+   "https://www.salford.gov.uk/births-marriages-and-deaths/dealing-with-a-death/planning-a-funeral/biodegradable-coffins"
+  ]
+ },
+ {
+  "id": "ar-science-0061",
+  "verdict": "fixed",
+  "question": "أي مما يلي يحدد العنصر الكيميائي الذي تنتمي إليه الذرة؟",
+  "options": [
+   "عدد البروتونات",
+   "لا شيء مما سبق",
+   "عدد الإلكترونات",
+   "عدد النيوترونات"
+  ],
+  "answer": 0,
+  "explanation": "يحدد عدد البروتونات في النواة وهو العدد الذري نوع العنصر الكيميائي. أما اختلاف عدد النيوترونات فينتج نظائر للعنصر نفسه.",
+  "changes": "Unclear option 'أيا من هذه' replaced with 'لا شيء مما سبق'; question wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0062",
+  "verdict": "ok",
+  "question": "ما هو الاسم العلمي لمرض الصفراء؟",
+  "options": [
+   "الهالون",
+   "المرض الأصفر",
+   "الإيكزيما",
+   "اليرقان"
+  ],
+  "answer": 3,
+  "explanation": "اليرقان هو اصفرار الجلد وبياض العينين بسبب ارتفاع مادة البيليروبين في الدم. ويُعرف شعبيًا باسم الصفراء وقد ينتج عن أمراض الكبد أو انسداد القنوات الصفراوية.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0063",
+  "verdict": "fixed",
+  "question": "ما العبارة الصحيحة حول الأعاصير المدارية؟",
+  "options": [
+   "تدور الأعاصير في نصف الكرة الشمالي عكس اتجاه عقارب الساعة.",
+   "الأعاصير أنظمة ضغط مرتفع.",
+   "تتشكل الأعاصير المدارية فوق الصحارى الجافة.",
+   "تشتد الأعاصير عادة بعد وصولها إلى اليابسة."
+  ],
+  "answer": 0,
+  "explanation": "تدور الأعاصير في نصف الكرة الشمالي عكس عقارب الساعة بسبب تأثير قوة كوريوليس الناتجة عن دوران الأرض. أما في نصف الكرة الجنوبي فتدور مع اتجاه عقارب الساعة.",
+  "changes": "Question wording fixed (أبحث); wrong options 'air moves away from center' (true aloft) and 'always carry warm air' (warm-core) were arguably true, replaced with clearly false statements.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0064",
+  "verdict": "fixed",
+  "question": "ما اسم النجم النيوتروني سريع الدوران الذي يُصدر نبضات منتظمة من الإشعاع؟",
+  "options": [
+   "الكوازار",
+   "الثقب الأسود",
+   "النجم النابض (البلسار)",
+   "القزم الأبيض"
+  ],
+  "answer": 2,
+  "explanation": "النجم النابض نجم نيوتروني يدور بسرعة كبيرة ويُطلق حزمًا من الإشعاع تُرصد على شكل نبضات منتظمة. وقد اكتُشف أول نجم نابض عام 1967م.",
+  "changes": "'Synonym' was imprecise (pulsars are a type of neutron star); question rewritten; option spellings fixed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0065",
+  "verdict": "fixed",
+  "question": "من العالم المسلم الذي قاس نصف قطر الأرض بقياس انخفاض الأفق من قمة جبل؟",
+  "options": [
+   "الزهراوي",
+   "ابن النفيس",
+   "البيروني",
+   "الرازي"
+  ],
+  "answer": 2,
+  "explanation": "ابتكر البيروني طريقة لقياس نصف قطر الأرض برصد زاوية انخفاض الأفق من قمة جبل قرب قلعة نندنة في الهند. وجاءت نتيجته قريبة جدًا من القيمة الحديثة.",
+  "changes": "Original was ambiguous (many Muslim scholars incl. al-Kindi, al-Khwarizmi, Ibn Khaldun affirmed Earth's sphericity); rewritten to a unique fact; options rebuilt.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0066",
+  "verdict": "ok",
+  "question": "ما هو العنصر الذي يتكون منه الغلاف الجوي لكوكب المشتري في الغالب؟",
+  "options": [
+   "الهليوم",
+   "الأرجون",
+   "الهيدروجين",
+   "نيون"
+  ],
+  "answer": 2,
+  "explanation": "يتكون الغلاف الجوي للمشتري في معظمه من الهيدروجين يليه الهيليوم. وتحتوي سحبه على كميات قليلة من الأمونيا والميثان وبخار الماء.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0067",
+  "verdict": "fixed",
+  "question": "ما اسم المرض المناعي الذي يسبب تساقط الشعر على شكل بقع دائرية؟",
+  "options": [
+   "البهاق",
+   "الثعلبة",
+   "حب الشباب",
+   "الأكزيما"
+  ],
+  "answer": 1,
+  "explanation": "الثعلبة مرض مناعي ذاتي يهاجم فيه الجهاز المناعي بصيلات الشعر فيتساقط على شكل بقع. ويمكن أن تصيب فروة الرأس واللحية وغيرهما.",
+  "changes": "Original ambiguous: 'fungi' (tinea capitis) also affects the scalp; rewritten to a unique description; options rebuilt.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0068",
+  "verdict": "fixed",
+  "question": "أي مرض شهدت الولايات المتحدة أسوأ تفشٍّ له عام 1952م بنحو 58 ألف إصابة؟",
+  "options": [
+   "السعال الديكي",
+   "الملاريا",
+   "الجدري",
+   "شلل الأطفال"
+  ],
+  "answer": 3,
+  "explanation": "شهدت الولايات المتحدة عام 1952م أسوأ وباء لشلل الأطفال في تاريخها بنحو 58 ألف إصابة. وبعد ذلك بثلاث سنوات اعتُمد لقاح جوناس سولك.",
+  "changes": "Statement converted into a question; claim narrowed (it was the worst polio epidemic, not the worst epidemic overall — 1918 flu was worse); Latin comma removed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0069",
+  "verdict": "ok",
+  "question": "ما هو الاسم العلمي لمرض الزرق أو ارتفاع ضغط العين؟",
+  "options": [
+   "مرض الضغط",
+   "مرض الصرع",
+   "مرض السكري",
+   "مرض الجلاكوما"
+  ],
+  "answer": 3,
+  "explanation": "الجلوكوما أو الزرق مرض يتلف العصب البصري وغالبًا ما يرتبط بارتفاع ضغط العين. وقد يؤدي إلى فقدان البصر إذا لم يُعالج مبكرًا.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0070",
+  "verdict": "fixed",
+  "question": "من الذي اكتشف الدورة الدموية الصغرى (الرئوية)؟",
+  "options": [
+   "الخوارزمي",
+   "جابر بن حيان",
+   "ابن النفيس",
+   "أبو بكر الرازي"
+  ],
+  "answer": 2,
+  "explanation": "وصف ابن النفيس في القرن السابع الهجري مرور الدم من القلب إلى الرئتين ثم عودته إلى القلب. أما الدورة الدموية الكبرى فوصفها الطبيب الإنجليزي ويليام هارفي عام 1628م.",
+  "changes": "Precision: Ibn al-Nafis discovered the pulmonary (minor) circulation; systemic circulation is credited to Harvey.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0071",
+  "verdict": "fixed",
+  "question": "أي الكواكب التالية لا يملك غلافًا جويًا حقيقيًا بل غلافًا خارجيًا رقيقًا جدًا؟",
+  "options": [
+   "الزهرة",
+   "المريخ",
+   "عطارد",
+   "المشتري"
+  ],
+  "answer": 2,
+  "explanation": "يحيط بعطارد غلاف خارجي رقيق جدًا لا يُعد غلافًا جويًا حقيقيًا بسبب قربه من الشمس وضعف جاذبيته. أما الزهرة فلها أكثف غلاف جوي بين الكواكب الصخرية.",
+  "changes": "Original phrasing inaccurate (Mercury has a thin exosphere; 'only' and life-claim removed); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0072",
+  "verdict": "fixed",
+  "question": "ما أكبر كوكب في النظام الشمسي ويتسع حجمه لأكثر من 1300 كوكب بحجم الأرض؟",
+  "options": [
+   "المريخ",
+   "الزهرة",
+   "زحل",
+   "المشتري"
+  ],
+  "answer": 3,
+  "explanation": "المشتري أكبر الكواكب إذ يبلغ حجمه نحو 1321 ضعف حجم الأرض. وهو أكبر كتلة من جميع الكواكب الأخرى مجتمعة.",
+  "changes": "FACT fixed: Jupiter's volume is ~1321 Earths (not 121.9); Latin comma removed; 'الزحل'->'زحل'.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0073",
+  "verdict": "fixed",
+  "question": "من الحداد الإسكتلندي الذي يُنسب إليه صنع أول دراجة تُدفع بالدواسات نحو عام 1839م؟",
+  "options": [
+   "بيير ميشو",
+   "كيركباتريك ماكميلان",
+   "كارل درايس",
+   "جون كيمب ستارلي"
+  ],
+  "answer": 1,
+  "explanation": "يُنسب إلى الحداد الإسكتلندي كيركباتريك ماكميلان صنع أول دراجة تُدفع بالدواسات نحو عام 1839م. أما الألماني كارل درايس فاخترع قبله عام 1817م دراجة بلا دواسات تُدفع بالقدمين.",
+  "changes": "Question restructured (bicycle invention is disputed: Drais 1817 vs Macmillan); asked specifically about the Scottish attribution; full names; options rebuilt (removed da Vinci myth).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0074",
+  "verdict": "ok",
+  "question": "ما هي درجة حرارة نواة الشمس؟",
+  "options": [
+   "15,000,000 درجة مئوية",
+   "15,000,000 درجة فهرنهايت",
+   "1000 درجة كلفن",
+   "70 درجة مئوية"
+  ],
+  "answer": 0,
+  "explanation": "تبلغ حرارة نواة الشمس نحو 15 مليون درجة مئوية بفعل تفاعلات الاندماج النووي. وفيها تندمج نوى الهيدروجين لتكوّن الهيليوم وتطلق طاقة هائلة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0075",
+  "verdict": "fixed",
+  "question": "ما الوظيفة التي تتحكم فيها منطقة بروكا (Broca's area) في دماغ الإنسان؟",
+  "options": [
+   "أنماط النوم",
+   "البصر",
+   "السمع",
+   "الكلام"
+  ],
+  "answer": 3,
+  "explanation": "منطقة بروكا مسؤولة عن إنتاج الكلام وتقع غالبًا في الفص الجبهي الأيسر. وتسمى باسم الطبيب الفرنسي بول بروكا الذي وصفها عام 1861م.",
+  "changes": "Question wording fixed; Latin comma and stray spaces removed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0076",
+  "verdict": "ok",
+  "question": "من ماذا تصنع الأظافر؟",
+  "options": [
+   "حديد",
+   "كالسيوم",
+   "كيراتين",
+   "زجاج"
+  ],
+  "answer": 2,
+  "explanation": "تتكون الأظافر من طبقات من الكيراتين وهو بروتين صلب. ولا يُعد الكالسيوم مكونًا رئيسيًا لها خلافًا للاعتقاد الشائع.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0077",
+  "verdict": "fixed",
+  "question": "ماذا يسمى الكحول الخالي من الماء؟",
+  "options": [
+   "غير المخفف",
+   "المطلق",
+   "المقطر",
+   "المتبخر"
+  ],
+  "answer": 1,
+  "explanation": "يسمى الإيثانول الخالي تقريبًا من الماء بالكحول المطلق ويستخدم في المختبرات والصناعة. ولا يمكن الوصول إليه بالتقطير العادي وحده لأن الكحول يكوّن مع الماء مزيجًا ثابت الغليان.",
+  "changes": "'الغير مخفف'->'غير المخفف'; removed space before '؟'.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0078",
+  "verdict": "fixed",
+  "question": "يمتلك كوكب الزهرة أكثف غلاف جوي بين الكواكب الصخرية. ما الغاز الذي يشكل معظمه؟",
+  "options": [
+   "الأكسجين",
+   "النيون",
+   "الهيليوم",
+   "ثاني أكسيد الكربون"
+  ],
+  "answer": 3,
+  "explanation": "يتكون نحو 96٪ من الغلاف الجوي للزهرة من ثاني أكسيد الكربون. ويسبب ذلك احتباسًا حراريًا شديدًا يجعل الزهرة أحر كواكب المجموعة الشمسية.",
+  "changes": "FACT fixed: Venus has the densest atmosphere among rocky planets (gas giants are denser overall); CO2 is a compound, so 'element' changed to 'gas'; shortened.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0079",
+  "verdict": "ok",
+  "question": "أي من هذه هي درجة حرارة سطح الشمس؟",
+  "options": [
+   "9950 درجة فهرنهايت",
+   "11450 درجة فهرنهايت",
+   "7450 درجة فهرنهايت",
+   "2350 درجة فهرنهايت"
+  ],
+  "answer": 0,
+  "explanation": "تبلغ حرارة سطح الشمس نحو 5500 درجة مئوية أي قرابة 9950 درجة فهرنهايت. أما الهالة الشمسية الخارجية فتزيد حرارتها على مليون درجة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0080",
+  "verdict": "ok",
+  "question": "أي من هذه الأسماك يعتبر مصدرًا رئيسيًا لأحماض أوميجا 3 الدهنية؟",
+  "options": [
+   "سمك السالمون",
+   "التونة",
+   "كل هذه",
+   "سمك الأسقمري البحري"
+  ],
+  "answer": 2,
+  "explanation": "يُعد السلمون والتونة والإسقمري من الأسماك الدهنية الغنية بأحماض أوميغا 3. وتساعد هذه الأحماض في دعم صحة القلب والدماغ.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ }
+]

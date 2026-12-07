@@ -1,0 +1,1550 @@
+[
+ {
+  "id": "ar-religion-1070",
+  "category": "religion",
+  "question": "من القائل في القرآن: (قَالَ إِن سَأَلْتُكَ عَن شَيْءٍ بَعْدَهَا فَلَا تُصَاحِبْنِي)؟",
+  "options": [
+   "موسى عليه السلام للخضر",
+   "هارون عليه السلام لموسى",
+   "يوشع بن نون لموسى"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1071",
+  "category": "religion",
+  "question": "من القائل في قوله تعالى: (إِنِّي وَجَدتُّ امْرَأَةً تَمْلِكُهُمْ وَأُوتِيَتْ مِن كُلِّ شَيْءٍ)؟",
+  "options": [
+   "ملكة سبأ",
+   "الهدهد",
+   "أحد جنود سليمان من الجن",
+   "سليمان عليه السلام"
+  ],
+  "answer": 1,
+  "explanation": "قالها الهدهد لسليمان عليه السلام حين عاد بخبر ملكة سبأ، كما في سورة النمل الآية 23."
+ },
+ {
+  "id": "ar-religion-1072",
+  "category": "religion",
+  "question": "ما الغزوة التي أشار إليها قوله تعالى: (إِن يَمْسَسْكُمْ قَرْحٌ فَقَدْ مَسَّ الْقَوْمَ قَرْحٌ مِّثْلُهُ)؟",
+  "options": [
+   "غزوة بدر",
+   "غزوة أحد",
+   "غزوة الخندق"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1073",
+  "category": "religion",
+  "question": "إلى أي غزوة يشير قوله تعالى: (إِذْ جَاءَتْكُمْ جُنُودٌ فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا وَجُنُودًا لَّمْ تَرَوْهَا)؟",
+  "options": [
+   "غزوة الأحزاب (الخندق)",
+   "غزوة حنين",
+   "غزوة تبوك"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1074",
+  "category": "religion",
+  "question": "ما الغزوة التي تصفها آية: (إِذْ أَنتُم بِالْعُدْوَةِ الدُّنْيَا وَهُم بِالْعُدْوَةِ الْقُصْوَى)؟",
+  "options": [
+   "غزوة بدر",
+   "غزوة أحد",
+   "غزوة مؤتة"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1075",
+  "category": "religion",
+  "question": "ما الغزوة التي تشير إليها آية: (لَوْ كَانَ عَرَضًا قَرِيبًا وَسَفَرًا قَاصِدًا لَّاتَّبَعُوكَ)؟",
+  "options": [
+   "غزوة خيبر",
+   "غزوة فتح مكة",
+   "غزوة تبوك"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1076",
+  "category": "religion",
+  "question": "من المتحدث في قوله تعالى: (قَالَ بَلْ فَعَلَهُ كَبِيرُهُمْ هَذَا...)؟",
+  "options": [
+   "يوسف عليه السلام",
+   "إبراهيم عليه السلام",
+   "موسى عليه السلام"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1077",
+  "category": "religion",
+  "question": "من المتحدث في قوله تعالى: (قَالَ إِن سَأَلْتُكَ عَن شَيْءٍ بَعْدَهَا فَلَا تُصَاحِبَنِي...)؟",
+  "options": [
+   "موسى عليه السلام",
+   "هارون عليه السلام",
+   "يوشع بن نون"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1078",
+  "category": "religion",
+  "question": "ما الغزوة التي أشار الله إليها بقوله: (إِن يَمْسَسْكُمْ قَرْحٌ فَقَدْ مَسَّ الْقَوْمَ قَرْحٌ مِثْلُهُ)؟",
+  "options": [
+   "غزوة بدر",
+   "غزوة أحد",
+   "غزوة الخندق"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1079",
+  "category": "religion",
+  "question": "إلى أي غزوة يشير قوله تعالى: (إِذْ جَاءَتْكُمْ جُنُودٌ فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا...)؟",
+  "options": [
+   "غزوة الأحزاب",
+   "غزوة حنين",
+   "غزوة تبوك"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1080",
+  "category": "religion",
+  "question": "ما الغزوة التي تشير إليها الآية: (إِذْ أَنتُم بِالْعُدْوَةِ الدُّنْيَا وَهُم بِالْعُدْوَةِ الْقُصْوَى)؟",
+  "options": [
+   "غزوة بدر",
+   "غزوة أحد",
+   "غزوة مؤتة"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1081",
+  "category": "religion",
+  "question": "ما الغزوة التي تشير إليها الآية: (لَوْ كَانَ عَرَضًا قَرِيبًا وَسَفَرًا قَاصِدًا لَّاتَّبَعُوكَ...)؟",
+  "options": [
+   "غزوة خيبر",
+   "غزوة الفتح",
+   "غزوة تبوك"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1082",
+  "category": "religion",
+  "question": "ما السورة التي نزلت في أعمام النبي ﷺ (أبي لهب)؟",
+  "options": [
+   "سورة المسد",
+   "سورة الكافرون",
+   "سورة قريش"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1083",
+  "category": "religion",
+  "question": "ما السورة التي اشتملت على ألف خبر وألف أمر وألف نهي؟",
+  "options": [
+   "سورة آل عمران",
+   "سورة البقرة",
+   "سورة المائدة"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1084",
+  "category": "religion",
+  "question": "ما أطول قصة في القرآن الكريم؟",
+  "options": [
+   "قصة موسى",
+   "قصة يوسف عليه السلام",
+   "قصة نوح"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1085",
+  "category": "religion",
+  "question": "ما المدينة التي ذكر القرآن أنه لا مثيل لها (لم يخلق مثلها في البلاد)؟",
+  "options": [
+   "بابل",
+   "مدينة إرم",
+   "مدين"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1086",
+  "category": "religion",
+  "question": "ما البيت الموجود في السماء الذي ذكر اسمه في القرآن الكريم؟",
+  "options": [
+   "البيت العتيق",
+   "البيت المعمور",
+   "البيت المقدس"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1087",
+  "category": "religion",
+  "question": "ذكر في القرآن جمع كلمة إنسان (أناسي)، في أي سورة وردت؟",
+  "options": [
+   "سورة الفرقان",
+   "سورة الإنسان",
+   "سورة مريم"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1088",
+  "category": "religion",
+  "question": "ما الآية التي ذكرت كفارة الأيمان؟",
+  "options": [
+   "المائدة آية 89",
+   "البقرة آية 225",
+   "النحل آية 91"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1089",
+  "category": "religion",
+  "question": "ما السورة التي ذكرت فيها قصة هابيل وقابيل؟",
+  "options": [
+   "سورة الأعراف",
+   "سورة المائدة",
+   "سورة القصص"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1090",
+  "category": "religion",
+  "question": "فيمن نزل قوله تعالى: (يا أيها الإنسان ما غرك بربك الكريم)؟",
+  "options": [
+   "أبي بن خلف",
+   "أبو جهل",
+   "الوليد بن المغيرة"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1091",
+  "category": "religion",
+  "question": "ما السورة التي ذكر بها الرقم ألف ثلاث مرات؟",
+  "options": [
+   "سورة الأنفال",
+   "سورة القدر",
+   "سورة الحج"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1092",
+  "category": "religion",
+  "question": "ما الآية التي تحرم نظر الرجال إلى النساء ونظر النساء إلى الرجال؟",
+  "options": [
+   "سورة النور آية 30 و31",
+   "سورة النساء آية 34",
+   "سورة الأحزاب آية 59"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1093",
+  "category": "religion",
+  "question": "ما معنى الحيوان في قوله: (وَإِنَّ الدَّارَ الْآخِرَةَ لَهِيَ الْحَيَوَانُ)؟",
+  "options": [
+   "المخلوقات الحية",
+   "الحياة الدائمة الباقية الكاملة",
+   "عالم الدواب"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1094",
+  "category": "religion",
+  "question": "وردت (مثنى وثلاث ورباع) في القرآن مرتين في أي سورتين؟",
+  "options": [
+   "النساء وفاطر",
+   "النساء والمائدة",
+   "البقرة والنساء"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1095",
+  "category": "religion",
+  "question": "بماذا يعرف الذين تتساوى حسناتهم وسيئاتهم يوم القيامة؟",
+  "options": [
+   "أهل الصفة",
+   "أهل الأعراف",
+   "أهل الكهف"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1096",
+  "category": "religion",
+  "question": "آية تدل على أن الرسول إلى الناس لا يكون ملكاً؟",
+  "options": [
+   "الأنعام آية 9",
+   "الأعراف آية 158",
+   "هود آية 12"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1097",
+  "category": "religion",
+  "question": "ما السورة التي نزلت على النبي مرتين مرة بمكة ومرة بالمدينة؟",
+  "options": [
+   "سورة الإخلاص",
+   "سورة الفاتحة",
+   "سورة يس"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1098",
+  "category": "religion",
+  "question": "كم يبلغ عدد أسماء سورة الفاتحة؟",
+  "options": [
+   "10 أسماء",
+   "25 اسماً",
+   "50 اسماً"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1099",
+  "category": "religion",
+  "question": "من مؤلف كتاب (دراسات قرآنية)؟",
+  "options": [
+   "محمد قطب",
+   "سيد قطب",
+   "محمود شلتوت"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1100",
+  "category": "religion",
+  "question": "من مؤلف كتاب (كما تحدث القرآن)؟",
+  "options": [
+   "خالد محمد خالد",
+   "محمد الغزالي",
+   "علي الصلابي"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1101",
+  "category": "religion",
+  "question": "من مؤلف كتاب (التصوير الفني في القرآن)؟",
+  "options": [
+   "سيد قطب",
+   "طه حسين",
+   "عباس العقاد"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1102",
+  "category": "religion",
+  "question": "من مؤلف كتاب (منهج القرآن في بناء المجتمع)؟",
+  "options": [
+   "محمود شلتوت",
+   "يوسف القرضاوي",
+   "محمد حسين فضل الله"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1103",
+  "category": "religion",
+  "question": "من مؤلف كتاب (إعجاز القرآن)؟",
+  "options": [
+   "مصطفى صادق الرافعي",
+   "الجرجاني",
+   "الباقلاني"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1104",
+  "category": "religion",
+  "question": "من مؤلف كتاب (البرهان في علوم القرآن)؟",
+  "options": [
+   "الزركشي",
+   "السيوطي",
+   "ابن كثير"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1105",
+  "category": "religion",
+  "question": "من مؤلف كتاب (المحاور الخمسة للقرآن الكريم)؟",
+  "options": [
+   "الشيخ محمد الغزالي",
+   "الشعراوي",
+   "سلمان العودة"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1106",
+  "category": "religion",
+  "question": "من مؤلف كتاب (فقه النصر والتمكين في القرآن الكريم)؟",
+  "options": [
+   "علي محمد محمد الصلابي",
+   "محمد قطب",
+   "راشد الغنوشي"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1107",
+  "category": "religion",
+  "question": "كم مرة ورد (أم الكتاب) في القرآن؟",
+  "options": [
+   "مرتان",
+   "ثلاث مرات",
+   "خمس مرات"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1108",
+  "category": "religion",
+  "question": "من الذي كان إبراهيم عليه السلام من شيعته؟",
+  "options": [
+   "نوح عليه السلام",
+   "آدم عليه السلام",
+   "إدريس عليه السلام"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1109",
+  "category": "religion",
+  "question": "ما عقوبة المنافق في الآخرة؟",
+  "options": [
+   "في الدرك الأسفل من النار",
+   "في الطبقة الأولى من النار",
+   "خارج النار لكنه لا يدخل الجنة"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1110",
+  "category": "religion",
+  "question": "أين نزلت أول آيات القرآن الكريم؟",
+  "options": [
+   "في الكعبة",
+   "في غار حراء بمكة المكرمة",
+   "في دار الأرقم"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1111",
+  "category": "religion",
+  "question": "ما السورتان اللتان عدد آياتهما ثلاث آيات فقط؟",
+  "options": [
+   "الفلق والناس",
+   "سورتا العصر والكوثر",
+   "الإخلاص والنصر"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1112",
+  "category": "religion",
+  "question": "ما الآية التي يوجد بها ثلاثون ميماً؟",
+  "options": [
+   "آية الكرسي",
+   "آية الدين",
+   "آية المباهلة"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1113",
+  "category": "religion",
+  "question": "ما السورة التي يطلق عليها سورة الحجة؟",
+  "options": [
+   "سورة الأنعام",
+   "سورة الأعراف",
+   "سورة البقرة"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1114",
+  "category": "religion",
+  "question": "ما السورة التي تسمى سورة موسى؟",
+  "options": [
+   "سورة القصص",
+   "سورة طه",
+   "سورة النمل"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1115",
+  "category": "religion",
+  "question": "ما السورة التي تسمى الدافعة؟",
+  "options": [
+   "سورة الملك",
+   "سورة يس",
+   "سورة الواقعة"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1116",
+  "category": "religion",
+  "question": "ما هي سورة المعصرات؟",
+  "options": [
+   "سورة النبأ",
+   "سورة النازعات",
+   "سورة عبس"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1117",
+  "category": "religion",
+  "question": "ما هي سورة العقبة؟",
+  "options": [
+   "سورة البلد",
+   "سورة الفجر",
+   "سورة الشمس"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1118",
+  "category": "religion",
+  "question": "ما هي سورة الحطمة؟",
+  "options": [
+   "سورة الهمزة",
+   "سورة الفيل",
+   "سورة الماعون"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1119",
+  "category": "religion",
+  "question": "من الرجل الذي جاء من أقصى المدينة في سورة يس؟",
+  "options": [
+   "حبيب النجار رحمه الله",
+   "زيد بن حارثة",
+   "مؤمن آل فرعون"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1120",
+  "category": "religion",
+  "question": "ما الحكم إذا نسي المصلي قراءة الفاتحة في ركعة؟",
+  "options": [
+   "صلاته صحيحة ويسجد للسهو",
+   "صلاته باطلة",
+   "يعيد الركعة فقط"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1121",
+  "category": "religion",
+  "question": "من النبي الذي كان يحب الخيل حباً شديداً؟",
+  "options": [
+   "داوود عليه السلام",
+   "سليمان عليه السلام",
+   "يوسف عليه السلام"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1122",
+  "category": "religion",
+  "question": "من صاحب التفسير المعروف بـ (معالم التنزيل)؟",
+  "options": [
+   "الإمام البغوي",
+   "الإمام الطبري",
+   "الإمام القرطبي"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1123",
+  "category": "religion",
+  "question": "كم عدد الأجزاء التي توجد فيها سورة البقرة؟",
+  "options": [
+   "جزئين",
+   "ثلاثة أجزاء",
+   "جزء ونصف"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1124",
+  "category": "religion",
+  "question": "كم عدد الكتب السماوية التي ذكرت في القرآن؟",
+  "options": [
+   "3 كتب",
+   "4 كتب",
+   "5 كتب"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1125",
+  "category": "religion",
+  "question": "كم عدد آيات سورة التين؟",
+  "options": [
+   "7 آيات",
+   "8 آيات",
+   "10 آيات"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1126",
+  "category": "religion",
+  "question": "كم مرة ذكرت جملة (أصحاب الأيكة) في القرآن؟",
+  "options": [
+   "مرتان",
+   "أربع مرات",
+   "ست مرات"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1127",
+  "category": "religion",
+  "question": "من صاحب تفسير (الدر المنثور في التفسير بالمأثور)؟",
+  "options": [
+   "جلال الدين السيوطي",
+   "ابن كثير",
+   "ابن جرير"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1128",
+  "category": "religion",
+  "question": "ماذا يحدث للبيت الذي تقرأ فيه سورة البقرة؟",
+  "options": [
+   "تحل فيه البركة فقط",
+   "يفر منه الشيطان",
+   "تزوره الملائكة فقط"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1129",
+  "category": "religion",
+  "question": "ما السورة التي تسمى (الحائلة)؟",
+  "options": [
+   "سورة يس",
+   "سورة الكهف",
+   "سورة الملك"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1130",
+  "category": "religion",
+  "question": "ما عدد آيات سورة آل عمران؟",
+  "options": [
+   "150 آية",
+   "200 آية",
+   "286 آية"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1131",
+  "category": "religion",
+  "question": "فيمن نزل قوله: (فَلَوْلَا أَنَّهُ كَانَ مِنَ الْمُسَبِّحِينَ)؟",
+  "options": [
+   "يونس عليه السلام",
+   "أيوب عليه السلام",
+   "زكريا عليه السلام"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1132",
+  "category": "religion",
+  "question": "ما أول اسم من أسماء الله الحسنى ورد في القرآن؟",
+  "options": [
+   "الله",
+   "الرحمن",
+   "الرحيم"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1133",
+  "category": "religion",
+  "question": "من أول قارئ للقرآن في القرن العشرين أذيعت قراءته عبر المذياع سنة 1934م؟",
+  "options": [
+   "الشيخ عبد الباسط",
+   "الشيخ محمد رفعت رحمه الله",
+   "الشيخ المنشاوي"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1134",
+  "category": "religion",
+  "question": "متى توفي القارئ الشيخ محمد رفعت؟",
+  "options": [
+   "1940م",
+   "1950م",
+   "1960م"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1135",
+  "category": "religion",
+  "question": "من صاحب تفسير (غرائب القرآن ورغائب الفرقان)؟",
+  "options": [
+   "نظام الدين النيسابوري",
+   "الطبري",
+   "الزمخشري"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1136",
+  "category": "religion",
+  "question": "ما السورة التي سميت باسم رجل صالح ليس من الأنبياء؟",
+  "options": [
+   "سورة لقمان",
+   "سورة عمران",
+   "سورة مريم"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1137",
+  "category": "religion",
+  "question": "ما السورة التي سميت بإحدى نظم الحكم؟",
+  "options": [
+   "سورة الشورى",
+   "سورة الأحزاب"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1138",
+  "category": "religion",
+  "question": "من المقصود في قوله تعالى: (وَمِنْهُم مَّن يَقُولُ ائْذَن لِي وَلَا تَفْتِنِي)؟",
+  "options": [
+   "أبو جهل",
+   "الجد بن قيس",
+   "عبد الله بن أبي"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1139",
+  "category": "religion",
+  "question": "ما السورة التي دنت الملائكة لتسمعها من أسيد بن حضير؟",
+  "options": [
+   "سورة آل عمران",
+   "سورة البقرة",
+   "سورة الكهف"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1140",
+  "category": "religion",
+  "question": "ما هي الريح الصرصر؟",
+  "options": [
+   "ريح باردة فقط",
+   "الريح القاسية المهلكة",
+   "ريح هادئة"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1141",
+  "category": "religion",
+  "question": "لماذا تسمى سورة التوبة بسورة براءة؟",
+  "options": [
+   "لأنها بدأت بكلمة (براءة)",
+   "لأنها تبرئ المؤمنين",
+   "لأنها نزلت في البراء بن مالك"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1142",
+  "category": "religion",
+  "question": "فيمن نزل قوله تعالى: (وَالْمُطَلَّقَاتُ يَتَرَبَّصْنَ بِأَنفُسِهِنَّ ثَلَاثَةَ قُرُوءٍ)؟",
+  "options": [
+   "أسماء بنت يزيد",
+   "خولة بنت ثعلبة",
+   "عائشة رضي الله عنها"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1143",
+  "category": "religion",
+  "question": "فيمن نزل قوله تعالى: (وَلَا تَتَمَنَّوْا مَا فَضَّلَ اللَّهُ بِهِ بَعْضَكُمْ عَلَى بَعْضٍ)؟",
+  "options": [
+   "أم سلمة",
+   "سودة بنت زمعة",
+   "زينب بنت جحش"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1144",
+  "category": "religion",
+  "question": "فيمن نزل قوله تعالى: (وَإِنِ امْرَأَةٌ خَافَتْ مِنْ بَعْلِهَا نُشُورًا أَوْ إِعْرَاضًا)؟",
+  "options": [
+   "سودة بنت زمعة",
+   "عائشة رضي الله عنها",
+   "حفصة رضي الله عنها"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1145",
+  "category": "religion",
+  "question": "فيمن نزل قوله تعالى: (إِن تَتُوبَا إِلَى اللَّهِ فَقَدْ صَغَتْ قُلُوبُكُمَا)؟",
+  "options": [
+   "عائشة وحفصة",
+   "زينب وأم سلمة",
+   "جويرية وميمونة"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1146",
+  "category": "religion",
+  "question": "ما معنى (عتت)؟",
+  "options": [
+   "أطاعت",
+   "طغت وتمردت واستكبرت",
+   "خافت"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1147",
+  "category": "religion",
+  "question": "ما وقود النار؟",
+  "options": [
+   "الحطب والخشب",
+   "الناس والحجارة",
+   "الكبريت فقط"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1148",
+  "category": "religion",
+  "question": "ما الحيوان الذي ذكره الله في سورة القلم؟",
+  "options": [
+   "الناقة",
+   "الحوت",
+   "الفيل"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1149",
+  "category": "religion",
+  "question": "ما الأجداث؟",
+  "options": [
+   "القبور",
+   "الجبال",
+   "الصحاري"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1150",
+  "category": "religion",
+  "question": "كم سنة لبث نوح يدعو قومه؟",
+  "options": [
+   "500 سنة",
+   "950 سنة",
+   "1000 سنة"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1151",
+  "category": "religion",
+  "question": "ما معنى المزمل؟",
+  "options": [
+   "المسرع في المشي",
+   "النائم المتغطي بثيابه في الليل",
+   "المتكلم بطلاقة"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1152",
+  "category": "religion",
+  "question": "ما السورة التي سميت باسم أحد المعادن؟",
+  "options": [
+   "الحديد",
+   "النحاس",
+   "الذهب"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1153",
+  "category": "religion",
+  "question": "ما أول سورة نزلت كاملة من سور القرآن؟",
+  "options": [
+   "الفاتحة",
+   "المدثر",
+   "العلق"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1154",
+  "category": "religion",
+  "question": "ثلاث سور في القرآن اسمها هو آخر كلمة فيها فما هي؟",
+  "options": [
+   "الفلق والناس والإخلاص",
+   "الماعون، المسد، الناس",
+   "الكوثر والنصر والمسد"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1155",
+  "category": "religion",
+  "question": "ما البلد التي أقسم الله بها في القرآن الكريم؟",
+  "options": [
+   "القدس",
+   "مكة المكرمة",
+   "المدينة المنورة"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1156",
+  "category": "religion",
+  "question": "ما آخر سورة في المصحف ذكر فيها اسم الله؟",
+  "options": [
+   "سورة الناس",
+   "سورة الإخلاص",
+   "سورة الفلق"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1157",
+  "category": "religion",
+  "question": "في أي سورة جاء ذكر المسجد الأقصى؟",
+  "options": [
+   "سورة البقرة",
+   "سورة الإسراء",
+   "سورة النجم"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1158",
+  "category": "religion",
+  "question": "ما السورة التي بدأت بحرف الباء؟",
+  "options": [
+   "الفاتحة والتوبة",
+   "البقرة وآل عمران",
+   "الفاتحة فقط"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1159",
+  "category": "religion",
+  "question": "كم مرة ذكرت كلمة المقابر في القرآن الكريم؟",
+  "options": [
+   "مرة واحدة",
+   "مرتان",
+   "ثلاث مرات"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1160",
+  "category": "religion",
+  "question": "ما السور التي تبدأ بقوله تعالى: (ويل)؟",
+  "options": [
+   "المطففين والهمزة",
+   "المسد والليل",
+   "الزلزلة والقارعة"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1161",
+  "category": "religion",
+  "question": "كم مرة ذكرت الكعبة في القرآن الكريم؟",
+  "options": [
+   "مرة واحدة",
+   "مرتان",
+   "ثلاث مرات"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1162",
+  "category": "religion",
+  "question": "ما السورتان اللتان أقسم الله فيهما بالأفلاك؟",
+  "options": [
+   "الشمس والقمر",
+   "البروج والطارق",
+   "النجم والواقعة"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1163",
+  "category": "religion",
+  "question": "ما السورة التي أقسم الله فيها بنبات؟",
+  "options": [
+   "سورة النخل",
+   "سورة التين",
+   "سورة الرمان"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1164",
+  "category": "religion",
+  "question": "ما معنى قوله تعالى: (يثقفوكم)؟",
+  "options": [
+   "يعلموكم",
+   "يظفروا بكم",
+   "يصادقوكم"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1165",
+  "category": "religion",
+  "question": "ما السورة التي أبطل الله فيها نظام التبني؟",
+  "options": [
+   "سورة الأحزاب",
+   "سورة النساء",
+   "سورة النور"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1166",
+  "category": "religion",
+  "question": "ما السورة التي ذكر فيها حد الحرابة؟",
+  "options": [
+   "سورة المائدة",
+   "سورة البقرة",
+   "سورة التوبة"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1167",
+  "category": "religion",
+  "question": "ما السورة التي ذكر فيها أحكام الذبائح؟",
+  "options": [
+   "سورة الحج",
+   "سورة المائدة",
+   "سورة الأنعام"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1168",
+  "category": "religion",
+  "question": "ما السورة التي ذكر فيها حد الزنا؟",
+  "options": [
+   "سورة النور",
+   "سورة الفرقان",
+   "سورة الممتحنة"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1169",
+  "category": "religion",
+  "question": "هل يجوز قراءة القرآن في حال الركوع والسجود والتشهد في الصلاة؟",
+  "options": [
+   "مباح",
+   "يكره",
+   "مستحب"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1170",
+  "category": "religion",
+  "question": "ما معنى قوله تعالى: (آناء الليل)؟",
+  "options": [
+   "أطراف النهار",
+   "ساعات الليل",
+   "وقت الغروب"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1171",
+  "category": "religion",
+  "question": "ما معنى (أولي الإربة) في سورة النور؟",
+  "options": [
+   "أصحاب العقول",
+   "أصحاب الحاجة إلى النساء",
+   "أصحاب القوة"
+  ],
+  "answer": 1,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1172",
+  "category": "religion",
+  "question": "ما معنى قوله تعالى على لسان موسى: (فأرسله معي ردءاً)؟",
+  "options": [
+   "معيناً",
+   "حارساً",
+   "خادماً"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1173",
+  "category": "religion",
+  "question": "ما معنى كلمة (جنفاً) في آيات الوصية؟",
+  "options": [
+   "ميلاً عن الحق",
+   "ظلمًا واضحًا",
+   "نسيانًا"
+  ],
+  "answer": 0,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1174",
+  "category": "religion",
+  "question": "أي خليفة عباسي بدأت في عصره المحنة؟",
+  "options": [
+   "هارون الرشيد",
+   "المعتصم بالله",
+   "المأمون"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1175",
+  "category": "religion",
+  "question": "أي خليفة عباسي انتهت في عصره المحنة؟",
+  "options": [
+   "الواثق بالله",
+   "المنتصر بالله",
+   "المتوكل على الله"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1176",
+  "category": "religion",
+  "question": "عالم مسلم أصبح من عباد الحرم بعد أن كان من قطاع الطريق؟",
+  "options": [
+   "مالك بن دينار",
+   "الحسن البصري",
+   "الفضيل بن عياض"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1177",
+  "category": "religion",
+  "question": "ما أصل التابعي الجليل سعيد بن جبير؟",
+  "options": [
+   "فارسي الأصل",
+   "رومي الأصل",
+   "حبشي الأصل"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1178",
+  "category": "religion",
+  "question": "ماذا يعني لقب شيخ الإسلام في الخلافة العثمانية؟",
+  "options": [
+   "رئيس القضاة",
+   "أمير المؤمنين",
+   "المفتي الأعظم"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1179",
+  "category": "religion",
+  "question": "من أول إنسان دبت قدماه على وجه الأرض؟",
+  "options": [
+   "إدريس عليه السلام",
+   "نوح عليه السلام",
+   "آدم عليه السلام"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1180",
+  "category": "religion",
+  "question": "كم كان زمن خلافة علي بن أبي طالب؟",
+  "options": [
+   "ثلاث سنوات",
+   "عشر سنوات",
+   "خمس سنوات"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1181",
+  "category": "religion",
+  "question": "من هو الإمام الخامس والستون للزيديين في اليمن؟",
+  "options": [
+   "يحيى بن محمد",
+   "محمد بن القاسم",
+   "الإمام يحيى بن حميد الدين"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1182",
+  "category": "religion",
+  "question": "متى توفي الشيخ محمد عبده؟",
+  "options": [
+   "عام 1890 م",
+   "عام 1915 م",
+   "عام 1905 م"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1183",
+  "category": "religion",
+  "question": "متى ولد الدكتور الشيخ عبد الحليم محمود شيخ الأزهر الأسبق؟",
+  "options": [
+   "عام 1900 م",
+   "عام 1920 م",
+   "عام 1910 م"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1184",
+  "category": "religion",
+  "question": "كم كان عُمر النبي ﷺ حين خرج أول مرة للشام؟",
+  "options": [
+   "10 عاماً",
+   "15 عاماً",
+   "12 عاماً"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1185",
+  "category": "religion",
+  "question": "وما هي المدينة التي وصل إليها في تلك الرحلة؟",
+  "options": [
+   "مدينة دمشق",
+   "مدينة حلب",
+   "مدينة بصرى"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1186",
+  "category": "religion",
+  "question": "ماذا قال النبي ﷺ في حلف الفضول؟",
+  "options": [
+   "إنه حلف باطل",
+   "لم يذكره بشيء",
+   "\"لقد شهدت في دار عبد الله بن جدعان حلفاً ما أحب أن لي به حمر النعم ولو دعيت به في الإسلام لأجبت\""
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1187",
+  "category": "religion",
+  "question": "من الذي أشار على المشركين بأن يحكموا أول داخل للحرم في شأن وضع الحجر الأسود؟",
+  "options": [
+   "الوليد بن المغيرة",
+   "عتبة بن ربيعة",
+   "أبو أمية بن المغيرة المخزومي"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1188",
+  "category": "religion",
+  "question": "من الصحابي الذي مات أبواه في مكة بسبب تعذيب المشركين لهما؟",
+  "options": [
+   "بلال بن رباح",
+   "خباب بن الأرت",
+   "عمار بن ياسر"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1189",
+  "category": "religion",
+  "question": "من الذي كان يعذب خباب بن الأرت؟",
+  "options": [
+   "أبو جهل",
+   "أمية بن خلف",
+   "مولاته أم أنمار"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1190",
+  "category": "religion",
+  "question": "في أي عام أسلم عمر بن الخطاب؟",
+  "options": [
+   "في السنة الثالثة من البعثة",
+   "في السنة الثامنة من البعثة",
+   "في أواخر السنة السادسة من البعثة"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1191",
+  "category": "religion",
+  "question": "متى خرجت سرية رابغ ومن هو أميرها؟",
+  "options": [
+   "في رمضان سنة 1 هـ وأميرها حمزة بن عبد المطلب",
+   "في رجب سنة 2 هـ وأميرها عبد الله بن جحش",
+   "في شوال سنة 1 هـ وأميرها عبيدة بن الحارث"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1192",
+  "category": "religion",
+  "question": "من هو المشرك الوحيد الذي قتله المسلمون في السرايا التي تمت قبل غزوة بدر؟",
+  "options": [
+   "أبو لهب",
+   "النضر بن الحارث",
+   "عمرو بن الحضرمي"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1193",
+  "category": "religion",
+  "question": "متى خرج النبي ﷺ من المدينة لغزوة بدر مع صحابته؟",
+  "options": [
+   "يوم 1 رمضان سنة 2 هـ",
+   "يوم 17 رمضان سنة 2 هـ",
+   "يوم 8 رمضان سنة 2 هـ"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1194",
+  "category": "religion",
+  "question": "كم بعيراً كان في جيش المشركين في غزوة بدر؟",
+  "options": [
+   "100 بعير",
+   "500 بعير",
+   "700 بعير"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1195",
+  "category": "religion",
+  "question": "من الصحابي الذي زوج ابنته لسعيد بن المسيب؟",
+  "options": [
+   "عبد الله بن عمر رضي الله عنه",
+   "عثمان بن عفان رضي الله عنه",
+   "أبو هريرة رضي الله عنه"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1196",
+  "category": "religion",
+  "question": "بماذا اشتهر سعيد بن المسيب بين فقهاء المدينة؟",
+  "options": [
+   "فقيه المحدثين",
+   "إمام المفسرين",
+   "فقيه الفقهاء"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1197",
+  "category": "religion",
+  "question": "لمن زوج سعيد بن المسيب ابنته؟",
+  "options": [
+   "للخليفة عبد الملك بن مروان",
+   "لابن أخيه",
+   "لطالب فقير من طلابه وهو عبد الله بن وداعة"
+  ],
+  "answer": 2,
+  "explanation": ""
+ },
+ {
+  "id": "ar-religion-1198",
+  "category": "religion",
+  "question": "متى توفي سعيد بن المسيب؟",
+  "options": [
+   "80 هـ",
+   "100 هـ",
+   "93 أو 94 هـ"
+  ],
+  "answer": 2,
+  "explanation": ""
+ }
+]

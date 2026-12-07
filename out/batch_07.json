@@ -1,0 +1,2365 @@
+[
+ {
+  "id": "ar-history-0843",
+  "verdict": "fixed",
+  "question": "ممَّ كانت تُكسى واجهات الهرم الأكبر في الجيزة قديمًا؟",
+  "options": [
+   "الفضة",
+   "الرخام",
+   "الذهب",
+   "الحجر الجيري الأبيض"
+  ],
+  "answer": 3,
+  "explanation": "كُسي الهرم الأكبر بأحجار من الحجر الجيري الأبيض المصقول جُلبت من محاجر طرة. ثم نُزعت معظم هذه الكسوة عبر القرون واستُخدمت في مبانٍ أخرى.",
+  "changes": "Clarified question wording (Great Pyramid, casing).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0844",
+  "verdict": "fixed",
+  "question": "من مؤسس الإمبراطورية الفارسية الذي قضى على مملكة الميديين نحو عام 550 ق.م؟",
+  "options": [
+   "أردشير",
+   "خشايارشا",
+   "قورش",
+   "داريوش"
+  ],
+  "answer": 2,
+  "explanation": "أسس قورش الكبير الإمبراطورية الأخمينية بعد انتصاره على الملك الميدي أستياجس نحو عام 550 ق.م. ثم ضم ليديا وبابل لتصبح إمبراطوريته أكبر دولة في عصرها.",
+  "changes": "Corrected year 529 BC (his death) to c. 550 BC; replaced duplicate option كورش (same person as قورش) with خشايارشا.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0845",
+  "verdict": "fixed",
+  "question": "أين كان ريتشارد نيكسون عندما قال عبارته الشهيرة «أنا لست محتالًا»؟",
+  "options": [
+   "منتجع ديزني وورلد (أورلاندو، فلوريدا)",
+   "الصين",
+   "روسيا",
+   "أستراليا"
+  ],
+  "answer": 0,
+  "explanation": "قال نيكسون عبارته في 17 نوفمبر 1973 خلال مؤتمر صحفي بمنتجع ديزني وورلد قرب أورلاندو في فلوريدا. وجاءت في سياق فضيحة ووترغيت التي انتهت باستقالته عام 1974.",
+  "changes": "Corrected \"Disneyland\" (California) to Disney World resort, Florida; punctuation/quotes.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0846",
+  "verdict": "fixed",
+  "question": "كم عدد رؤساء الولايات المتحدة الذين اغتيلوا وهم في المنصب حتى عام 2025؟",
+  "options": [
+   "خمسة",
+   "ثلاثة",
+   "ستة",
+   "أربعة"
+  ],
+  "answer": 3,
+  "explanation": "اغتيل أربعة رؤساء أمريكيين هم لينكولن وغارفيلد وماكينلي وكينيدي. وكان أبراهام لينكولن أولهم، إذ اغتيل عام 1865.",
+  "changes": "Dated the question (fact can change) and clarified \"in office\".",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0847",
+  "verdict": "ok",
+  "question": "من هم مخترعو البوصلة؟",
+  "options": [
+   "الإغريق",
+   "الصينيون",
+   "المصريون",
+   "الرومان"
+  ],
+  "answer": 1,
+  "explanation": "عرف الصينيون خاصية الحجر المغناطيسي في تحديد الاتجاه واستخدموه في بوصلات مبكرة. ثم انتشر استخدام البوصلة في الملاحة البحرية إلى العالم الإسلامي وأوروبا في العصور الوسطى.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0848",
+  "verdict": "fixed",
+  "question": "كم عدد الخلفاء العباسيين في بغداد؟",
+  "options": [
+   "18",
+   "37",
+   "20",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "تعاقب على الخلافة العباسية في بغداد سبعة وثلاثون خليفة، أولهم أبو العباس السفاح وآخرهم المستعصم بالله. وقد انتهت خلافتهم في بغداد بسقوطها على يد المغول عام 656 ه.",
+  "changes": "Fixed spelling (العباسيين); 36 was wrong — corrected to 37 (Baghdad caliphs); added 4th option; specified Baghdad.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0849",
+  "verdict": "fixed",
+  "question": "ما المدينة التي وُصفت بأنها «مدينة وردية حمراء عمرها نصف عمر الزمن»؟",
+  "options": [
+   "مدينة الرياض في السعودية",
+   "مدينة البتراء في الأردن",
+   "مدينة القاهرة في مصر",
+   "مدينة دمشق في سوريا"
+  ],
+  "answer": 1,
+  "explanation": "وصف الشاعر الإنجليزي جون بيرغن مدينة البتراء بهذه العبارة في قصيدة شهيرة عام 1845. وقد نحت الأنباط مبانيها في الصخور الوردية جنوب الأردن.",
+  "changes": "Corrected quote wording (half as old as time = نصف عمر الزمن).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0850",
+  "verdict": "ok",
+  "question": "في أي عام اكتسبت باكستان استقلالها عن المملكة المتحدة؟",
+  "options": [
+   "1946",
+   "1947",
+   "1945",
+   "1948"
+  ],
+  "answer": 1,
+  "explanation": "نالت باكستان استقلالها في 14 أغسطس 1947 بعد تقسيم الهند البريطانية. وكان محمد علي جناح أول حاكم عام لها ويُلقّب بمؤسس باكستان.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0851",
+  "verdict": "fixed",
+  "question": "أي هذه الدول كانت جزءًا من الهند الصينية الفرنسية؟",
+  "options": [
+   "فيتنام",
+   "الفلبين",
+   "تايلاند",
+   "ميانمار"
+  ],
+  "answer": 0,
+  "explanation": "ضمت الهند الصينية الفرنسية أراضي فيتنام ولاوس وكمبوديا الحالية. أما تايلاند فلم تُستعمر قط، وكانت الفلبين تحت حكم إسبانيا ثم الولايات المتحدة.",
+  "changes": "Laos and Cambodia were also correct answers; replaced them (and anachronistic PRC) with Philippines, Thailand, Myanmar; reworded question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0852",
+  "verdict": "ok",
+  "question": "من هو المؤرخ اليوناني المعروف باسم 'أبو التاريخ'؟",
+  "options": [
+   "بلوتارك",
+   "هيرودوت",
+   "أرسطو",
+   "ثوكيدايدس"
+  ],
+  "answer": 1,
+  "explanation": "لُقّب المؤرخ الإغريقي هيرودوت بأبي التاريخ، وهو لقب أطلقه عليه الخطيب الروماني شيشرون. ويتناول كتابه «التواريخ» الحروب بين الإغريق والفرس.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0853",
+  "verdict": "fixed",
+  "question": "في أي عام تفكك الاتحاد السوفيتي؟",
+  "options": [
+   "1991",
+   "1989",
+   "1990",
+   "1993"
+  ],
+  "answer": 0,
+  "explanation": "تفكك الاتحاد السوفيتي في ديسمبر 1991 بعد استقالة ميخائيل غورباتشوف في الخامس والعشرين منه. وفي اليوم التالي أعلن مجلس السوفيت الأعلى رسميًا انتهاء وجود الدولة.",
+  "changes": "Exact day is ambiguous (Gorbachev resigned 25 Dec, formal dissolution 26 Dec); converted to year options; fixed duplicated wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0854",
+  "verdict": "fixed",
+  "question": "من قاد ثورة العبيد ضد الجمهورية الرومانية سنة 73 ق.م؟",
+  "options": [
+   "نابليون",
+   "كليوباترا",
+   "أرسطو",
+   "سبارتاكوس"
+  ],
+  "answer": 3,
+  "explanation": "قاد المصارع التراقي سبارتاكوس ثورة العبيد الكبرى التي بدأت عام 73 ق.م. وقد هُزم وقُتل عام 71 ق.م على يد القائد الروماني كراسوس.",
+  "changes": "Rome was a Republic in 73 BC (not Empire); fixed \"ق م\" to \"ق.م\".",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0855",
+  "verdict": "fixed",
+  "question": "في أي عام أُنشئت منظمة الأمم المتحدة؟",
+  "options": [
+   "1920",
+   "1979",
+   "1965",
+   "1945"
+  ],
+  "answer": 3,
+  "explanation": "أُنشئت الأمم المتحدة رسميًا في 24 أكتوبر 1945 بعد دخول ميثاقها حيز التنفيذ. وقد حلّت محل عصبة الأمم التي أُسست عام 1920.",
+  "changes": "Simplified question wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0856",
+  "verdict": "fixed",
+  "question": "أي ملك إنجليزي تُوِّج في دير وستمنستر يوم عيد الميلاد عام 1066؟",
+  "options": [
+   "ريتشارد القلب الشجاع",
+   "هارولد الثاني",
+   "وليام الفاتح",
+   "إدوارد المعترف"
+  ],
+  "answer": 2,
+  "explanation": "تُوّج وليام الفاتح ملكًا على إنجلترا في دير وستمنستر يوم 25 ديسمبر 1066. وجاء ذلك بعد انتصاره على هارولد الثاني في معركة هاستينغز.",
+  "changes": "Westminster Abbey (not cathedral); wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0857",
+  "verdict": "fixed",
+  "question": "أي حروب انتهت بسقوط حكم نابليون في فرنسا؟",
+  "options": [
+   "الحرب الثورية الأمريكية",
+   "حرب السنوات السبع",
+   "الحروب النابليونية",
+   "الحرب الفرنسية البروسية"
+  ],
+  "answer": 2,
+  "explanation": "انتهت الحروب النابليونية بهزيمة نابليون في معركة واترلو عام 1815. ثم نُفي إلى جزيرة سانت هيلينا حيث توفي عام 1821.",
+  "changes": "Replaced non-war option \"French Revolution\" with Seven Years War; reworded question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0858",
+  "verdict": "fixed",
+  "question": "ما البلدة في ولاية تكساس التي اشتهرت بسقوط كثير من حطام المكوك كولومبيا فيها عام 2003؟",
+  "options": [
+   "نيو أورليانز",
+   "هيوستن",
+   "ناكوغدوتشيز",
+   "واشنطن"
+  ],
+  "answer": 2,
+  "explanation": "تفكك المكوك كولومبيا فوق شرق تكساس في الأول من فبراير 2003، وتركّز كثير من حطامه في بلدة ناكوغدوتشيز. وقد لقي رواده السبعة حتفهم جميعًا.",
+  "changes": "Shuttle broke up and scattered debris over a long area; Palestine TX had some debris but Nacogdoches is the town best known for it. Replaced answer with Nacogdoches and reworded.",
+  "confidence": "high",
+  "sources": [
+   "https://www.upi.com/Top_News/2003/02/01/Fires-debris-found-in-wake-of-Columbia/26291044140877/",
+   "https://www.cbsnews.com/news/texas-town-marks-shuttle-crash-anniversary"
+  ]
+ },
+ {
+  "id": "ar-history-0859",
+  "verdict": "fixed",
+  "question": "يُرجَّح أن اسم مدينة بخارى مشتق من كلمة «فيهارا»، فما معناها؟",
+  "options": [
+   "مدينة الفنون",
+   "الدير",
+   "مدينة الخير",
+   "المدينة المسكونة"
+  ],
+  "answer": 1,
+  "explanation": "يرى كثير من الباحثين أن اسم بخارى مأخوذ من كلمة «فيهارا» التي تعني الدير البوذي. وكانت بخارى لاحقًا من أعظم مراكز العلم في العالم الإسلامي.",
+  "changes": "Original \"much knowledge in Mongolian\" is a folk claim (name predates Mongols); rewrote around the accepted vihara (monastery) etymology. Medium: etymology not fully certain.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0860",
+  "verdict": "fixed",
+  "question": "ما الحدث الذي أشعل فتيل الحرب العالمية الأولى؟",
+  "options": [
+   "الثورة الروسية",
+   "إلقاء قنبلة هيروشيما الذرية",
+   "اغتيال الأرشيدوق فرانز فيرديناند",
+   "معاهدة فيرساي"
+  ],
+  "answer": 2,
+  "explanation": "اغتيل الأرشيدوق النمساوي فرانز فرديناند في سراييفو يوم 28 يونيو 1914 على يد غافريلو برينسيب. وبعد شهر أعلنت النمسا والمجر الحرب على صربيا.",
+  "changes": "Improved wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0861",
+  "verdict": "fixed",
+  "question": "كم سنة تقريبًا دام حكم الملكة فيكتوريا؟",
+  "options": [
+   "70 سنة",
+   "49 سنة",
+   "63 سنة",
+   "57 سنة"
+  ],
+  "answer": 2,
+  "explanation": "حكمت الملكة فيكتوريا بريطانيا من عام 1837 حتى وفاتها عام 1901، أي نحو 63 سنة. وكان أطول عهد في تاريخ بريطانيا حتى تجاوزته الملكة إليزابيث الثانية.",
+  "changes": "Added \"approximately\" (63 years 7 months).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0862",
+  "verdict": "fixed",
+  "question": "في أي عام ميلادي وقعت معركة اليرموك؟",
+  "options": [
+   "711م",
+   "661م",
+   "622م",
+   "636م"
+  ],
+  "answer": 3,
+  "explanation": "وقعت معركة اليرموك عام 636م (15 ه) بين المسلمين بقيادة خالد بن الوليد والروم البيزنطيين. وأسفر انتصار المسلمين فيها عن فتح بلاد الشام.",
+  "changes": "Troop numbers vary widely between sources (Muslims 24k-41k, Byzantines 100k-300k); rewrote to the well-established date.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0863",
+  "verdict": "fixed",
+  "question": "كيف كان تشارلز ليندبيرغ يرى ما أمامه في رحلته عبر الأطلسي مع أن طائرته بلا نافذة أمامية؟",
+  "options": [
+   "بمنظار (بيريسكوب) ونوافذ جانبية",
+   "عبر نافذة أمامية زجاجية",
+   "بالاعتماد على مساعد طيار",
+   "عبر شاشة تلفزيونية"
+  ],
+  "answer": 0,
+  "explanation": "حجب خزان الوقود الكبير الرؤية الأمامية في طائرة «روح سانت لويس»، فاستعان ليندبيرغ بمنظار ونوافذ جانبية. وقد طار وحيدًا من نيويورك إلى باريس عام 1927.",
+  "changes": "True/false item with mistranslation (\"windows of his house\"); rewrote as a 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0864",
+  "verdict": "fixed",
+  "question": "في أي قرن ميلادي دخلت الجزائر تحت الحكم العثماني؟",
+  "options": [
+   "القرن السابع عشر",
+   "القرن الخامس عشر",
+   "القرن السادس عشر",
+   "القرن الثامن عشر"
+  ],
+  "answer": 2,
+  "explanation": "دخلت الجزائر تحت الحكم العثماني في أوائل القرن السادس عشر بعد أن وضعها خير الدين بربروس تحت سيادة السلطان العثماني نحو عام 1518م. واستمر ذلك حتى الاحتلال الفرنسي عام 1830م.",
+  "changes": "1536 was not a standard date (usually 1516-1519); converted to century options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0865",
+  "verdict": "fixed",
+  "question": "إلى أين قاد روالد أموندسن بعثة ناجحة عام 1911؟",
+  "options": [
+   "القطب الجنوبي",
+   "قمة إفرست",
+   "جبل كليمنجارو",
+   "القمر"
+  ],
+  "answer": 0,
+  "explanation": "بلغ المستكشف النرويجي روالد أموندسن القطب الجنوبي في 14 ديسمبر 1911. وسبق بذلك البريطاني روبرت سكوت بنحو خمسة أسابيع.",
+  "changes": "Replaced odd option \"Great White Mountain\" with Kilimanjaro; أين→إلى أين.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0866",
+  "verdict": "fixed",
+  "question": "ما المعاهدة التي أنهت الحرب الروسية العثمانية (1768–1774)؟",
+  "options": [
+   "اتفاقية جنيف",
+   "معاهدة كوتشوك كاينارجي",
+   "اتفاقية كارلسباد",
+   "صلح وستفاليا"
+  ],
+  "answer": 1,
+  "explanation": "وُقّعت معاهدة كوتشوك كاينارجي عام 1774 فأنهت الحرب بين الدولة العثمانية وروسيا. وقد مهّدت لضم روسيا شبه جزيرة القرم عام 1783.",
+  "changes": "Original wrong: no Russo-Ottoman war ended in 1784 (the 1784 Constantinople convention only recognized the Crimea annexation). Rewrote to Küçük Kaynarca 1774; answer index changed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0867",
+  "verdict": "fixed",
+  "question": "كيف استجاب أبو عبيدة بن الجراح لتقدم الجيش العربي المسيحي الكبير نحو حمص؟",
+  "options": [
+   "شن هجومًا مباشرًا على الجيش",
+   "انسحب إلى المدينة المنورة",
+   "سحب قواته إلى حمص وفرض حصارًا مضادًا",
+   "دفع لهم الجزية وعقد معهم صلحًا"
+  ],
+  "answer": 2,
+  "explanation": "جمع أبو عبيدة قواته في حمص وتحصّن بها، بينما أُرسلت قوات لمحاصرة مدن الجزيرة موطن تلك القبائل. فاضطر المهاجمون إلى فك الحصار عن حمص عام 638م.",
+  "changes": "Grammar fixes (هجومًا، حصارًا); added 4th option. Medium: relies on Siege of Emesa (638) accounts.",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siege_of_Emesa_(638)"
+  ]
+ },
+ {
+  "id": "ar-history-0868",
+  "verdict": "ok",
+  "question": "من هو آخر حاكم عربي في عربستان؟",
+  "options": [
+   "الشيخ خزعل الكعبي",
+   "عبد العزيز بن عبد الرحمن",
+   "فيصل بن عبدالعزيز",
+   "عبد الله بن عبد العزيز"
+  ],
+  "answer": 0,
+  "explanation": "كان الشيخ خزعل الكعبي آخر حاكم عربي لإمارة عربستان (الأحواز). وقد أنهت السلطات الإيرانية حكمه عام 1925 في عهد رضا شاه.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0869",
+  "verdict": "fixed",
+  "question": "أي قوة قديمة سيطرت على طنجة بعد تراجع النفوذ الفينيقي؟",
+  "options": [
+   "الإغريق",
+   "الآشوريون",
+   "القرطاجيون",
+   "الفراعنة"
+  ],
+  "answer": 2,
+  "explanation": "ورث القرطاجيون نفوذ المدن الفينيقية في غرب المتوسط وسيطروا على طنجة. ثم خضعت المدينة لاحقًا للحكم الروماني.",
+  "changes": "Original options were vague phrases; rewrote into a clear 4-option question on the same fact.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0870",
+  "verdict": "ok",
+  "question": "في أعقاب حرق المسجد الأقصى، ما المنظمة التي تم إنشاؤها في عام 1969؟",
+  "options": [
+   "منظمة التعاون الإسلامي",
+   "الإنتربول",
+   "مجلس التعاون الخليجي",
+   "أوبك"
+  ],
+  "answer": 0,
+  "explanation": "أُنشئت منظمة المؤتمر الإسلامي عام 1969 في الرباط ردًا على حريق المسجد الأقصى. وقد تغيّر اسمها إلى منظمة التعاون الإسلامي عام 2011.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0871",
+  "verdict": "fixed",
+  "question": "أي رئيس أمريكي استقال قبل نهاية فترة رئاسته؟",
+  "options": [
+   "جون كينيدي",
+   "جيمي كارتر",
+   "بيل كلينتون",
+   "ريتشارد نيكسون"
+  ],
+  "answer": 3,
+  "explanation": "استقال ريتشارد نيكسون في أغسطس 1974 بسبب فضيحة ووترغيت، وهو الرئيس الأمريكي الوحيد الذي فعل ذلك. وخلفه نائبه جيرالد فورد.",
+  "changes": "Specified US president; replaced non-US \"Brian Mulroney\" with Jimmy Carter.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0872",
+  "verdict": "fixed",
+  "question": "أين وُلد العلامة ابن خلدون مؤسس علم الاجتماع؟",
+  "options": [
+   "في الجزائر",
+   "في فاس",
+   "في تونس",
+   "في القاهرة"
+  ],
+  "answer": 2,
+  "explanation": "وُلد عبد الرحمن بن خلدون في تونس عام 1332م. ومن أشهر مؤلفاته «المقدمة» التي أسس فيها علم العمران.",
+  "changes": "Removed space before ؟.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0873",
+  "verdict": "fixed",
+  "question": "في أي عام توفي السلطان المملوكي قلاوون؟",
+  "options": [
+   "1299 م",
+   "1305 م",
+   "1290 م",
+   "1300 م"
+  ],
+  "answer": 2,
+  "explanation": "توفي السلطان المنصور قلاوون عام 1290م أثناء استعداده لحصار عكا. وقد أتم ابنه الأشرف خليل فتحها عام 1291م.",
+  "changes": "Removed stray diacritic in option; space before ؟.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0874",
+  "verdict": "fixed",
+  "question": "في أي عام قُتل قائد الفرس رستم في معركة القادسية؟",
+  "options": [
+   "136م",
+   "1636م",
+   "636م",
+   "36م"
+  ],
+  "answer": 2,
+  "explanation": "قُتل رستم فرخزاد في معركة القادسية التي وقعت عام 636م على أرجح الأقوال. وكان المسلمون فيها بقيادة سعد بن أبي وقاص.",
+  "changes": "Fixed typo (مني→في أي عام); Qadisiyyah is generally dated 636, so changed options accordingly.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0875",
+  "verdict": "fixed",
+  "question": "أمام أي معلم شهير في الولايات المتحدة ألقى مارتن لوثر كينغ جونيور خطابه الشهير 'لدي حلم'؟",
+  "options": [
+   "سد هوفر",
+   "نصب لينكولن التذكاري",
+   "تمثال الحرية",
+   "البيت الأبيض"
+  ],
+  "answer": 1,
+  "explanation": "ألقى مارتن لوثر كينغ خطاب «لدي حلم» أمام نصب لينكولن التذكاري في واشنطن يوم 28 أغسطس 1963. وكان ذلك خلال مسيرة واشنطن من أجل الوظائف والحرية.",
+  "changes": "Standardized option names.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0876",
+  "verdict": "fixed",
+  "question": "ما اسم المعركة التي وقعت بين صلاح الدين الأيوبي وريتشارد قلب الأسد عام 1191م؟",
+  "options": [
+   "حطين",
+   "أرسوف",
+   "جبل قرقميش",
+   "المنصورة"
+  ],
+  "answer": 1,
+  "explanation": "انتصر ريتشارد قلب الأسد على صلاح الدين في معركة أرسوف عام 1191م خلال الحملة الصليبية الثالثة. أما معركة حطين عام 1187م فكانت ضد جيش مملكة القدس.",
+  "changes": "Added year to make unique (they also fought at Jaffa 1192).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0877",
+  "verdict": "fixed",
+  "question": "من الملك الذي عُرف بلقب «الملك الشمس»؟",
+  "options": [
+   "لويس الرابع عشر",
+   "لويس السادس عشر",
+   "فيليب الثاني",
+   "شارل الخامس"
+  ],
+  "answer": 0,
+  "explanation": "عُرف لويس الرابع عشر ملك فرنسا بلقب الملك الشمس واتخذ الشمس شعارًا له. وقد حكم 72 عامًا، وهو أطول عهد لملك أوروبي.",
+  "changes": "Wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0878",
+  "verdict": "fixed",
+  "question": "ما اسم الطائرة التي ألقت القنبلة الذرية على هيروشيما؟",
+  "options": [
+   "فات بوي",
+   "ليتل بوي",
+   "إينولا غاي",
+   "بيكر"
+  ],
+  "answer": 2,
+  "explanation": "ألقت القاذفة الأمريكية «إينولا غاي» قنبلة «ليتل بوي» على هيروشيما في 6 أغسطس 1945. وسُمّيت الطائرة باسم والدة قائدها بول تيبتس.",
+  "changes": "Hamza fixes (ألقت، إينولا غاي).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0879",
+  "verdict": "fixed",
+  "question": "متى بدأت حرب الاستقلال الجزائرية؟",
+  "options": [
+   "1 نوفمبر 1954م",
+   "1830م",
+   "1962م",
+   "1958م"
+  ],
+  "answer": 0,
+  "explanation": "اندلعت حرب التحرير الجزائرية في الأول من نوفمبر 1954 بقيادة جبهة التحرير الوطني. وانتهت باستقلال الجزائر عام 1962.",
+  "changes": "Unified month name; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0880",
+  "verdict": "fixed",
+  "question": "ما الحدث الذي يُعدّ نهاية الحرب الباردة؟",
+  "options": [
+   "بناء جدار برلين",
+   "أزمة الصواريخ الكوبية",
+   "توقيع اتفاقية هلسنكي",
+   "انهيار الاتحاد السوفيتي"
+  ],
+  "answer": 3,
+  "explanation": "انتهت الحرب الباردة بانهيار الاتحاد السوفيتي في ديسمبر 1991. وقد سبقه سقوط جدار برلين عام 1989 الذي مهد لتوحيد ألمانيا.",
+  "changes": "Fall of the Berlin Wall was arguably correct too; replaced it with building of the wall.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0881",
+  "verdict": "fixed",
+  "question": "ماذا أطلق العثمانيون على الألبان؟",
+  "options": [
+   "البرانس",
+   "البلقان",
+   "شيكيبيريا",
+   "الأرناؤوط"
+  ],
+  "answer": 3,
+  "explanation": "أطلق العثمانيون على الألبان اسم الأرناؤوط، وعلى بلادهم اسم أرناؤوطلق. وقد خضعت ألبانيا للحكم العثماني نحو أربعة قرون حتى استقلالها عام 1912.",
+  "changes": "Albanians (people) rather than Albania; removed space before ؟.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0882",
+  "verdict": "fixed",
+  "question": "في أي عام انتهى الحكم الفرنسي في الهند الصينية بموجب اتفاقيات جنيف؟",
+  "options": [
+   "1954",
+   "1964",
+   "1970",
+   "1949"
+  ],
+  "answer": 0,
+  "explanation": "انتهى الوجود الفرنسي في الهند الصينية بعد هزيمة ديان بيان فو واتفاقيات جنيف عام 1954. وقُسّمت فيتنام بعدها مؤقتًا إلى شمال وجنوب.",
+  "changes": "Clarified (last French troops left 1956; Geneva Accords 1954).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0883",
+  "verdict": "fixed",
+  "question": "في أي حقبة تقريبًا عاش بوذا؟",
+  "options": [
+   "القرنين السادس والخامس قبل الميلاد",
+   "القرن الأول الميلادي",
+   "القرن الثالث الميلادي",
+   "القرن العاشر قبل الميلاد"
+  ],
+  "answer": 0,
+  "explanation": "عاش سيدهارتا غوتاما المعروف ببوذا في الهند القديمة في القرنين السادس والخامس قبل الميلاد تقريبًا. أي أنه سبق المسيح عليه السلام بنحو خمسة قرون.",
+  "changes": "Yes/no question rewritten as 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0884",
+  "verdict": "fixed",
+  "question": "من القائد الميداني العام لجيش الروم في معركة اليرموك؟",
+  "options": [
+   "فاهان (ماهان) الأرمني",
+   "نقفور فوكاس",
+   "يوستينيان الأول",
+   "قسطنطين الحادي عشر"
+  ],
+  "answer": 0,
+  "explanation": "قاد فاهان الأرمني المعروف عند العرب بماهان جيش الروم في معركة اليرموك عام 636م. وكان معه قادة آخرون منهم جبلة بن الأيهم الغساني.",
+  "changes": "Number of Byzantine armies/commanders differs among sources; rewrote to the well-established commander-in-chief.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk"
+  ]
+ },
+ {
+  "id": "ar-history-0885",
+  "verdict": "fixed",
+  "question": "في أي عام انتهت الحرب الباردة؟",
+  "options": [
+   "1985",
+   "1979",
+   "1991",
+   "1995"
+  ],
+  "answer": 2,
+  "explanation": "يؤرَّخ لنهاية الحرب الباردة بانهيار الاتحاد السوفيتي عام 1991. وبذلك انتهى التنافس الذي دام نحو أربعة عقود بين المعسكرين الشرقي والغربي.",
+  "changes": "1989 (Malta summit/fall of Wall) arguably correct; replaced with 1979.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0886",
+  "verdict": "fixed",
+  "question": "من الجنرال الألماني الذي لُقّب بثعلب الصحراء لحملاته في شمال أفريقيا خلال الحرب العالمية الثانية؟",
+  "options": [
+   "جورج باتون",
+   "هيرمان جورينج",
+   "برنارد مونتغمري",
+   "إروين رومل"
+  ],
+  "answer": 3,
+  "explanation": "لُقّب إروين رومل بثعلب الصحراء لبراعته في قيادة فيلق أفريقيا. وقد هُزم أمام مونتغمري في معركة العلمين الثانية عام 1942.",
+  "changes": "Converted statement into a question; Latin comma removed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0887",
+  "verdict": "fixed",
+  "question": "في أي عام أُحرقت جان دارك علنًا؟",
+  "options": [
+   "1431",
+   "1492",
+   "1357",
+   "1445"
+  ],
+  "answer": 0,
+  "explanation": "أُحرقت جان دارك في مدينة روان في 30 مايو 1431 بعد محاكمة بتهمة الهرطقة. وقد أعلنتها الكنيسة الكاثوليكية قديسة عام 1920.",
+  "changes": "Grammar/spelling fixes.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0888",
+  "verdict": "ok",
+  "question": "ما اسم حصان الإسكندر الأكبر؟",
+  "options": [
+   "بوسيفالوس",
+   "سترومبولي",
+   "فيوفوريكس",
+   "هيلوس"
+  ],
+  "answer": 0,
+  "explanation": "كان بوسيفالوس الحصان المفضل للإسكندر الأكبر، وقد روّضه وهو صبي. وبعد نفوقه أسس الإسكندر مدينة باسمه في الهند.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0889",
+  "verdict": "fixed",
+  "question": "ما الحقبة التاريخية التي سبقت العصور الوسطى مباشرة في أوروبا؟",
+  "options": [
+   "ما قبل التاريخ",
+   "العصور القديمة",
+   "عصر النهضة",
+   "العصر الحديث"
+  ],
+  "answer": 1,
+  "explanation": "سبقت العصورُ القديمة العصورَ الوسطى، وانتهت عادةً بسقوط الإمبراطورية الرومانية الغربية عام 476م. وتلت العصورَ الوسطى النهضةُ الأوروبية.",
+  "changes": "Marked answer \"أنتيك\" is just a transliteration of Antiquity, so العصور القديمة was equally correct; answer changed to العصور القديمة, replaced أنتيك with عصر النهضة, added 4th option, reworded question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0890",
+  "verdict": "ok",
+  "question": "من كانت أول رئيسة وزراء لأستراليا؟ (2010-2013)",
+  "options": [
+   "توني أبوت",
+   "بوب هوك",
+   "جوليا جيلارد",
+   "كيفن رود"
+  ],
+  "answer": 2,
+  "explanation": "كانت جوليا جيلارد أول امرأة تتولى رئاسة وزراء أستراليا بين عامي 2010 و2013. وقد خلفت كيفن رود في المنصب عن حزب العمال.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0891",
+  "verdict": "fixed",
+  "question": "ماذا كان يعمل والد كريستوفر كولومبوس؟",
+  "options": [
+   "حداد",
+   "نسّاج صوف",
+   "بحار",
+   "طبيب"
+  ],
+  "answer": 1,
+  "explanation": "كان دومينيكو كولومبو والد كولومبوس نسّاجًا للصوف في جنوة. وقد عمل كولومبوس نفسه في تجارة والده قبل أن يتجه إلى البحر.",
+  "changes": "Marked answer \"fishing-net maker\" was wrong (father was a wool weaver); corrected option; replaced \"merchant\" (he also traded) with physician.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christopher_Columbus"
+  ]
+ },
+ {
+  "id": "ar-history-0892",
+  "verdict": "fixed",
+  "question": "أي مما يلي ظهر في طور العبيد بالعراق القديم؟",
+  "options": [
+   "المعابد المبنية باللبن",
+   "الأسلحة الحديدية",
+   "الكتابة المسمارية",
+   "العملة المعدنية"
+  ],
+  "answer": 0,
+  "explanation": "ظهرت في طور العبيد معابد مبنية باللبن كمعابد أريدو جنوب العراق. أما الكتابة المسمارية فظهرت لاحقًا في عصر الوركاء.",
+  "changes": "All original options mixed wrong items (writing, iron, wheeled vehicles are later); rewrote to a clear fact about Ubaid period.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0893",
+  "verdict": "fixed",
+  "question": "ما لقب ملوك اليمن القدماء؟",
+  "options": [
+   "فراعنة",
+   "يمان",
+   "قياصرة",
+   "تبابعة"
+  ],
+  "answer": 3,
+  "explanation": "لُقّب ملوك حمير في اليمن القديم بالتبابعة، ومفردها تُبّع. وقد ورد ذكر قوم تبع في القرآن الكريم.",
+  "changes": "Corrected misspelling تبابرة → تبابعة; wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0894",
+  "verdict": "fixed",
+  "question": "كم سنة استمر حصار نبوخذ نصر لمدينة صور؟",
+  "options": [
+   "7 سنوات",
+   "3 سنوات",
+   "30 سنة",
+   "13 سنة"
+  ],
+  "answer": 3,
+  "explanation": "حاصر الملك البابلي نبوخذ نصر الثاني مدينة صور الفينيقية ثلاث عشرة سنة في القرن السادس قبل الميلاد. وانتهى الحصار بخضوع المدينة له دون اقتحامها.",
+  "changes": "Claim \"longest siege in history\" is disputed (e.g. Ceuta 1694-1727); rewrote to the siege length.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0895",
+  "verdict": "ok",
+  "question": "في أي عام توج نابليون بونابرت إمبراطورا لفرنسا؟",
+  "options": [
+   "1801",
+   "1807",
+   "1810",
+   "1804"
+  ],
+  "answer": 3,
+  "explanation": "تُوّج نابليون بونابرت إمبراطورًا للفرنسيين في كاتدرائية نوتردام يوم 2 ديسمبر 1804. وقد وضع التاج على رأسه بنفسه بحضور البابا بيوس السابع.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0896",
+  "verdict": "ok",
+  "question": "ما هو تاريخ بدء الثورة الفرنسية؟",
+  "options": [
+   "1799",
+   "1812",
+   "1776",
+   "1789"
+  ],
+  "answer": 3,
+  "explanation": "بدأت الثورة الفرنسية عام 1789، ومن أبرز أحداثها اقتحام سجن الباستيل في 14 يوليو. وقد أنهت الملكية المطلقة في فرنسا.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0897",
+  "verdict": "fixed",
+  "question": "من الممرضة الحربية المعروفة بلقب «السيدة حاملة المصباح»؟",
+  "options": [
+   "فلورا ماكدونالد",
+   "ماري كوري",
+   "إديث كافيل",
+   "فلورنس نايتنجيل"
+  ],
+  "answer": 3,
+  "explanation": "لُقّبت فلورنس نايتنجيل بحاملة المصباح لتفقدها الجنود الجرحى ليلًا خلال حرب القرم. وتُعدّ مؤسسة التمريض الحديث.",
+  "changes": "Translated English title; replaced male composer Wagner with Edith Cavell.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0898",
+  "verdict": "fixed",
+  "question": "من الذي تولى رئاسة الجمهورية بعد انقلاب 1968 في العراق؟",
+  "options": [
+   "الملك فيصل الثاني",
+   "أحمد حسن البكر",
+   "صدام حسين",
+   "عبد الرحمن عارف"
+  ],
+  "answer": 1,
+  "explanation": "تولى أحمد حسن البكر رئاسة العراق بعد انقلاب 17 تموز 1968 الذي أطاح بعبد الرحمن عارف. وبقي في الحكم حتى عام 1979 حين خلفه صدام حسين.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0899",
+  "verdict": "ok",
+  "question": "في أي عام سقطت الإمبراطورية الرومانية الشرقية (البيزنطية)؟",
+  "options": [
+   "1492",
+   "1204",
+   "1453",
+   "1517"
+  ],
+  "answer": 2,
+  "explanation": "سقطت القسطنطينية عاصمة الإمبراطورية البيزنطية عام 1453 على يد السلطان العثماني محمد الفاتح. وقُتل آخر أباطرتها قسطنطين الحادي عشر أثناء الدفاع عنها.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0900",
+  "verdict": "fixed",
+  "question": "متى نشبت الحرب الروسية اليابانية؟",
+  "options": [
+   "من فبراير 1904 إلى سبتمبر 1905",
+   "من فبراير 1903 إلى سبتمبر 1904",
+   "من فبراير 1900 إلى سبتمبر 1901",
+   "من فبراير 1901 إلى سبتمبر 1905"
+  ],
+  "answer": 0,
+  "explanation": "بدأت الحرب الروسية اليابانية في فبراير 1904 وانتهت بمعاهدة بورتسموث في سبتمبر 1905. وكانت أول انتصار كبير لدولة آسيوية على قوة أوروبية في العصر الحديث.",
+  "changes": "Removed trailing periods in options; fixed diacritics/wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0901",
+  "verdict": "fixed",
+  "question": "ما اسم المومياء الجليدية التي عُثر عليها عام 1991 في جبال الألب ويبلغ عمرها نحو 5000 عام؟",
+  "options": [
+   "القدم الكبيرة",
+   "أوتزي",
+   "نيسي",
+   "لوسي"
+  ],
+  "answer": 1,
+  "explanation": "عُثر على أوتزي رجل الجليد عام 1991 في جبال أوتزتال على الحدود بين النمسا وإيطاليا. وتحمل جثته أكثر من ستين وشمًا يُعتقد أن بعضها كان لأغراض علاجية.",
+  "changes": "Year corrected 1990→1991; shortened; replaced Sasquatch (same as Bigfoot) with Lucy; spelling أوتزي.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0902",
+  "verdict": "fixed",
+  "question": "من أين اشتُق اسم سوريا وفق المؤرخ الإغريقي هيرودوت؟",
+  "options": [
+   "من اسم آشور",
+   "من اسم كنعان",
+   "من اسم بابل",
+   "من اسم فينيقيا"
+  ],
+  "answer": 0,
+  "explanation": "ذكر هيرودوت أن اسم سوريا مختصر من اسم آشور (أسيريا). ويرى أغلب الباحثين المعاصرين صحة هذا الاشتقاق.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0903",
+  "verdict": "fixed",
+  "question": "من يُعرف بمؤسس الاشتراكية العلمية؟",
+  "options": [
+   "روبرت أوين",
+   "لينين",
+   "جون لوك",
+   "كارل ماركس"
+  ],
+  "answer": 3,
+  "explanation": "يُعدّ كارل ماركس مؤسس الاشتراكية العلمية، وقد صاغ أسسها بالتعاون مع فريدريك إنجلز. ومن أشهر مؤلفاته كتاب «رأس المال».",
+  "changes": "Engels is co-founder (arguably correct); replaced with utopian socialist Robert Owen.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0904",
+  "verdict": "ok",
+  "question": "أي ملك إنجليزي فاز بانتصار كبير في أجينكورت؟",
+  "options": [
+   "هنري السادس",
+   "هنري الخامس",
+   "ريتشارد الثاني",
+   "هنري الرابع"
+  ],
+  "answer": 1,
+  "explanation": "انتصر الملك هنري الخامس على الفرنسيين في معركة أجينكورت عام 1415 خلال حرب المئة عام. وكان للرماة الإنجليز بالأقواس الطويلة دور حاسم فيها.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0905",
+  "verdict": "fixed",
+  "question": "ماذا يعني اسم «أمنحوتب»؟",
+  "options": [
+   "مدينة قديمة",
+   "قلعة",
+   "معبد مصري",
+   "طمأنينة آمون"
+  ],
+  "answer": 3,
+  "explanation": "يعني اسم أمنحوتب في المصرية القديمة «آمون راضٍ» أو مطمئن. وقد حمله أربعة من ملوك الأسرة الثامنة عشرة.",
+  "changes": "Wording; replaced meaningless option \"منزلة مصرية\"; removed space before ؟.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0906",
+  "verdict": "fixed",
+  "question": "ما المعنى المرجّح لكلمة «باشا» في أصلها التركي؟",
+  "options": [
+   "الشيخ",
+   "الملك",
+   "الرأس",
+   "الجبل"
+  ],
+  "answer": 2,
+  "explanation": "يُرجَّح أن كلمة باشا مأخوذة من الكلمة التركية «باش» بمعنى الرأس، وقيل من الفارسية «بادشاه». وكانت لقبًا رفيعًا لكبار القادة والولاة في الدولة العثمانية.",
+  "changes": "Etymology disputed (Turkish baş vs Persian padishah); reworded; replaced \"الحاكم\" (arguable) with \"الجبل\". Medium due to disputed etymology.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0907",
+  "verdict": "fixed",
+  "question": "متى وقعت معركة فيينا؟",
+  "options": [
+   "1648",
+   "1571",
+   "1756",
+   "1683"
+  ],
+  "answer": 3,
+  "explanation": "وقعت معركة فيينا عام 1683 حين هزم ملك بولندا يوحنا الثالث سوبيسكي الجيش العثماني. وأنهت المعركة التوسع العثماني في وسط أوروبا.",
+  "changes": "Replaced 1529 (first siege of Vienna, arguable) with 1571.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0908",
+  "verdict": "ok",
+  "question": "من كان الرئيس الأمريكي خلال الحرب الأهلية الأمريكية؟",
+  "options": [
+   "أبراهام لينكولن",
+   "جورج واشنطن",
+   "أندرو جاكسون",
+   "أوليسيس س. غرانت"
+  ],
+  "answer": 0,
+  "explanation": "قاد أبراهام لينكولن الولايات المتحدة خلال الحرب الأهلية بين عامي 1861 و1865. واغتيل بعد أيام من انتهاء الحرب عام 1865.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0909",
+  "verdict": "fixed",
+  "question": "في أي عام وقعت مجزرة صبرا وشاتيلا؟",
+  "options": [
+   "1982",
+   "1976",
+   "1985",
+   "1978"
+  ],
+  "answer": 0,
+  "explanation": "وقعت مجزرة صبرا وشاتيلا في بيروت في سبتمبر 1982 خلال الاجتياح الإسرائيلي للبنان. وتتراوح تقديرات عدد ضحاياها تراوحًا كبيرًا بين المصادر.",
+  "changes": "Death toll estimates range from ~460 to 3,500, so the count question had no single correct answer; rewrote to the year; spelling شاتيلا.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0910",
+  "verdict": "fixed",
+  "question": "في أي عام بدأت حرب غرناطة وانتزع أبو عبد الله محمد الثاني عشر العرش من أبيه؟",
+  "options": [
+   "1492م",
+   "1212م",
+   "1482م",
+   "1469م"
+  ],
+  "answer": 2,
+  "explanation": "بدأت حرب غرناطة عام 1482م، وفيه ثار أبو عبد الله الصغير على أبيه أبي الحسن علي وانتزع العرش. وانتهت الحرب بسقوط غرناطة عام 1492م.",
+  "changes": "Corrected \"his brother\" to \"his father\"; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0911",
+  "verdict": "fixed",
+  "question": "في أي بلد هزم المسلمون المغول في معركة عين جالوت؟",
+  "options": [
+   "فلسطين",
+   "العراق",
+   "تركيا",
+   "سوريا"
+  ],
+  "answer": 0,
+  "explanation": "وقعت معركة عين جالوت عام 1260م في فلسطين، وفيها هزم المماليك بقيادة قطز المغول. وكانت أول هزيمة كبرى للمغول في المشرق.",
+  "changes": "Spelling (علي→على) and wording; space before ؟.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0912",
+  "verdict": "fixed",
+  "question": "لماذا أطلق الكنعانيون اسم «يافا» على المدينة؟",
+  "options": [
+   "لجمالها ومنظرها الجميل",
+   "لأنها مدينة مقدسة",
+   "لأنها مركز التجارة",
+   "لوجود برج كبير فيها"
+  ],
+  "answer": 0,
+  "explanation": "تذكر الروايات الشائعة أن اسم يافا يعني الجميلة لجمال موقعها على ساحل البحر. وتُعدّ من أقدم موانئ العالم.",
+  "changes": "Removed escaped quote characters. Medium: etymology is traditional.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0913",
+  "verdict": "fixed",
+  "question": "ما السلالة التي أسسها المغول في الصين بعد غزوها؟",
+  "options": [
+   "أسرة يوان",
+   "أسرة مينغ",
+   "أسرة هان",
+   "أسرة تانغ"
+  ],
+  "answer": 0,
+  "explanation": "أسس قوبلاي خان حفيد جنكيز خان أسرة يوان المغولية في الصين عام 1271م. وحكمت حتى أطاحت بها أسرة مينغ عام 1368م.",
+  "changes": "Yes/no question rewritten as 4-option question on the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0914",
+  "verdict": "fixed",
+  "question": "بين من دارت الحرب البيلوبونيزية؟",
+  "options": [
+   "أثينا وطروادة",
+   "روما واليونان",
+   "روما وقرطاج",
+   "أثينا وإسبرطة"
+  ],
+  "answer": 3,
+  "explanation": "دارت الحرب البيلوبونيزية بين أثينا وحلفائها وإسبرطة وحلفائها من 431 إلى 404 ق.م. وانتهت بانتصار إسبرطة.",
+  "changes": "Option 0 \"سبارطة وأثينا\" duplicated the correct answer; replaced with Athens–Troy; spelling.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0915",
+  "verdict": "fixed",
+  "question": "في عهد من ظهرت أول صيدلية؟",
+  "options": [
+   "هارون الرشيد",
+   "المنصور",
+   "عمر بن عبد العزيز",
+   "معاوية بن أبي سفيان"
+  ],
+  "answer": 1,
+  "explanation": "تذكر المصادر أن أول صيدلية عُرفت في بغداد نحو عام 754م في عهد الخليفة العباسي أبي جعفر المنصور. وقد تطورت الصيدلة بعد ذلك علمًا مستقلًا عن الطب.",
+  "changes": "Added 4th option. Medium: \"first pharmacy\" claim is commonly cited but not certain.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0916",
+  "verdict": "fixed",
+  "question": "من أول أمين عام لمجلس التعاون لدول الخليج العربية؟",
+  "options": [
+   "عبدالله الخليفة",
+   "خالد العطية",
+   "جميل بركات",
+   "عبدالله بشارة"
+  ],
+  "answer": 3,
+  "explanation": "تولى الكويتي عبد الله بشارة منصب أول أمين عام لمجلس التعاون من 1981 حتى 1993. وقد تأسس المجلس في أبوظبي عام 1981.",
+  "changes": "Shortened overlong question; removed Latin comma/double punctuation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0917",
+  "verdict": "fixed",
+  "question": "ما هو الاسم الذي كان يُطلق على وادي العرض نسبة إلى قبيلة بني حنيفة؟",
+  "options": [
+   "وادي اليمامة",
+   "وادي حنيفة",
+   "وادي ربيعة",
+   "وادي الدواسر"
+  ],
+  "answer": 1,
+  "explanation": "سُمّي وادي العرض بوادي حنيفة نسبة إلى قبيلة بني حنيفة التي سكنته. ويمر الوادي بمدينة الرياض.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0918",
+  "verdict": "ok",
+  "question": "أي ملك إنجليزي كان عليه أن يحارب حربًا أهلية ضد ابنة عمه ماتيلدا؟",
+  "options": [
+   "ريتشارد الأول",
+   "جون",
+   "ستيفن",
+   "هنري الثاني"
+  ],
+  "answer": 2,
+  "explanation": "خاض الملك ستيفن حربًا أهلية ضد ابنة عمه الإمبراطورة ماتيلدا عُرفت بفترة الفوضى. وانتهت بتسمية ابنها هنري الثاني وليًا للعهد.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0919",
+  "verdict": "fixed",
+  "question": "أي من الإمبراطوريات استولت على سوريا في الألفية الثالثة قبل الميلاد؟",
+  "options": [
+   "الإمبراطورية الأكدية",
+   "الإمبراطورية الحيثية",
+   "الإمبراطورية البابلية",
+   "الإمبراطورية الرومانية"
+  ],
+  "answer": 0,
+  "explanation": "بسط سرجون الأكدي وخلفاؤه سيطرتهم على سوريا في الألفية الثالثة قبل الميلاد. وقد دمر حفيده نارام سين مدينة إيبلا.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0920",
+  "verdict": "ok",
+  "question": "أي مدينة يابانية تعرضت للقنبلة الذرية الأولى؟",
+  "options": [
+   "هيروشيما",
+   "ناغاساكي",
+   "طوكيو",
+   "أوساكا"
+  ],
+  "answer": 0,
+  "explanation": "أُلقيت أول قنبلة ذرية في التاريخ على هيروشيما في 6 أغسطس 1945. وتلتها قنبلة ناغاساكي بعد ثلاثة أيام.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0921",
+  "verdict": "fixed",
+  "question": "من أول شخص أطلق بالونًا مملوءًا بغاز الهيدروجين؟",
+  "options": [
+   "جاك إيه سي تشارلز",
+   "الكونت فرديناند زيبلين",
+   "جوزيف مونتغولييه",
+   "فرانسوا إف ديروزييه"
+  ],
+  "answer": 0,
+  "explanation": "أطلق الفيزيائي الفرنسي جاك شارل أول بالون هيدروجين عام 1783. ويحمل اسمه قانون شارل في الغازات.",
+  "changes": "Hamza fix (أطلق).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0922",
+  "verdict": "fixed",
+  "question": "في أي عام بدأ عصر الطوائف وانتهت الخلافة في قرطبة؟",
+  "options": [
+   "1031م",
+   "1009م",
+   "929م",
+   "1085م"
+  ],
+  "answer": 0,
+  "explanation": "أُلغيت الخلافة الأموية في قرطبة عام 1031م فانقسمت الأندلس إلى دويلات الطوائف. وفي عام 1085م سقطت طليطلة بيد ألفونسو السادس.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0923",
+  "verdict": "fixed",
+  "question": "متى استقر التجار الفينيقيون على ساحل الجزائر؟",
+  "options": [
+   "عام 145 قبل الميلاد",
+   "القرن العاشر الميلادي",
+   "الألفية الأولى قبل الميلاد",
+   "القرن الخامس عشر الميلادي"
+  ],
+  "answer": 2,
+  "explanation": "أسس التجار الفينيقيون مراكز تجارية على ساحل الجزائر في الألفية الأولى قبل الميلاد. ومن أشهرها إيكوسيم التي صارت لاحقًا مدينة الجزائر.",
+  "changes": "Replaced nonsensical option \"500.000 سنة\"; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0924",
+  "verdict": "ok",
+  "question": "كم عدد قوارب النجاة التي كانت موجودة على متن السفينة تايتانيك؟",
+  "options": [
+   "20",
+   "16",
+   "30",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "حملت التايتانيك عشرين قارب نجاة فقط، وهي لا تتسع إلا لنحو نصف من كانوا على متنها. ودفع ذلك إلى تشديد قوانين السلامة البحرية بعد غرقها عام 1912.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0925",
+  "verdict": "ok",
+  "question": "أي رئيس أمريكي كان له الاسم الأوسط ميلهاوس؟",
+  "options": [
+   "ليندون جونسون",
+   "جون كينيدي",
+   "هربرت والكر",
+   "ريتشارد نيكسون"
+  ],
+  "answer": 3,
+  "explanation": "كان اسم الرئيس الأمريكي الكامل ريتشارد ميلهاوس نيكسون، وميلهاوس هو اسم عائلة أمه. وقد تولى الرئاسة من 1969 حتى 1974.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0926",
+  "verdict": "fixed",
+  "question": "من صاحب كتاب «الذخيرة في علم الطب»؟",
+  "options": [
+   "جابر بن حيان",
+   "أبو بكر الرازي",
+   "ثابت بن قرة",
+   "ابن سينا"
+  ],
+  "answer": 2,
+  "explanation": "يُنسب كتاب «الذخيرة في علم الطب» إلى العالم ثابت بن قرة الحراني. وقد اشتهر أيضًا بإسهاماته في الرياضيات والفلك في بغداد.",
+  "changes": "Made into a proper question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0927",
+  "verdict": "ok",
+  "question": "ما اسم العصابة التي اغتالت الكونت فالك بيرنادوت المعين من الأمم المتحدة للتوفيق بين العرب واليهود؟",
+  "options": [
+   "ناشرن",
+   "فيرنش",
+   "شتيرن",
+   "ألتيرن"
+  ],
+  "answer": 2,
+  "explanation": "اغتالت عصابة شتيرن الصهيونية الوسيط الدولي فولكه برنادوت في القدس عام 1948. وكان مكلفًا من الأمم المتحدة بالوساطة بين العرب واليهود.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0928",
+  "verdict": "fixed",
+  "question": "من مؤسس جهاز «تشيكا» السوفيتي، سلف جهاز المخابرات KGB؟",
+  "options": [
+   "فيليكس دزيرجينسكي",
+   "يوري أندروبوف",
+   "نيكولاي بوكوف",
+   "فلاديمير بوتين"
+  ],
+  "answer": 0,
+  "explanation": "أسس فيليكس دزيرجينسكي جهاز تشيكا عام 1917 وهو أول جهاز استخبارات سوفيتي. أما جهاز KGB فأُنشئ عام 1954 بوصفه وريثًا لتلك الأجهزة.",
+  "changes": "Dzerzhinsky founded the Cheka (KGB itself founded 1954); reworded and shortened; spelling.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0929",
+  "verdict": "fixed",
+  "question": "أسست كلارا بارتون الصليب الأحمر الأمريكي، فمن أسس الصليب الأحمر الدولي عام 1863؟",
+  "options": [
+   "وليام ديورانت",
+   "هنري فورد",
+   "ألفريد نوبل",
+   "هنري دونان"
+  ],
+  "answer": 3,
+  "explanation": "أسس السويسري هنري دونان اللجنة الدولية للصليب الأحمر عام 1863 بعد مشاهدته فظائع معركة سولفرينو. وفاز بأول جائزة نوبل للسلام عام 1901.",
+  "changes": "Latin comma removed; wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0930",
+  "verdict": "fixed",
+  "question": "متى تأسست منظمة المؤتمر الإسلامي؟",
+  "options": [
+   "1980",
+   "1919",
+   "1969",
+   "1945"
+  ],
+  "answer": 2,
+  "explanation": "تأسست منظمة المؤتمر الإسلامي عام 1969 بعد حريق المسجد الأقصى. وتغير اسمها إلى منظمة التعاون الإسلامي عام 2011.",
+  "changes": "Grammar fix (تأسست منظمة).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0931",
+  "verdict": "fixed",
+  "question": "من هم السكان الأصليون لإمارة الفجيرة الذين اشتهروا بالشجاعة؟",
+  "options": [
+   "قبائل الشرقيين",
+   "قبائل بني ياس",
+   "قبائل النعيم",
+   "قبائل القواسم"
+  ],
+  "answer": 0,
+  "explanation": "يُعدّ الشرقيون السكان الأصليين لإمارة الفجيرة، ومنهم الأسرة الحاكمة. وقد اعتُرف بالفجيرة إمارة مستقلة عام 1952.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0932",
+  "verdict": "ok",
+  "question": "متى وقعت ثورة أكتوبر في روسيا؟",
+  "options": [
+   "في عام 1920",
+   "في عام 1923",
+   "في عام 1910",
+   "في عام 1917"
+  ],
+  "answer": 3,
+  "explanation": "وقعت ثورة أكتوبر عام 1917 بقيادة البلاشفة وزعيمهم لينين. وسُمّيت كذلك لأنها حدثت في أكتوبر وفق التقويم اليولياني المعمول به حينها في روسيا.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0933",
+  "verdict": "fixed",
+  "question": "متى أُعلنت تركيا جمهورية؟",
+  "options": [
+   "أكتوبر 1929",
+   "أكتوبر 1930",
+   "أكتوبر 1927",
+   "أكتوبر 1923"
+  ],
+  "answer": 3,
+  "explanation": "أُعلنت الجمهورية التركية في 29 أكتوبر 1923 وانتُخب مصطفى كمال أتاتورك أول رئيس لها. وجاء ذلك بعد إلغاء السلطنة العثمانية عام 1922.",
+  "changes": "Removed trailing periods; grammar.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0934",
+  "verdict": "fixed",
+  "question": "أي شركة صممت البندقية الأمريكية «إم 1 كاربين» التي أُنتجت بكميات ضخمة في الحرب العالمية الثانية؟",
+  "options": [
+   "كلاشينكوف",
+   "صناعات جيات",
+   "شركة ماغنوم للأبحاث",
+   "وينشستر"
+  ],
+  "answer": 3,
+  "explanation": "صممت شركة وينشستر بندقية إم 1 كاربين، وأنتجت شركة جنرال موتورز معظم نسخها. وقد صُنع منها أكثر من ستة ملايين قطعة خلال الحرب.",
+  "changes": "Statement converted to a concise question; removed \"most produced small arm\" claim; Latin comma.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0935",
+  "verdict": "fixed",
+  "question": "ما الاسم القديم لمدينة الصويرة المغربية؟",
+  "options": [
+   "آسفي",
+   "إفران",
+   "موكادور",
+   "شفشاون"
+  ],
+  "answer": 2,
+  "explanation": "عُرفت مدينة الصويرة قديمًا باسم موكادور، وظل هذا الاسم مستخدمًا لدى الأوروبيين حتى منتصف القرن العشرين. وقد أعاد السلطان محمد بن عبد الله بناءها في القرن الثامن عشر.",
+  "changes": "Meaning of the name is disputed; rewrote to the old name only, options are other Moroccan cities.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0936",
+  "verdict": "ok",
+  "question": "من كانت الملكة المصرية الأخيرة في العصر البطلمي؟",
+  "options": [
+   "حتشبسوت",
+   "نفرتاري",
+   "نفرتيتي",
+   "كليوباترا السابعة"
+  ],
+  "answer": 3,
+  "explanation": "كانت كليوباترا السابعة آخر ملكات الأسرة البطلمية في مصر. وبعد انتحارها عام 30 ق.م صارت مصر ولاية رومانية.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0937",
+  "verdict": "fixed",
+  "question": "ما المؤتمر الذي عقده قادة الحلفاء الكبار بعد استسلام ألمانيا عام 1945؟",
+  "options": [
+   "مؤتمر ميونخ عام 1938",
+   "مؤتمر بوتسدام عام 1945",
+   "مؤتمر جنيف عام 1948",
+   "مؤتمر باريس عام 1950"
+  ],
+  "answer": 1,
+  "explanation": "عُقد مؤتمر بوتسدام في صيف 1945 بين ترومان وستالين وتشرشل ثم أتلي لتقرير مصير ألمانيا. وصدر عنه إعلان بوتسدام الذي طالب اليابان بالاستسلام.",
+  "changes": "Potsdam was held before Japan surrendered; clarified \"after Germany surrendered\"; replaced London 1947 (a real postwar foreign ministers conference) with Munich 1938.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0938",
+  "verdict": "fixed",
+  "question": "من الجنرال الأمريكي الذي قاد غزو نورماندي ثم تولى رئاسة الولايات المتحدة من 1953 إلى 1961؟",
+  "options": [
+   "جورج س. باتون",
+   "وليام سيمبسون",
+   "ماك آرثر",
+   "دوايت أيزنهاور"
+  ],
+  "answer": 3,
+  "explanation": "كان دوايت أيزنهاور القائد الأعلى لقوات الحلفاء في إنزال نورماندي عام 1944. ثم انتُخب الرئيس الرابع والثلاثين للولايات المتحدة.",
+  "changes": "Statement converted to a question; removed kashida abbreviation from option (وليام سيمبسون). Hijri abbreviation هـ written as ه (no kashida).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0939",
+  "verdict": "fixed",
+  "question": "أي رئيس أمريكي قال: «لا تسأل عما يمكن أن يفعله بلدك من أجلك، اسأل عما يمكنك أن تفعله من أجل بلدك»؟",
+  "options": [
+   "جون إف كينيدي",
+   "فرانكلين د. روزفلت",
+   "ابراهام لنكون",
+   "وليام ج. كلينتون"
+  ],
+  "answer": 0,
+  "explanation": "قال جون كينيدي هذه العبارة في خطاب تنصيبه يوم 20 يناير 1961. وقد اغتيل في دالاس عام 1963.",
+  "changes": "Fixed Latin comma and double punctuation; wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0940",
+  "verdict": "fixed",
+  "question": "من الفيزيائي الأمريكي الذي كان أصغر قائد مجموعة في مشروع مانهاتن لتطوير أول سلاح نووي؟",
+  "options": [
+   "إدوارد تيلر",
+   "هنري دي وولف سميث",
+   "روبرت ر. ويلسون",
+   "إرنست أو. لورانس"
+  ],
+  "answer": 2,
+  "explanation": "أصبح روبرت ويلسون في التاسعة والعشرين من عمره أصغر قائد مجموعة في مختبر لوس ألاموس. ثم صار لاحقًا أول مدير لمختبر فيرمي.",
+  "changes": "Statement converted to concise question.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Robert_R._Wilson"
+  ]
+ },
+ {
+  "id": "ar-history-0941",
+  "verdict": "fixed",
+  "question": "ما هي أكبر دولة وثاني خلافة في تاريخ الإسلام؟",
+  "options": [
+   "الدولة العباسية",
+   "الدولة الأموية",
+   "الدولة الفاطمية",
+   "دولة المماليك"
+  ],
+  "answer": 1,
+  "explanation": "تُعدّ الدولة الأموية ثاني خلافة في الإسلام بعد الخلافة الراشدة، وكانت أكبر دولة إسلامية مساحةً. وامتدت من الأندلس غربًا إلى السند وما وراء النهر شرقًا.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0942",
+  "verdict": "fixed",
+  "question": "في أي مدينة كانت عاصمة الدولة الأموية؟",
+  "options": [
+   "المدينة المنورة",
+   "بغداد",
+   "دمشق",
+   "الكوفة"
+  ],
+  "answer": 2,
+  "explanation": "اتخذ معاوية بن أبي سفيان دمشق عاصمة للدولة الأموية. أما بغداد فكانت عاصمة الدولة العباسية التي بناها المنصور.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0943",
+  "verdict": "fixed",
+  "question": "في عهد أي خليفة بلغت الدولة الأموية ذروة اتساعها؟",
+  "options": [
+   "معاوية بن أبي سفيان",
+   "هشام بن عبد الملك",
+   "عبد الملك بن مروان",
+   "مروان بن الحكم"
+  ],
+  "answer": 1,
+  "explanation": "بلغت الدولة الأموية أقصى اتساعها في عهد هشام بن عبد الملك نحو عام 740م. وقد تحقق كثير من فتوحاتها الكبرى قبله في عهد الوليد بن عبد الملك.",
+  "changes": "Added 4th option. Medium: some sources credit al-Walid I with peak extent (not among options).",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0944",
+  "verdict": "fixed",
+  "question": "إلى أي قبيلة يرجع نسب الأمويين؟",
+  "options": [
+   "بني هاشم",
+   "بني تميم",
+   "قبيلة قريش",
+   "ثقيف"
+  ],
+  "answer": 2,
+  "explanation": "ينتسب الأمويون إلى أمية بن عبد شمس من قبيلة قريش. ويلتقي نسبهم مع بني هاشم في عبد مناف.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0945",
+  "verdict": "fixed",
+  "question": "من أسس الدولة الأموية؟",
+  "options": [
+   "يزيد بن معاوية",
+   "معاوية بن أبي سفيان",
+   "الحسن بن علي",
+   "عمر بن عبد العزيز"
+  ],
+  "answer": 1,
+  "explanation": "أسس معاوية بن أبي سفيان الدولة الأموية عام 41 ه بعد تنازل الحسن بن علي له. واتخذ دمشق عاصمة لها.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0946",
+  "verdict": "fixed",
+  "question": "ما هي المناطق التي تمكنت الدولة الأموية من فتحها؟",
+  "options": [
+   "إفريقيا والمغرب والأندلس وجنوب الغال والسند وما وراء النهر",
+   "الجزيرة العربية وفارس والشام",
+   "الهند وفارس وأوروبا",
+   "مصر والعراق وبلاد الشام"
+  ],
+  "answer": 0,
+  "explanation": "فتح الأمويون شمال إفريقيا والأندلس وأجزاء من جنوب فرنسا غربًا، والسند وما وراء النهر شرقًا. أما الشام وفارس ومصر فقد فُتحت في عهد الخلفاء الراشدين.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0947",
+  "verdict": "fixed",
+  "question": "من طالب بالخلافة بعد وفاة يزيد بن معاوية؟",
+  "options": [
+   "الحسن بن علي",
+   "عبد الله بن الزبير",
+   "الحجاج بن يوسف",
+   "عمرو بن العاص"
+  ],
+  "answer": 1,
+  "explanation": "دعا عبد الله بن الزبير إلى نفسه بالخلافة بعد وفاة يزيد بن معاوية سنة 64 وبايعه أهل الحجاز والعراق ومصر.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0948",
+  "verdict": "fixed",
+  "question": "في أي سنة تمكن عبد الملك بن مروان من قتل عبد الله بن الزبير؟",
+  "options": [
+   "73 ه",
+   "41 ه",
+   "132 ه",
+   "64 ه"
+  ],
+  "answer": 0,
+  "explanation": "قُتل عبد الله بن الزبير في مكة سنة 73 ه على يد جيش الحجاج بن يوسف الذي أرسله عبد الملك. وبمقتله توحدت الدولة تحت حكم عبد الملك.",
+  "changes": "Added 4th option. Hijri abbreviation هـ written as ه (no kashida).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0949",
+  "verdict": "fixed",
+  "question": "ماذا أخذ معاوية بن أبي سفيان من البيزنطيين في نظام الحكم؟",
+  "options": [
+   "نظام الوزارات والحكم المحلي",
+   "العرش والحراس والمظاهر الملكية",
+   "الجيش والنظام المالي",
+   "نظام الشورى"
+  ],
+  "answer": 1,
+  "explanation": "تأثر معاوية بمظاهر الملك البيزنطي فاتخذ العرش والحرس والحجّاب. وكان أول من اتخذ المقصورة في المسجد.",
+  "changes": "Added 4th option. Medium: generalisation from historical narrative.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0950",
+  "verdict": "fixed",
+  "question": "من كان واليًا على الشام قبل تأسيس الدولة الأموية؟",
+  "options": [
+   "معاوية بن أبي سفيان",
+   "الحسن بن علي",
+   "عثمان بن عفان",
+   "أبو موسى الأشعري"
+  ],
+  "answer": 0,
+  "explanation": "تولى معاوية ولاية الشام منذ عهد عمر بن الخطاب واستمر عليها في عهد عثمان. ثم أسس الدولة الأموية عام 41 ه.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0951",
+  "verdict": "fixed",
+  "question": "في أي عام قُتل الخليفة عثمان بن عفان؟",
+  "options": [
+   "35 ه",
+   "41 ه",
+   "40 ه",
+   "30 ه"
+  ],
+  "answer": 0,
+  "explanation": "قُتل الخليفة عثمان بن عفان في المدينة المنورة سنة 35 ه على يد الثائرين. وكان مقتله بداية الفتنة الكبرى.",
+  "changes": "Added 4th option. Hijri abbreviation هـ written as ه (no kashida).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0952",
+  "verdict": "fixed",
+  "question": "من الذي قتل الخليفة علي بن أبي طالب؟",
+  "options": [
+   "البرك بن عبد الله التميمي",
+   "عبد الرحمن بن ملجم",
+   "عمرو بن بكر التميمي",
+   "زياد بن أبيه"
+  ],
+  "answer": 1,
+  "explanation": "طعن الخارجي عبد الرحمن بن ملجم عليًا رضي الله عنه في مسجد الكوفة سنة 40 وكان الخوارج قد خططوا لقتل علي ومعاوية وعمرو بن العاص معًا.",
+  "changes": "Clarified wording (قاد محاولة → قتل); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0953",
+  "verdict": "fixed",
+  "question": "ما هي نتيجة محاولة قتل معاوية بن أبي سفيان وعمرو بن العاص؟",
+  "options": [
+   "تم قتلهما بنجاح",
+   "فشلت المحاولة وقُتل المهاجمان",
+   "نجحت المحاولة في قتل معاوية",
+   "نجحت المحاولة في قتل عمرو بن العاص"
+  ],
+  "answer": 1,
+  "explanation": "نجا معاوية بعد إصابته، ونجا عمرو بن العاص لأنه لم يخرج للصلاة فقُتل خارجة بن حذافة بدلًا منه. وقُتل المهاجمان بعد ذلك.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0954",
+  "verdict": "fixed",
+  "question": "في أي عام تنازل الحسن بن علي لمعاوية فسُمّي «عام الجماعة»؟",
+  "options": [
+   "40 ه",
+   "41 ه",
+   "35 ه",
+   "50 ه"
+  ],
+  "answer": 1,
+  "explanation": "تنازل الحسن بن علي عن الخلافة لمعاوية سنة 41 ه فاجتمعت عليه الأمة. ولذلك سُمّي ذلك العام عام الجماعة.",
+  "changes": "Syrians had already proclaimed Muawiya caliph in 40 AH, so the original was ambiguous; rewrote to the 41 AH unification (عام الجماعة); added 4th option. Hijri abbreviation هـ written as ه (no kashida).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0955",
+  "verdict": "fixed",
+  "question": "متى توقفت الفتوحات الإسلامية خلال عهد علي بن أبي طالب؟",
+  "options": [
+   "بعد فتنة مقتل عثمان بن عفان",
+   "بعد معركة صفين",
+   "بعد تنازل الحسن عن الخلافة",
+   "بعد معركة اليرموك"
+  ],
+  "answer": 0,
+  "explanation": "توقفت الفتوحات في عهد علي بسبب انشغال المسلمين بالفتنة التي أعقبت مقتل عثمان. واستُؤنفت في عهد معاوية بعد عام الجماعة.",
+  "changes": "Added 4th option. Medium: phrasing of options partially overlapping (Siffin was part of the fitna).",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0956",
+  "verdict": "fixed",
+  "question": "على ماذا ركزت الفتوحات في عهد معاوية بن أبي سفيان؟",
+  "options": [
+   "فتح المغرب والأندلس",
+   "الحرب ضد البيزنطيين وفتوحات المشرق",
+   "غزو أوروبا الوسطى",
+   "فتح الصين"
+  ],
+  "answer": 1,
+  "explanation": "ركز معاوية على قتال البيزنطيين برًا وبحرًا وعلى الفتوحات في المشرق. أما الأندلس فلم تُفتح إلا سنة 92 ه في عهد الوليد بن عبد الملك.",
+  "changes": "Added 4th option. Medium: North Africa campaigns also occurred under Muawiya.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0957",
+  "verdict": "fixed",
+  "question": "ما هي المنطقة التي استعادها المسلمون في عهد معاوية بعد أن خسروها خلال الفتنة؟",
+  "options": [
+   "الأناضول",
+   "أرمينية",
+   "صقلية",
+   "اليمن"
+  ],
+  "answer": 1,
+  "explanation": "خرجت أرمينية عن طاعة المسلمين أثناء الفتنة ثم أعادها معاوية إلى سيطرتهم. ومثلها سجستان وخراسان في المشرق.",
+  "changes": "Sijistan was also lost and recovered under Muawiya (arguably correct); replaced with Sicily and added Yemen. Medium.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0958",
+  "verdict": "fixed",
+  "question": "ما هي الغزوات التي شنها المسلمون في عهد معاوية ضد البيزنطيين؟",
+  "options": [
+   "الصوائف والشواتي",
+   "الفتوحات الشمالية والغربية",
+   "معركة القسطنطينية",
+   "غزوات بدر وأحد"
+  ],
+  "answer": 0,
+  "explanation": "نظم معاوية غزوات دورية ضد البيزنطيين تسمى الصوائف في الصيف والشواتي في الشتاء. وكانت تهدف إلى إنهاك الروم وحماية الثغور.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0959",
+  "verdict": "fixed",
+  "question": "ما هي نتائج الحملة الأولى التي أرسلها معاوية بن أبي سفيان لفتح القسطنطينية سنة 49 ه؟",
+  "options": [
+   "لم تنجح في فتحها، وتوفي خلالها أبو أيوب الأنصاري",
+   "تم الاستيلاء على جزيرتي أرواد ورودس",
+   "نجحت الحملة وتم فتح القسطنطينية",
+   "انتهت بأسر قائدها يزيد بن معاوية"
+  ],
+  "answer": 0,
+  "explanation": "لم تتمكن الحملة الأولى بقيادة يزيد بن معاوية من فتح القسطنطينية. وتوفي فيها الصحابي أبو أيوب الأنصاري ودُفن قرب أسوارها.",
+  "changes": "Abu Ayyub died of illness, not killed; corrected option text; added 4th option. Medium: campaign year varies (49-50 AH). Hijri abbreviation هـ written as ه (no kashida).",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0960",
+  "verdict": "fixed",
+  "question": "ما هو سبب تسمية الحملة الثانية لفتح القسطنطينية بحرب السنين السبع؟",
+  "options": [
+   "لأن المسلمين أقاموا في جزيرتي أرواد ورودس سبع سنوات وحاصروا القسطنطينية خلال الصيف",
+   "لأن المسلمين حاصروا المدينة لمدة سبع سنوات متواصلة",
+   "لأن الحرب استمرت سبع سنوات بسبب الشتاء القاسي",
+   "لأن الهدنة مع البيزنطيين دامت سبع سنوات"
+  ],
+  "answer": 0,
+  "explanation": "اتخذ المسلمون في الحملة الثانية قواعد بحرية قريبة يشتون فيها، ويحاصرون القسطنطينية كل صيف طوال سبع سنوات. وانتهت الحملة بالانسحاب دون فتح المدينة.",
+  "changes": "Added 4th option. Medium: bases are given as Arwad/Rhodes in Arabic accounts but Cyzicus in Byzantine ones.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0961",
+  "verdict": "fixed",
+  "question": "ما هو العام الذي سحب فيه معاوية بن أبي سفيان الأسطول وأعادَه إلى قواعده دون فتح القسطنطينية؟",
+  "options": [
+   "50 ه",
+   "60 ه",
+   "55 ه",
+   "65 ه"
+  ],
+  "answer": 1,
+  "explanation": "تذكر المصادر العربية أن الأسطول سُحب سنة 60 ه في آخر عهد معاوية دون فتح القسطنطينية. وقد ألحقت النار الإغريقية خسائر كبيرة بالسفن الإسلامية.",
+  "changes": "Added 4th option. Medium: Byzantine sources date the end of the siege to 678 CE (c. 58-59 AH). Hijri abbreviation هـ written as ه (no kashida).",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0962",
+  "verdict": "fixed",
+  "question": "من هو القائد الذي قاد الحملات في المغرب في عهد معاوية وبنى مدينة القيروان؟",
+  "options": [
+   "أبو المهاجر دينار",
+   "سنان بن سلمة الهذلي",
+   "عقبة بن نافع",
+   "موسى بن نصير"
+  ],
+  "answer": 2,
+  "explanation": "بنى عقبة بن نافع مدينة القيروان سنة 50 ه في عهد معاوية. وجعلها قاعدة للجيوش الإسلامية في إفريقية.",
+  "changes": "Spelling سلمة; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0963",
+  "verdict": "fixed",
+  "question": "ما هي أهمية مدينة القيروان التي بناها عقبة بن نافع في المغرب؟",
+  "options": [
+   "كانت عاصمة الخلافة الأموية",
+   "كانت مركزًا استراتيجيًا تنطلق منه القوات الإسلامية للغزوات بعد توسع الدولة",
+   "كانت مركزًا لنشر الإسلام في بلاد الأندلس",
+   "كانت ميناءً بحريًا لصناعة السفن"
+  ],
+  "answer": 1,
+  "explanation": "بُنيت القيروان لتكون قاعدة عسكرية ثابتة تنطلق منها الجيوش لاستكمال فتح المغرب. واختير موقعها بعيدًا عن الساحل لتأمينها من هجمات الأسطول البيزنطي.",
+  "changes": "Option 0 (capital in the Maghreb) was arguably also true; changed to \"capital of the Umayyad caliphate\"; added 4th option; tanween fixes.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0964",
+  "verdict": "fixed",
+  "question": "ما هو الإنجاز العسكري الذي حققه المسلمون في المغرب الأوسط في عهد معاوية بن أبي سفيان؟",
+  "options": [
+   "فتح بلاد السودان والسيطرة على نهر النيجر",
+   "فتح أغلب المغرب الأوسط ووصول جيوش المسلمين إلى تلمسان",
+   "فتح بلاد الأندلس والسيطرة على قرطبة",
+   "فتح جزيرة صقلية"
+  ],
+  "answer": 1,
+  "explanation": "توغل أبو المهاجر دينار في المغرب الأوسط حتى بلغ تلمسان في عهد معاوية. وقد استمال في تلك الفترة الزعيم البربري كسيلة إلى الإسلام.",
+  "changes": "Grammar in options; added 4th option. Medium.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0965",
+  "verdict": "fixed",
+  "question": "ما هي المناطق التي فُتحت في جبهة الشرق خلال عهد معاوية بن أبي سفيان؟",
+  "options": [
+   "سجستان وما وراء النهر والسند وجبال الغور",
+   "بلاد الشام وفلسطين",
+   "الأناضول والبلقان",
+   "مصر وبرقة"
+  ],
+  "answer": 0,
+  "explanation": "امتدت الفتوحات الشرقية في عهد معاوية إلى سجستان وما وراء النهر وأطراف السند. وعبر عبيد الله بن زياد نهر جيحون إلى بخارى سنة 54 ه.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0966",
+  "verdict": "fixed",
+  "question": "من هو القائد الذي عينه معاوية بن أبي سفيان على ثغر الهند؟",
+  "options": [
+   "عقبة بن نافع",
+   "سنان بن سلمة الهذلي",
+   "أبو المهاجر دينار",
+   "موسى بن نصير"
+  ],
+  "answer": 1,
+  "explanation": "وُلّي سنان بن سلمة الهذلي ثغر الهند في عهد معاوية وقاد غزوات في مكران والسند. وهو من التابعين ولد في حياة النبي صلى الله عليه وسلم.",
+  "changes": "Spelling سلمة; added 4th option. Medium.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0967",
+  "verdict": "fixed",
+  "question": "ما الديوان الذي أنشأه معاوية بن أبي سفيان لختم الرسائل الرسمية ومنع تزويرها؟",
+  "options": [
+   "ديوان الشرطة",
+   "ديوان الخاتم",
+   "ديوان الخلافة",
+   "ديوان الجند"
+  ],
+  "answer": 1,
+  "explanation": "أنشأ معاوية ديوان الخاتم لختم الكتب الصادرة عن الخليفة حفظًا لها من التزوير. كما نظّم البريد لنقل الأخبار بسرعة بين الولايات.",
+  "changes": "Original said diwan al-khatam was for organizing the post, which is wrong (that was the barid); rewrote question to its real function; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0968",
+  "verdict": "fixed",
+  "question": "من الوالي الذي عيّنه معاوية على البصرة سنة 45 ه واشتهر بشدته على الخوارج؟",
+  "options": [
+   "زياد بن أبيه",
+   "الحجاج بن يوسف",
+   "المغيرة بن شعبة",
+   "قتيبة بن مسلم"
+  ],
+  "answer": 0,
+  "explanation": "ولّى معاوية زياد بن أبيه البصرة سنة 45 ه فأخذ الخوارج بالشدة وضبط الأمن. ثم جمع له ولاية الكوفة بعد وفاة المغيرة بن شعبة.",
+  "changes": "Original claim that Muawiya ended the Kharijite revolt in 45 AH is not established (revolts continued); rewrote to Ziyad's appointment to Basra in 45 AH. Medium. Hijri abbreviation هـ written as ه (no kashida).",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0969",
+  "verdict": "fixed",
+  "question": "من الذي أخذ البيعة ليزيد بن معاوية بعد وفاة والده؟",
+  "options": [
+   "عبد الله بن عباس",
+   "الضحاك بن قيس",
+   "سليمان بن صرد الخزاعي",
+   "زياد بن أبيه"
+  ],
+  "answer": 1,
+  "explanation": "كان الضحاك بن قيس الفهري في دمشق عند وفاة معاوية فصلى عليه وأخذ البيعة ليزيد. وكان يزيد غائبًا عن دمشق حينها.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0970",
+  "verdict": "fixed",
+  "question": "في أي سنة أصبحت الخلافة ليزيد بن معاوية؟",
+  "options": [
+   "62 ه",
+   "60 ه",
+   "63 ه",
+   "64 ه"
+  ],
+  "answer": 1,
+  "explanation": "تولى يزيد بن معاوية الخلافة سنة 60 ه بعد وفاة أبيه. وتوفي سنة 64 ه.",
+  "changes": "Added 4th option. Hijri abbreviation هـ written as ه (no kashida).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0971",
+  "verdict": "fixed",
+  "question": "من القائد الذي أعاد يزيد تعيينه لقيادة جيوش المغرب؟",
+  "options": [
+   "أبو المهاجر دينار",
+   "عقبة بن نافع",
+   "كسيلة بن كمرم",
+   "حسان بن النعمان"
+  ],
+  "answer": 1,
+  "explanation": "أعاد يزيد عقبة بن نافع إلى ولاية إفريقية بعد أن عزله معاوية. فقاد عقبة حملته الكبرى حتى بلغ المحيط الأطلسي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0972",
+  "verdict": "fixed",
+  "question": "ماذا قال عقبة بن نافع عندما بلغ ساحل المحيط الأطلسي؟",
+  "options": [
+   "اللهم اشهد أني قد بلغت المجهود، ولولا هذا البحر لمضيت في البلاد أقاتل من كفر بك حتى لا يُعبد أحد دونك",
+   "الله أكبر فتحنا بلادًا عظيمةً للإسلام",
+   "لقد وصلنا إلى نهاية العالم المعروف",
+   "هنا تنتهي الأرض فلنعد إلى القيروان"
+  ],
+  "answer": 0,
+  "explanation": "قال عقبة هذه الكلمات حين أدخل فرسه في مياه المحيط الأطلسي. وتدل على عزمه على مواصلة الفتح لولا البحر.",
+  "changes": "Fixed quote (المجهود not المجهول); he said it at the Atlantic shore; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0973",
+  "verdict": "fixed",
+  "question": "من هو الأمير البربري الذي تحالف مع الروم ضد عقبة بن نافع؟",
+  "options": [
+   "أبو المهاجر دينار",
+   "عبد الله بن الزبير",
+   "كسيلة بن كمرم",
+   "يوسف بن تاشفين"
+  ],
+  "answer": 2,
+  "explanation": "تحالف الزعيم البربري كسيلة مع الروم ونصب لعقبة كمينًا في تهودة. وقُتل كسيلة لاحقًا على يد زهير بن قيس البلوي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0974",
+  "verdict": "fixed",
+  "question": "في أي عام قُتل عقبة بن نافع؟",
+  "options": [
+   "62 ه",
+   "63 ه",
+   "60 ه",
+   "70 ه"
+  ],
+  "answer": 1,
+  "explanation": "قُتل عقبة بن نافع في معركة تهودة سنة 63 ه على أشهر الأقوال. ودُفن في الموضع الذي يُعرف اليوم بسيدي عقبة في الجزائر.",
+  "changes": "Added 4th option. Medium: some sources give 64 AH. Hijri abbreviation هـ written as ه (no kashida).",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0975",
+  "verdict": "fixed",
+  "question": "كيف قُتل عقبة بن نافع؟",
+  "options": [
+   "في معركة مع أهل المدينة",
+   "في كمين نصبه له الروم بالتعاون مع كسيلة",
+   "أثناء الفتوحات في خراسان",
+   "غرقًا في المحيط الأطلسي"
+  ],
+  "answer": 1,
+  "explanation": "قُتل عقبة في كمين نصبه له كسيلة وحلفاؤه من الروم في تهودة أثناء عودته بقلة من جنده. واستشهد معه أبو المهاجر دينار وعدد من أصحابه.",
+  "changes": "Question asked \"where\" but options describe \"how\"; reworded; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0976",
+  "verdict": "fixed",
+  "question": "ماذا حدث بعد مقتل عقبة بن نافع؟",
+  "options": [
+   "تمكّن كسيلة من الاستيلاء على مدينة القيروان",
+   "نجح المسلمون في السيطرة على إفريقية",
+   "استمر عقبة في الفتوحات حتى المحيط الأطلسي",
+   "عقد المسلمون صلحًا دائمًا مع الروم"
+  ],
+  "answer": 0,
+  "explanation": "دخل كسيلة القيروان بعد مقتل عقبة وانسحب المسلمون منها. ثم استعادها زهير بن قيس البلوي في عهد عبد الملك.",
+  "changes": "استعادة→الاستيلاء (Kusaila had not held it before); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0977",
+  "verdict": "fixed",
+  "question": "إلى أي إقليم انسحب المسلمون بعد هزيمتهم في إفريقية؟",
+  "options": [
+   "إلى جزيرة رودس",
+   "إلى إقليم برقة",
+   "إلى الأناضول",
+   "إلى الأندلس"
+  ],
+  "answer": 1,
+  "explanation": "انسحب المسلمون بقيادة زهير بن قيس إلى برقة بعد مقتل عقبة وسقوط القيروان. وظلوا فيها حتى أرسلهم عبد الملك لاستعادة إفريقية.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0978",
+  "verdict": "fixed",
+  "question": "كم عدد الرجال الذين بايعوا مسلم بن عقيل بن أبي طالب في الكوفة؟",
+  "options": [
+   "1000",
+   "12000",
+   "5000",
+   "30000"
+  ],
+  "answer": 1,
+  "explanation": "تذكر روايات المؤرخين أن نحو اثني عشر ألفًا بايعوا مسلم بن عقيل في الكوفة، وفي روايات أخرى ثمانية عشر ألفًا. لكن معظمهم تخلوا عنه بعد قدوم عبيد الله بن زياد.",
+  "changes": "Added 4th option. Medium: reports vary (12,000 or 18,000).",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0979",
+  "verdict": "fixed",
+  "question": "من الذي عيّنه يزيد بن معاوية واليًا على الكوفة بعد عزل النعمان بن بشير؟",
+  "options": [
+   "مسلم بن عقبة",
+   "سليمان بن صرد الخزاعي",
+   "عبيد الله بن زياد",
+   "الحجاج بن يوسف"
+  ],
+  "answer": 2,
+  "explanation": "عزل يزيد النعمان بن بشير لتساهله وولّى عبيد الله بن زياد الكوفة مع البصرة. فقبض عبيد الله على مسلم بن عقيل وقتله.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0980",
+  "verdict": "fixed",
+  "question": "متى وقعت معركة كربلاء؟",
+  "options": [
+   "10 محرم سنة 61 ه",
+   "12 رجب سنة 60 ه",
+   "20 صفر سنة 63 ه",
+   "1 رمضان سنة 64 ه"
+  ],
+  "answer": 0,
+  "explanation": "وقعت معركة كربلاء يوم عاشوراء العاشر من محرم سنة 61 وفيها استُشهد الحسين بن علي رضي الله عنهما.",
+  "changes": "Added 4th option. Hijri abbreviation هـ written as ه (no kashida).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0981",
+  "verdict": "fixed",
+  "question": "ما هي نتيجة معركة كربلاء؟",
+  "options": [
+   "استسلم الحسين وأصبح أسير حرب",
+   "قُتل الحسين بن علي ومعظم من كان معه من الرجال",
+   "انتصرت جيوش المسلمين بقيادة الحسين",
+   "انسحب الحسين إلى مكة دون قتال"
+  ],
+  "answer": 1,
+  "explanation": "استُشهد الحسين وأغلب رجال أهل بيته وأصحابه في كربلاء. ونجا ابنه علي زين العابدين الذي كان مريضًا مع النساء والأطفال.",
+  "changes": "Corrected \"all who were with him\" (Ali Zayn al-Abidin and women survived); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0982",
+  "verdict": "fixed",
+  "question": "أي هذه الأحداث من أبرز أحداث «الفتنة الثانية»؟",
+  "options": [
+   "معركة الجمل",
+   "حروب الردة",
+   "مقتل الحسين بن علي في كربلاء",
+   "معركة القادسية"
+  ],
+  "answer": 2,
+  "explanation": "تُطلق الفتنة الثانية على الصراع الذي أعقب تولي يزيد، ومن أبرز أحداثها مقتل الحسين وخروج ابن الزبير. أما معركة الجمل فكانت من أحداث الفتنة الأولى.",
+  "changes": "The Second Fitna is a period, not one event; rewrote; replaced \"bay'a of Yazid\" (arguably its start) with Battle of the Camel and added Qadisiyyah.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0983",
+  "verdict": "fixed",
+  "question": "من الذي بايعه أهل الحجاز ومصر بعد مقتل الحسين؟",
+  "options": [
+   "سليمان بن صرد الخزاعي",
+   "عبد الله بن الزبير",
+   "عبد الله بن عباس",
+   "الحجاج بن يوسف"
+  ],
+  "answer": 1,
+  "explanation": "بايع أهل الحجاز عبد الله بن الزبير، ثم بايعه أهل مصر والعراق بعد وفاة يزيد. واستمرت خلافته حتى مقتله سنة 73 ه.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0984",
+  "verdict": "fixed",
+  "question": "من هو القائد الذي أرسله يزيد لمحاصرة المدينة بعد أن رفض أهلها مبايعته؟",
+  "options": [
+   "عبيد الله بن زياد",
+   "مسلم بن عقبة",
+   "الضحاك بن قيس",
+   "الحجاج بن يوسف"
+  ],
+  "answer": 1,
+  "explanation": "أرسل يزيد مسلم بن عقبة المري على رأس جيش إلى المدينة سنة 63 وتوفي مسلم في الطريق إلى مكة بعد موقعة الحرة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0985",
+  "verdict": "fixed",
+  "question": "ماذا حدث في موقعة الحرة؟",
+  "options": [
+   "هزم جيش يزيد أهل المدينة وقتل كثيرًا منهم",
+   "استسلم أهل المدينة وتمت مبايعة يزيد دون قتال",
+   "انتصر أهل المدينة على جيش يزيد",
+   "انسحب جيش يزيد قبل القتال"
+  ],
+  "answer": 0,
+  "explanation": "انتصر جيش يزيد بقيادة مسلم بن عقبة على أهل المدينة في موقعة الحرة سنة 63 وقُتل فيها عدد كبير من أبناء الصحابة تختلف الروايات في تقديره.",
+  "changes": "Casualty figure 300 not established (reports vary widely); changed to \"many\"; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0986",
+  "verdict": "fixed",
+  "question": "ماذا فعل جيش يزيد عند وصوله إلى مكة؟",
+  "options": [
+   "تفاوض مع ابن الزبير وأعطاه الأمان",
+   "انسحب فورًا دون أي قتال",
+   "حاصر مكة ورماها بالمنجنيقات",
+   "دخل مكة وبايعه أهلها"
+  ],
+  "answer": 2,
+  "explanation": "حاصر جيش يزيد بقيادة الحصين بن نمير مكة سنة 64 ه ورماها بالمنجنيق. واحترقت الكعبة خلال هذا الحصار.",
+  "changes": "Added 4th option; minor wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0987",
+  "verdict": "fixed",
+  "question": "ما الذي أوقف حصار جيش يزيد لمكة؟",
+  "options": [
+   "مقتل مسلم بن عقبة",
+   "مبايعة أهل مكة ليزيد",
+   "وفاة يزيد بن معاوية",
+   "وصول جيش من العراق"
+  ],
+  "answer": 2,
+  "explanation": "رُفع الحصار عن مكة عندما وصل خبر وفاة يزيد سنة 64 فعاد الحصين بن نمير بجيشه إلى الشام.",
+  "changes": "Added 4th option. Note: Muslim ibn Uqba died (not killed) before the siege.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0988",
+  "verdict": "fixed",
+  "question": "لماذا تنازل معاوية بن يزيد عن الخلافة بعد أن تولاها؟",
+  "options": [
+   "لأنه هُزم أمام ابن الزبير",
+   "لأنه قال إنه لا يمكنه حمل عبئها",
+   "لأنه خسر دعم أهل الشام",
+   "لأنه أراد التفرغ للتجارة"
+  ],
+  "answer": 1,
+  "explanation": "تذكر الروايات أن معاوية بن يزيد خطب الناس معلنًا ضعفه عن تحمل أعباء الخلافة. وتوفي بعد أشهر قليلة من توليه.",
+  "changes": "He was caliph, not heir; option \"did not want to rule\" was arguably also correct, replaced; added 4th option. Medium: reports vary.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0989",
+  "verdict": "fixed",
+  "question": "من الذي تولى الخلافة بعد تنازل معاوية بن يزيد؟",
+  "options": [
+   "الضحاك بن قيس الفهري",
+   "مروان بن الحكم",
+   "ابن الزبير",
+   "خالد بن يزيد"
+  ],
+  "answer": 1,
+  "explanation": "بويع مروان بن الحكم بالخلافة في مؤتمر الجابية سنة 64 وبه انتقلت الخلافة من الفرع السفياني إلى الفرع المرواني.",
+  "changes": "Added 4th option. Note: Ibn al-Zubayr was also claimant but the Umayyad succession went to Marwan.",
+  "confidence": "medium",
+  "sources": []
+ }
+]

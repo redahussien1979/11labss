@@ -1,0 +1,2394 @@
+[
+ {
+  "id": "ar-history-0990",
+  "verdict": "fixed",
+  "question": "في أي معركة قُتل الضحاك بن قيس الفهري؟",
+  "options": [
+   "معركة الحرة",
+   "معركة مرج راهط",
+   "معركة عين الوردة",
+   "معركة صفين"
+  ],
+  "answer": 1,
+  "explanation": "قُتل الضحاك بن قيس الفهري في معركة مرج راهط سنة 64ه وهو يقاتل في صف عبد الله بن الزبير. وقد انتصر فيها مروان بن الحكم فثبّت حكم الفرع المرواني من بني أمية في الشام.",
+  "changes": "Rephrased question (was 'what led to his death' with non-parallel options); options made all battles; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0991",
+  "verdict": "fixed",
+  "question": "من قائد التوابين الذين واجهوا جيش عبيد الله بن زياد في معركة عين الوردة سنة 65ه؟",
+  "options": [
+   "سليمان بن صرد الخزاعي",
+   "المختار الثقفي",
+   "مصعب بن الزبير",
+   "الضحاك بن قيس الفهري"
+  ],
+  "answer": 0,
+  "explanation": "قاد الصحابي سليمان بن صرد الخزاعي حركة التوابين الذين خرجوا من الكوفة طلبًا للثأر للحسين بن علي. وقد هُزم التوابون في عين الوردة أمام جيش الشام الأكبر عددًا وقُتل سليمان في المعركة.",
+  "changes": "Original asked army size of Ubayd Allah (60,000 marked) but sources commonly give about 20,000; figures disputed, so rewrote to the undisputed leader of the Tawwabun; 4 options.",
+  "confidence": "high",
+  "sources": [
+   "https://islamonline.net/22347"
+  ]
+ },
+ {
+  "id": "ar-history-0992",
+  "verdict": "fixed",
+  "question": "في أي شهر من سنة 65ه توفي مروان بن الحكم؟",
+  "options": [
+   "رمضان",
+   "رجب",
+   "شوال",
+   "محرم"
+  ],
+  "answer": 0,
+  "explanation": "توفي مروان بن الحكم في دمشق في شهر رمضان سنة 65ه بعد خلافة قصيرة دامت أقل من عام. وقد خلفه ابنه عبد الملك بن مروان الذي يُعد المؤسس الثاني للدولة الأموية.",
+  "changes": "Rephrased question and shortened options; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0993",
+  "verdict": "fixed",
+  "question": "من كان يحكم الحجاز ويُبايَع بالخلافة حين تولى عبد الملك بن مروان الحكم سنة 65ه؟",
+  "options": [
+   "عبد الله بن الزبير",
+   "الحسين بن علي",
+   "معاوية بن يزيد",
+   "المختار الثقفي"
+  ],
+  "answer": 0,
+  "explanation": "كان عبد الله بن الزبير قد بويع بالخلافة في مكة بعد وفاة يزيد بن معاوية وسيطر على الحجاز والعراق وأجزاء أخرى. وقد ظل الصراع بينه وبين عبد الملك قائمًا حتى مقتله في مكة سنة 73ه.",
+  "changes": "Original ('into how many states were Muslim lands divided', answer five) is an unverifiable/ambiguous count; rewrote to a verifiable fact about the same period; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0994",
+  "verdict": "fixed",
+  "question": "في أي معركة استعاد عبد الملك بن مروان العراق من مصعب بن الزبير؟",
+  "options": [
+   "معركة مرج راهط",
+   "معركة دير الجاثليق",
+   "معركة اليرموك",
+   "معركة عين الوردة"
+  ],
+  "answer": 1,
+  "explanation": "هزم عبد الملك بن مروان مصعب بن الزبير وقتله في معركة دير الجاثليق قرب مسكن سنة 72ه. وبذلك عاد العراق إلى الحكم الأموي وانحصر نفوذ ابن الزبير في الحجاز.",
+  "changes": "Added full name; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0995",
+  "verdict": "fixed",
+  "question": "في أي سنة انتهى حصار الحجاج بن يوسف الثقفي لمكة بمقتل عبد الله بن الزبير؟",
+  "options": [
+   "سنة 71ه",
+   "سنة 73ه",
+   "سنة 75ه",
+   "سنة 69ه"
+  ],
+  "answer": 1,
+  "explanation": "بدأ الحجاج حصار مكة في أواخر سنة 72ه وانتهى الحصار بمقتل عبد الله بن الزبير في جمادى الآخرة سنة 73ه. وقد رُميت الكعبة بالمنجنيق خلال هذا الحصار.",
+  "changes": "Siege began late 72 AH and ended 73 AH, so 'when did he besiege' was ambiguous; rephrased to the end of the siege; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0996",
+  "verdict": "fixed",
+  "question": "أي حركة ظلت تثير الاضطرابات في العراق وفارس بعد سقوط دولة ابن الزبير سنة 73ه؟",
+  "options": [
+   "القرامطة",
+   "الخوارج",
+   "الحشاشون",
+   "الزنج"
+  ],
+  "answer": 1,
+  "explanation": "واصل الخوارج ولا سيما الأزارقة وأتباع شبيب بن يزيد ثوراتهم على الدولة الأموية بعد سقوط ابن الزبير. وقد تصدى لهم المهلب بن أبي صفرة والحجاج بن يوسف في عهد عبد الملك.",
+  "changes": "Original options vague/overlapping ('internal divisions' arguably also true); rewrote with clearly wrong distractors (later movements).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0997",
+  "verdict": "fixed",
+  "question": "من القائد الذي اشتهر بقتال الأزارقة من الخوارج في عهد عبد الملك بن مروان؟",
+  "options": [
+   "موسى بن نصير",
+   "المهلب بن أبي صفرة الأزدي",
+   "عبد الرحمن بن ملجم",
+   "طارق بن زياد"
+  ],
+  "answer": 1,
+  "explanation": "قاد المهلب بن أبي صفرة الحرب على الأزارقة سنوات طويلة حتى كسر شوكتهم نحو سنة 78ه. وقد كافأه الحجاج بتوليته خراسان بعد ذلك.",
+  "changes": "Al-Hajjaj also fought Kharijites, making the original ambiguous; specified Azariqa and replaced the Hajjaj option; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-0998",
+  "verdict": "fixed",
+  "question": "إلى أي فرقة انتمى شبيب بن يزيد الشيباني الذي ثار في العراق في عهد عبد الملك بن مروان؟",
+  "options": [
+   "الخوارج",
+   "المعتزلة",
+   "الشيعة الكيسانية",
+   "المرجئة"
+  ],
+  "answer": 0,
+  "explanation": "كان شبيب بن يزيد الشيباني من زعماء الخوارج في الجزيرة والعراق، وقد هزم عدة جيوش أرسلها الحجاج. وكان قد خرج أولًا مع صالح بن مسرح ثم تولى قيادة أصحابه بعد مقتله.",
+  "changes": "Original number of people who pledged allegiance (120) could not be verified; rewrote to a verifiable fact about Shabib; 4 options.",
+  "confidence": "high",
+  "sources": [
+   "https://ar.wikisource.org/wiki/%D8%B4%D8%A8%D9%8A%D8%A8_%D8%A8%D9%86_%D9%8A%D8%B2%D9%8A%D8%AF"
+  ]
+ },
+ {
+  "id": "ar-history-0999",
+  "verdict": "fixed",
+  "question": "ما اسم زوجة شبيب بن يزيد التي اشتهرت بشجاعتها في قتال الحجاج؟",
+  "options": [
+   "غزالة",
+   "الخنساء",
+   "خولة بنت الأزور",
+   "هند بنت عتبة"
+  ],
+  "answer": 0,
+  "explanation": "كانت غزالة زوجة شبيب بن يزيد مشهورة بالشجاعة حتى عيّر شاعر الحجاج بها في بيت مشهور. ويُروى أنها دخلت مسجد الكوفة حين اقتحمها شبيب.",
+  "changes": "Original numbers (83 battles, 1 win) unverifiable; rewrote to a well-documented fact about Shabib; 4 options.",
+  "confidence": "high",
+  "sources": [
+   "https://ar.wikisource.org/wiki/%D8%B4%D8%A8%D9%8A%D8%A8_%D8%A8%D9%86_%D9%8A%D8%B2%D9%8A%D8%AF"
+  ]
+ },
+ {
+  "id": "ar-history-1000",
+  "verdict": "fixed",
+  "question": "كيف توفي شبيب بن يزيد الشيباني؟",
+  "options": [
+   "قُتل في معركة ضد الحجاج",
+   "غرق في نهر بسبب ثقل دروعه",
+   "قتله أحد أتباعه",
+   "مات بالطاعون"
+  ],
+  "answer": 1,
+  "explanation": "تعثر فرس شبيب على جسر فوق نهر دجيل فسقط في الماء وغرق بسبب ثقل دروعه. وكان ذلك بعد مطاردة جيش سفيان بن الأبرد له.",
+  "changes": "Added 4th option; minor wording.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shabib_ibn_Yazid_al-Shaybani"
+  ]
+ },
+ {
+  "id": "ar-history-1001",
+  "verdict": "fixed",
+  "question": "في أي سنة غرق شبيب بن يزيد الشيباني؟",
+  "options": [
+   "سنة 72ه",
+   "سنة 73ه",
+   "سنة 77ه",
+   "سنة 79ه"
+  ],
+  "answer": 2,
+  "explanation": "ذكر الذهبي وغيره أن شبيبًا غرق في نهر دجيل سنة 77ه وعمره نحو إحدى وخمسين سنة. وبموته انتهت أخطر ثورات الخوارج على الحجاج في العراق.",
+  "changes": "Marked answer 73 AH was wrong; sources give 77 AH (697 CE). Replaced option 76 with 77 and set as answer; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://ar.wikisource.org/wiki/%D8%B4%D8%A8%D9%8A%D8%A8_%D8%A8%D9%86_%D9%8A%D8%B2%D9%8A%D8%AF",
+   "https://en.wikipedia.org/wiki/Shabib_ibn_Yazid_al-Shaybani"
+  ]
+ },
+ {
+  "id": "ar-history-1002",
+  "verdict": "fixed",
+  "question": "من زعيم الأزارقة الذي قاتله المهلب بن أبي صفرة طويلًا في عهد عبد الملك بن مروان؟",
+  "options": [
+   "قطري بن الفجاءة",
+   "عبد الرحمن بن الأشعث",
+   "المختار الثقفي",
+   "مصعب بن الزبير"
+  ],
+  "answer": 0,
+  "explanation": "كان قطري بن الفجاءة زعيم الأزارقة وقد خاض حروبًا طويلة ضد المهلب بن أبي صفرة في فارس وكرمان. وقُتل قطري نحو سنة 78ه أو 79ه فضعفت الأزارقة بعده.",
+  "changes": "Original claim (Kharijites had no power until Umar II's reign) is inaccurate/vague; rewrote to a verifiable fact about the Kharijites of that era; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1003",
+  "verdict": "fixed",
+  "question": "من تولى قيادة جبهة المغرب بعد مقتل عقبة بن نافع؟",
+  "options": [
+   "عبد الملك بن مروان",
+   "زهير بن قيس البلوي",
+   "حسان بن النعمان",
+   "موسى بن نصير"
+  ],
+  "answer": 1,
+  "explanation": "تولى زهير بن قيس البلوي قيادة المسلمين في إفريقية بعد مقتل عقبة بن نافع في تهودة سنة 63ه. وقد عاد لاحقًا فهزم كسيلة واستعاد القيروان.",
+  "changes": "Full name for Abd al-Malik; 'death' -> 'killing'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1004",
+  "verdict": "fixed",
+  "question": "متى قاد زهير بن قيس البلوي جيشه نحو المغرب لاستعادة القيروان؟",
+  "options": [
+   "عام 69ه",
+   "عام 71ه",
+   "عام 73ه",
+   "عام 75ه"
+  ],
+  "answer": 0,
+  "explanation": "سار زهير بن قيس البلوي سنة 69ه فهزم كسيلة في معركة ممس واستعاد القيروان. وكان كسيلة قد استولى على القيروان بعد مقتل عقبة بن نافع.",
+  "changes": "Added 4th option. Some sources give 67 AH for the campaign (most say 69 AH); 67 is not among the options, so the answer is unambiguous, but the date is from the Arabic chronicles' majority view.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1005",
+  "verdict": "fixed",
+  "question": "ما الذي حدث لزهير بن قيس البلوي بعد استعادة القيروان وقتل قائد البربر كسيلة؟",
+  "options": [
+   "قُتل في هجوم بيزنطي قرب برقة",
+   "توجه إلى صقلية",
+   "عاد إلى الشام",
+   "تُوفي بالطاعون في القيروان"
+  ],
+  "answer": 0,
+  "explanation": "قفل زهير بن قيس عائدًا نحو المشرق فاصطدم بقوة بيزنطية نزلت في برقة فقُتل هو وكثير من أصحابه. وبعد مقتله ولّى عبد الملك بن مروان حسان بن النعمان قيادة جبهة المغرب.",
+  "changes": "Clarified option (killed by a Byzantine force near Barqa); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1006",
+  "verdict": "fixed",
+  "question": "من الذي ولّاه عبد الملك بن مروان قيادة جبهة المغرب بعد مقتل زهير بن قيس البلوي؟",
+  "options": [
+   "عقبة بن نافع",
+   "حسان بن النعمان",
+   "عثمان بن الوليد",
+   "موسى بن نصير"
+  ],
+  "answer": 1,
+  "explanation": "ولّى عبد الملك بن مروان حسان بن النعمان الغساني قيادة إفريقية بعد أن فرغ من حرب ابن الزبير. وقد فتح حسان قرطاجة وهزم الكاهنة وثبّت الحكم الإسلامي في المغرب.",
+  "changes": "Rephrased confusing question ('after Ibn al-Zubayr's killing'); replaced option 'Abd al-Malik' with Uqba ibn Nafi; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1007",
+  "verdict": "fixed",
+  "question": "ما المدينة التي دمّرها حسان بن النعمان بعد قتاله مع الروم والبربر؟",
+  "options": [
+   "مدينة تونس",
+   "مدينة قرطاجة",
+   "مدينة القيروان",
+   "مدينة طرابلس"
+  ],
+  "answer": 1,
+  "explanation": "فتح حسان بن النعمان قرطاجة معقل البيزنطيين في إفريقية ثم دمّرها بعد استعادتهم لها حتى لا تكون قاعدة لهم. وقد أنشأ قربها مدينة تونس وجعل فيها دارًا لصناعة السفن.",
+  "changes": "Spelling 'قرطاجية' -> 'قرطاجة'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1008",
+  "verdict": "fixed",
+  "question": "في أي معركة هزم الأمويون جيش الإمبراطور البيزنطي جستنيان الثاني عام 692م؟",
+  "options": [
+   "معركة القيروان",
+   "معركة سبياستوبولس",
+   "معركة ممس",
+   "معركة اليرموك"
+  ],
+  "answer": 1,
+  "explanation": "انتصر الأمويون على جيش جستنيان الثاني في معركة سبياستوبولس عام 692م بعد انشقاق كثير من الجنود السلاف عن البيزنطيين. وكان قائد الأمويين فيها محمد بن مروان أخو الخليفة عبد الملك.",
+  "changes": "Attribution of Sebastopolis to Uthman ibn al-Walid is doubtful (modern sources name Muhammad ibn Marwan); rewrote to the battle's undisputed details; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Sebastopolis"
+  ]
+ },
+ {
+  "id": "ar-history-1009",
+  "verdict": "fixed",
+  "question": "ما نتيجة معركة سبياستوبولس بين الأمويين والبيزنطيين عام 692م؟",
+  "options": [
+   "هزيمة الأمويين",
+   "انتصار الأمويين على البيزنطيين",
+   "انتهت بالتعادل وعقد هدنة",
+   "انسحاب الطرفين دون قتال"
+  ],
+  "answer": 1,
+  "explanation": "انتهت معركة سبياستوبولس بانتصار الأمويين بعد أن انضم آلاف الجنود السلاف من جيش جستنيان الثاني إليهم. وأسهم هذا النصر في توسيع النفوذ الأموي في أرمينية.",
+  "changes": "Removed doubtful attribution to Uthman ibn al-Walid; rephrased options; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Sebastopolis"
+  ]
+ },
+ {
+  "id": "ar-history-1010",
+  "verdict": "fixed",
+  "question": "لماذا عقد عبد الملك بن مروان صلحًا مع البيزنطيين في بداية حكمه مقابل مال يدفعه لهم؟",
+  "options": [
+   "لانشغاله بالصراع مع ابن الزبير ومعارضيه في الداخل",
+   "للتفرغ لفتح الأندلس",
+   "للتفرغ لفتح السند",
+   "للتحالف معهم ضد الفرس الساسانيين"
+  ],
+  "answer": 0,
+  "explanation": "اضطر عبد الملك إلى مهادنة البيزنطيين ودفع مال لهم لأنه كان منشغلًا بحرب ابن الزبير وثورات الداخل. وبعد مقتل ابن الزبير سنة 73ه استأنف الحرب معهم وانتصر في سبياستوبولس.",
+  "changes": "Original marked answer was wrong: Abd al-Malik made peace with Byzantium during the civil war, not after 73 AH (he resumed war then). Rewrote question and options around the correct fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1011",
+  "verdict": "fixed",
+  "question": "أي مدينة في بلاد ما وراء النهر غزاها المسلمون في عهد عبد الملك بن مروان؟",
+  "options": [
+   "بخارى",
+   "القيروان",
+   "طليطلة",
+   "الملتان"
+  ],
+  "answer": 0,
+  "explanation": "غزا أمية بن عبد الله بن خالد والي خراسان بخارى في عهد عبد الملك لكن حملته لم تحقق فتحًا ثابتًا. وقد تم فتحها نهائيًا على يد قتيبة بن مسلم في عهد الوليد بن عبد الملك.",
+  "changes": "Original had non-Transoxiana distractors mixing battle names; rewrote options as cities clearly outside Transoxiana; rephrased; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1012",
+  "verdict": "fixed",
+  "question": "ما لقب ملك زابلستان (جنوب أفغانستان حاليًا) الذي غزاه المسلمون مرارًا في العصر الأموي؟",
+  "options": [
+   "رتبيل",
+   "كسيلة",
+   "داهر",
+   "يوليان"
+  ],
+  "answer": 0,
+  "explanation": "رتبيل لقب حكام زابلستان المجاورة لسجستان، وقد خاض الأمويون ضدهم حملات متكررة. ومن أشهرها حملة عبد الرحمن بن الأشعث بجيش الطواويس.",
+  "changes": "Factual error: Rutbil ruled Zabulistan (south of Hindu Kush), not Transoxiana; corrected the question; replaced invalid distractor (a Muslim governor) with kings; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1013",
+  "verdict": "fixed",
+  "question": "من الأمير الأموي الذي غزا بلاد رتبيل سنة 79ه فهلك كثير من جيشه؟",
+  "options": [
+   "عبيد الله بن أبي بكرة",
+   "حسان بن النعمان",
+   "قتيبة بن مسلم",
+   "محمد بن القاسم"
+  ],
+  "answer": 0,
+  "explanation": "توغل عبيد الله بن أبي بكرة والي سجستان في بلاد رتبيل سنة 79ه فحوصر جيشه وهلك منه خلق كثير. وتوفي عبيد الله بعد ذلك في بست ولم يُقتل بيد رتبيل.",
+  "changes": "Original premise (he was killed by Rutbil) is inaccurate: he died at Bust after the disastrous campaign; rewrote; 4 options.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ubayd_Allah_ibn_Abi_Bakra",
+   "https://islamweb.net/ar/library/content/126/727/ثم-دخلت-سنة-تسع-وسبعين"
+  ]
+ },
+ {
+  "id": "ar-history-1014",
+  "verdict": "fixed",
+  "question": "من قائد جيش الطواويس الذي أرسله الحجاج بن يوسف لمواجهة رتبيل؟",
+  "options": [
+   "عبد الرحمن بن الأشعث",
+   "عثمان بن الوليد",
+   "زهير بن قيس البلوي",
+   "قتيبة بن مسلم"
+  ],
+  "answer": 0,
+  "explanation": "جهّز الحجاج سنة 80ه جيشًا ضخمًا حسن العدة سُمّي جيش الطواويس وجعل عليه عبد الرحمن بن الأشعث. وقد توغل ابن الأشعث في بلاد رتبيل ثم انقلب على الحجاج.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1015",
+  "verdict": "fixed",
+  "question": "ما الذي حدث بعد أن فتح عبد الرحمن بن الأشعث أراضي من بلاد رتبيل؟",
+  "options": [
+   "أكمل الفتوحات حتى الهند",
+   "حرّض جيشه على الحجاج وخلعه",
+   "توجه إلى الشام",
+   "عُيّن واليًا على المغرب"
+  ],
+  "answer": 1,
+  "explanation": "غضب ابن الأشعث من إلحاح الحجاج عليه بالتوغل فخلعه وخلع عبد الملك وسار بجيشه نحو العراق. وقد هُزم في النهاية في معركة دير الجماجم سنة 83ه.",
+  "changes": "Minor wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1016",
+  "verdict": "fixed",
+  "question": "ما المعركة التي دارت قرب الكوفة سنة 83ه بين الحجاج وعبد الرحمن بن الأشعث؟",
+  "options": [
+   "معركة سبياستوبولس",
+   "معركة دير الجماجم",
+   "معركة القيروان",
+   "معركة مرج راهط"
+  ],
+  "answer": 1,
+  "explanation": "دارت معركة دير الجماجم قرب الكوفة وانتهت بانتصار الحجاج على جيش ابن الأشعث. وقد شارك في صف ابن الأشعث عدد كبير من القراء والعلماء.",
+  "changes": "Added the combatants for clarity; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1017",
+  "verdict": "fixed",
+  "question": "ما الدور الذي قام به الحجاج بن يوسف الثقفي في عهد عبد الملك بن مروان؟",
+  "options": [
+   "إخماد ثورات الخوارج وتهدئة الأوضاع في العراق",
+   "قيادة فتح الأندلس",
+   "إنشاء المسجد الأقصى",
+   "قيادة الأسطول في البحر المتوسط"
+  ],
+  "answer": 0,
+  "explanation": "ولّى عبد الملك الحجاج العراق سنة 75ه فأخمد ثورات الخوارج وثورة ابن الأشعث وفرض الاستقرار بشدة. وقد بنى مدينة واسط لتكون مقرًا لجنده بين الكوفة والبصرة.",
+  "changes": "Replaced arguable distractor (conquest of Transoxiana, organized by Hajjaj under al-Walid) with clearly wrong one; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1018",
+  "verdict": "fixed",
+  "question": "ما المعلم الذي بناه عبد الملك بن مروان في القدس؟",
+  "options": [
+   "سور القدس الحالي",
+   "قبة الصخرة",
+   "المسجد النبوي",
+   "قلعة صلاح الدين"
+  ],
+  "answer": 1,
+  "explanation": "أمر عبد الملك بن مروان ببناء قبة الصخرة واكتمل بناؤها نحو سنة 72ه (691م). وتُعد من أقدم المباني الإسلامية القائمة حتى اليوم.",
+  "changes": "'Building al-Aqsa Mosque' was arguably also correct (Umayyad rebuilding is attributed to Abd al-Malik/al-Walid); replaced distractors with clearly wrong ones; rephrased; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1019",
+  "verdict": "fixed",
+  "question": "متى توفي عبد الملك بن مروان؟",
+  "options": [
+   "86ه",
+   "80ه",
+   "73ه",
+   "90ه"
+  ],
+  "answer": 0,
+  "explanation": "توفي عبد الملك بن مروان في دمشق سنة 86ه (705م) بعد حكم دام نحو عشرين عامًا. وقد خلفه ابنه الوليد بن عبد الملك.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1020",
+  "verdict": "fixed",
+  "question": "من تولى الحكم بعد وفاة عبد الملك بن مروان؟",
+  "options": [
+   "حسان بن النعمان",
+   "عبد الرحمن بن الأشعث",
+   "الوليد بن عبد الملك",
+   "هشام بن عبد الملك"
+  ],
+  "answer": 2,
+  "explanation": "تولى الوليد بن عبد الملك الخلافة سنة 86ه بعهد من أبيه. وشهد عهده فتوحات كبرى في الأندلس والسند وبلاد ما وراء النهر.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1021",
+  "verdict": "fixed",
+  "question": "من عُيّن واليًا على المغرب بعد عزل حسان بن النعمان؟",
+  "options": [
+   "طارق بن زياد",
+   "موسى بن نصير",
+   "عطاء بن رافع",
+   "عقبة بن نافع"
+  ],
+  "answer": 1,
+  "explanation": "عُيّن موسى بن نصير واليًا على إفريقية والمغرب بعد عزل حسان بن النعمان. وفي عهده تم فتح المغرب الأقصى ثم الأندلس.",
+  "changes": "Removed unnecessary diacritics; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1022",
+  "verdict": "fixed",
+  "question": "من القائد الذي فتح طنجة وولّى عليها مولاه طارق بن زياد؟",
+  "options": [
+   "موسى بن نصير",
+   "قتيبة بن مسلم",
+   "محمد بن القاسم",
+   "المهلب بن أبي صفرة"
+  ],
+  "answer": 0,
+  "explanation": "فتح موسى بن نصير طنجة في أثناء حملاته على المغرب الأقصى وجعل عليها مولاه طارق بن زياد. ومنها انطلق طارق بعد ذلك لفتح الأندلس سنة 92ه.",
+  "changes": "Original asked the year (90 AH marked); sources disagree (85–90 AH); rewrote to the undisputed fact; 4 options.",
+  "confidence": "high",
+  "sources": [
+   "https://www.albayan.ae/culture/2000-08-18-1.1038572"
+  ]
+ },
+ {
+  "id": "ar-history-1023",
+  "verdict": "fixed",
+  "question": "من قائد الحامية التي وُضعت في طنجة بعد فتحها؟",
+  "options": [
+   "موسى بن نصير",
+   "عبد الله بن موسى بن نصير",
+   "طارق بن زياد",
+   "طريف بن مالك"
+  ],
+  "answer": 2,
+  "explanation": "جعل موسى بن نصير طارق بن زياد قائدًا لحامية طنجة وواليًا عليها. وقد اتخذها طارق قاعدة لعبوره إلى الأندلس.",
+  "changes": "Clarified son's name; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1024",
+  "verdict": "fixed",
+  "question": "من حاكم سبتة الذي شجع موسى بن نصير على فتح الأندلس؟",
+  "options": [
+   "لذريق",
+   "يوليان",
+   "شارل مارتل",
+   "ألفونسو الأول"
+  ],
+  "answer": 1,
+  "explanation": "كان يوليان حاكم سبتة على خلاف مع لذريق ملك القوط فشجع موسى بن نصير على فتح الأندلس. وقد قدّم للمسلمين سفنًا ومعلومات عن البلاد.",
+  "changes": "Options 'ذريق' and 'رودريك' were the same person; replaced one; normalized spelling to 'لذريق'; rephrased 'prince' as 'governor of Ceuta'; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1025",
+  "verdict": "fixed",
+  "question": "في أي بلاد جرت معركة وادي لكة سنة 92ه؟",
+  "options": [
+   "المغرب الأقصى",
+   "سبتة",
+   "الأندلس",
+   "صقلية"
+  ],
+  "answer": 2,
+  "explanation": "جرت معركة وادي لكة في جنوب الأندلس بين جيش طارق بن زياد وجيش لذريق ملك القوط. وقد انتهت بانتصار المسلمين ومقتل لذريق أو اختفائه.",
+  "changes": "Al-Andalus is a region, not a city; rephrased question; options adjusted; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1026",
+  "verdict": "fixed",
+  "question": "كم كان عدد الجنود الذين عبر بهم طارق بن زياد إلى الأندلس بأمر موسى بن نصير؟",
+  "options": [
+   "5000",
+   "7000",
+   "10000",
+   "3000"
+  ],
+  "answer": 1,
+  "explanation": "عبر طارق بن زياد إلى الأندلس بسبعة آلاف مقاتل أغلبهم من البربر. ثم أمدّه موسى بن نصير بخمسة آلاف آخرين فصار جيشه اثني عشر ألفًا.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://www.aljazeera.net/blogs/2026/3/16/رمضان-وفتح-الأندلس-ثلاثة-أعوام-صنعت"
+  ]
+ },
+ {
+  "id": "ar-history-1027",
+  "verdict": "fixed",
+  "question": "ماذا فعل الوليد بن عبد الملك بموسى بن نصير وطارق بن زياد بعد فتوحاتهما في الأندلس؟",
+  "options": [
+   "استدعاهما إلى دمشق",
+   "أمرهما بغزو القسطنطينية",
+   "عيّنهما واليين على مصر",
+   "أمرهما بفتح السند"
+  ],
+  "answer": 0,
+  "explanation": "استدعى الوليد بن عبد الملك موسى بن نصير وطارق بن زياد إلى دمشق فتركا الأندلس سنة 95ه. ووصل موسى إلى دمشق في أواخر أيام الوليد أو بعد وفاته بقليل.",
+  "changes": "Original claim (al-Walid strongly opposed completing the conquest of al-Andalus) is not an established fact; rewrote to the documented recall of Musa and Tariq; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1028",
+  "verdict": "fixed",
+  "question": "أي مدينة بيزنطية غزاها مسلمة بن عبد الملك سنة 89ه وهزم جموع الروم عندها؟",
+  "options": [
+   "عمورية",
+   "القيروان",
+   "بيكند",
+   "الديبل"
+  ],
+  "answer": 0,
+  "explanation": "غزا مسلمة بن عبد الملك عمورية سنة 89ه فلقي جمعًا كبيرًا من الروم فهزمهم. وكان مسلمة أمير الغزو على جبهة الروم وقاد لاحقًا حصار القسطنطينية.",
+  "changes": "Name corrected (مسلم -> مسلمة); the pair 'Amorium and Heraclea' could not be confirmed as stated, so asked about Amorium only (documented for 89 AH); 4 options.",
+  "confidence": "high",
+  "sources": [
+   "https://hadithtransmitters.hawramani.com/%d9%85%d8%b3%d9%84%d9%85%d8%a9-%d8%a8%d9%86-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%85%d9%84%d9%83-%d8%a8%d9%86-%d9%85%d8%b1%d9%88%d8%a7%d9%86/"
+  ]
+ },
+ {
+  "id": "ar-history-1029",
+  "verdict": "fixed",
+  "question": "من القائد الذي غزا جزيرتي ميورقة ومنورقة نحو سنة 89ه بأمر من أبيه موسى بن نصير؟",
+  "options": [
+   "عبد الله بن موسى بن نصير",
+   "طارق بن زياد",
+   "طريف بن مالك",
+   "حسان بن النعمان"
+  ],
+  "answer": 0,
+  "explanation": "أرسل موسى بن نصير ابنه عبد الله في حملة بحرية إلى جزر البليار فغزا ميورقة ومنورقة. ولم يكن ذلك فتحًا مستقرًا إذ لم تُضم الجزر نهائيًا إلا في القرن الثالث الهجري.",
+  "changes": "Original paired Majorca with Sicily; sources say Majorca and Minorca (89 AH) by Abdullah ibn Musa; rewrote around that fact; 4 options.",
+  "confidence": "high",
+  "sources": [
+   "https://www.abjjad.com/book/quote/789003633485"
+  ]
+ },
+ {
+  "id": "ar-history-1030",
+  "verdict": "fixed",
+  "question": "من عيّنه الحجاج بن يوسف الثقفي قائدًا على جيوش خراسان سنة 86ه؟",
+  "options": [
+   "محمد بن القاسم",
+   "قتيبة بن مسلم",
+   "عبد الرحمن بن الأشعث",
+   "موسى بن نصير"
+  ],
+  "answer": 1,
+  "explanation": "ولّى الحجاج قتيبة بن مسلم الباهلي خراسان سنة 86ه خلفًا ليزيد بن المهلب. فقاد قتيبة منها فتوح بلاد ما وراء النهر حتى حدود الصين.",
+  "changes": "Added year to exclude Yazid ibn al-Muhallab (earlier governor appointed by Hajjaj); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1031",
+  "verdict": "fixed",
+  "question": "في أي سنة تولى قتيبة بن مسلم قيادة جيوش خراسان؟",
+  "options": [
+   "سنة 86ه",
+   "سنة 87ه",
+   "سنة 88ه",
+   "سنة 90ه"
+  ],
+  "answer": 0,
+  "explanation": "ولّى الحجاج قتيبة بن مسلم خراسان سنة 86ه (705م) وظل واليًا عليها حتى مقتله سنة 96ه. وبدأ حملاته الكبرى على بلاد ما وراء النهر بفتح بيكند سنة 87ه.",
+  "changes": "Marked answer (87 AH) was wrong; sources give 86 AH for his appointment; changed answer; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://areq.net/m/فتح_بيكند.html",
+   "https://gate.ahram.org.eg/News/5113531.aspx"
+  ]
+ },
+ {
+  "id": "ar-history-1032",
+  "verdict": "fixed",
+  "question": "ما أول مدينة كبرى في بلاد ما وراء النهر فتحها قتيبة بن مسلم سنة 87ه؟",
+  "options": [
+   "بخارى",
+   "بيكند",
+   "سمرقند",
+   "خوارزم"
+  ],
+  "answer": 1,
+  "explanation": "فتح قتيبة بن مسلم مدينة بيكند القريبة من بخارى سنة 87ه بعد قتال شديد مع أهلها ومن أنجدهم من الصغد والترك. وكانت بيكند تُعرف بمدينة التجار لثرائها.",
+  "changes": "Replaced Balkh (in Tukharistan, entered in 86 AH, ambiguous) with Samarkand; added year to question; 4 options.",
+  "confidence": "high",
+  "sources": [
+   "https://areq.net/m/فتح_بيكند.html"
+  ]
+ },
+ {
+  "id": "ar-history-1033",
+  "verdict": "fixed",
+  "question": "ما المدينة التي كانت مقرًا لقتيبة بن مسلم في أثناء ولايته على خراسان؟",
+  "options": [
+   "مرو",
+   "بغداد",
+   "الكوفة",
+   "دمشق"
+  ],
+  "answer": 0,
+  "explanation": "كانت مرو حاضرة خراسان ومقر ولاتها في العصر الأموي ومنها انطلق قتيبة في حملاته. أما بغداد فلم تُبنَ إلا في عهد أبي جعفر المنصور العباسي.",
+  "changes": "Original ('border length 4000 km') is unverifiable/meaningless; rewrote to a verifiable fact; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1034",
+  "verdict": "fixed",
+  "question": "من تولى فتح إقليم السند في الوقت نفسه الذي كان قتيبة بن مسلم يفتح فيه بلاد ما وراء النهر؟",
+  "options": [
+   "محمد بن القاسم",
+   "طارق بن زياد",
+   "الحجاج بن يوسف",
+   "موسى بن نصير"
+  ],
+  "answer": 0,
+  "explanation": "قاد محمد بن القاسم الثقفي فتح السند بتكليف من الحجاج بن يوسف في عهد الوليد بن عبد الملك. وفي الوقت نفسه كان قتيبة يفتح بلاد ما وراء النهر.",
+  "changes": "Clarified wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1035",
+  "verdict": "fixed",
+  "question": "في أي إقليم تقع مدينة الديبل التي فتحها محمد بن القاسم الثقفي؟",
+  "options": [
+   "السند",
+   "خراسان",
+   "الأندلس",
+   "المغرب"
+  ],
+  "answer": 0,
+  "explanation": "كانت الديبل ميناءً مهمًا على ساحل السند قرب كراتشي الحالية، وكانت أولى فتوحات محمد بن القاسم هناك. وقد بنى فيها مسجدًا وأسكن فيها المسلمين.",
+  "changes": "Original asked the year (93 AH marked) but sources differ (89–93 AH; Western sources 711/712); rewrote to an undisputed fact; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1036",
+  "verdict": "fixed",
+  "question": "ما اسم ملك السند الذي التقى به المسلمون في معركة على نهر مهران؟",
+  "options": [
+   "داهر",
+   "يوليان",
+   "لذريق",
+   "كسيلة"
+  ],
+  "answer": 0,
+  "explanation": "كان داهر ملك السند وقد قُتل في المعركة الحاسمة قرب نهر مهران (السند) أمام جيش محمد بن القاسم. وبمقتله تمكن المسلمون من التوغل في بلاد السند وفتح مدنها.",
+  "changes": "Normalized 'رودريك' to 'لذريق'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1037",
+  "verdict": "fixed",
+  "question": "أي المدن التالية فتحها محمد بن القاسم في حملته على السند؟",
+  "options": [
+   "الملتان",
+   "دلهي",
+   "سمرقند",
+   "كابل"
+  ],
+  "answer": 0,
+  "explanation": "كانت الملتان من أهم المدن التي فتحها محمد بن القاسم في آخر حملته بعد حصار طويل. أما سمرقند فقد فتحها قتيبة بن مسلم في بلاد ما وراء النهر.",
+  "changes": "Multan was not the city taken immediately after Daybul (Nirun etc. came first); rephrased; replaced 'Karachi' (near Daybul, ambiguous) with Delhi; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1038",
+  "verdict": "fixed",
+  "question": "كم كان عمر محمد بن القاسم عندما تولى قيادة الجيش لفتح السند؟",
+  "options": [
+   "17 سنة",
+   "25 سنة",
+   "30 سنة",
+   "35 سنة"
+  ],
+  "answer": 0,
+  "explanation": "تولى محمد بن القاسم الثقفي قيادة حملة السند وهو في نحو السابعة عشرة من عمره. وقد اشتهر بحسن سياسته مع أهل البلاد المفتوحة.",
+  "changes": "Distractors 15 and 19 were too close given uncertainty in sources (15–17); replaced with clearly wrong ages; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1039",
+  "verdict": "fixed",
+  "question": "ما اسم الجامع الذي بُني في عهد الوليد بن عبد الملك في مدينة دمشق؟",
+  "options": [
+   "المسجد النبوي",
+   "الجامع الأموي الكبير",
+   "مسجد قباء",
+   "جامع القرويين"
+  ],
+  "answer": 1,
+  "explanation": "بنى الوليد بن عبد الملك الجامع الأموي الكبير في دمشق على موضع كنيسة يوحنا المعمدان. ويُعد من أقدم المساجد الكبرى الباقية وأجملها.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1040",
+  "verdict": "fixed",
+  "question": "في أي سنة اكتمل بناء الجامع الأموي في دمشق؟",
+  "options": [
+   "سنة 690م",
+   "سنة 715م",
+   "سنة 750م",
+   "سنة 800م"
+  ],
+  "answer": 1,
+  "explanation": "بدأ الوليد بن عبد الملك بناء الجامع الأموي نحو سنة 705م واكتمل البناء سنة 715م. وقد حُوّل الموقع بأكمله إلى مسجد في بداية هذا البناء.",
+  "changes": "Original 'when was the whole site converted to a mosque' with answer 715 conflated conversion (c. 705/706) with completion (715); rephrased to completion; replaced close distractors; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1041",
+  "verdict": "fixed",
+  "question": "نحو كم سنة استغرق بناء الجامع الأموي الكبير في دمشق؟",
+  "options": [
+   "خمس سنوات",
+   "عشر سنوات",
+   "عشرين سنة",
+   "ثلاثين سنة"
+  ],
+  "answer": 1,
+  "explanation": "استمر بناء الجامع الأموي نحو عشر سنوات من سنة 705م تقريبًا حتى 715م. وقد شارك في بنائه آلاف الصناع والحرفيين.",
+  "changes": "Distractor 'eight years' too close to the ~9–10 year span; replaced; added 'نحو'; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1042",
+  "verdict": "fixed",
+  "question": "من الوالي الذي أشرف على توسعة المسجد النبوي بأمر من الوليد بن عبد الملك؟",
+  "options": [
+   "عمر بن عبد العزيز",
+   "الحجاج بن يوسف",
+   "خالد بن عبد الله القسري",
+   "موسى بن نصير"
+  ],
+  "answer": 0,
+  "explanation": "أمر الوليد بن عبد الملك واليه على المدينة عمر بن عبد العزيز بتوسعة المسجد النبوي فأُدخلت فيه حجرات أمهات المؤمنين. وتمت هذه التوسعة بين سنتي 88ه و91ه تقريبًا.",
+  "changes": "Original ('paving roads to Mecca') could not be verified precisely; rewrote to a well-documented public work of al-Walid; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1043",
+  "verdict": "fixed",
+  "question": "متى توفي الوليد بن عبد الملك؟",
+  "options": [
+   "سنة 713م",
+   "سنة 715م",
+   "سنة 717م",
+   "سنة 720م"
+  ],
+  "answer": 1,
+  "explanation": "توفي الوليد بن عبد الملك سنة 715م (96ه) بعد خلافة دامت نحو عشر سنوات. وقد خلفه أخوه سليمان بن عبد الملك.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1044",
+  "verdict": "fixed",
+  "question": "من تولى الخلافة بعد الوليد بن عبد الملك؟",
+  "options": [
+   "عمر بن عبد العزيز",
+   "سليمان بن عبد الملك",
+   "يزيد بن المهلب",
+   "هشام بن عبد الملك"
+  ],
+  "answer": 1,
+  "explanation": "تولى سليمان بن عبد الملك الخلافة بعد وفاة أخيه الوليد سنة 96ه. وقد عهد قبل وفاته بالخلافة إلى عمر بن عبد العزيز.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1045",
+  "verdict": "fixed",
+  "question": "أي الأقاليم فتحها يزيد بن المهلب سنة 98ه؟",
+  "options": [
+   "جرجان وطبرستان",
+   "خراسان",
+   "الأندلس",
+   "السند"
+  ],
+  "answer": 0,
+  "explanation": "قاد يزيد بن المهلب والي خراسان في عهد سليمان بن عبد الملك حملة سنة 98ه ففتح جرجان وصالح أهل طبرستان. وكانت هذه المناطق جنوب بحر قزوين.",
+  "changes": "Corrected option 'طبرستان وقهستان' to the commonly cited 'جرجان وطبرستان'; added 4th option. Tabaristan was only partly subdued (peace treaty), so 'conquered' is approximate.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1046",
+  "verdict": "fixed",
+  "question": "ما الحدث الأبرز الذي وقع في عهد سليمان بن عبد الملك سنة 98ه؟",
+  "options": [
+   "حصار القسطنطينية",
+   "فتح الأندلس",
+   "فتح السند",
+   "معركة بلاط الشهداء"
+  ],
+  "answer": 0,
+  "explanation": "في سنة 98ه أرسل سليمان بن عبد الملك جيشًا ضخمًا بقيادة أخيه مسلمة لحصار القسطنطينية برًا وبحرًا. واستمر الحصار نحو عام حتى أمر عمر بن عبد العزيز برفعه.",
+  "changes": "Factual error: al-Walid died in 96 AH; the caliph in 98 AH was Sulayman; corrected name; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1047",
+  "verdict": "fixed",
+  "question": "من القائد الذي أرسله سليمان بن عبد الملك لحصار القسطنطينية؟",
+  "options": [
+   "عبد الملك بن مروان",
+   "مسلمة بن عبد الملك",
+   "طارق بن زياد",
+   "قتيبة بن مسلم"
+  ],
+  "answer": 1,
+  "explanation": "قاد مسلمة بن عبد الملك الحصار الكبير للقسطنطينية بين سنتي 98ه و99ه (717–718م). وقد فشل الحصار بسبب شدة الشتاء والنار الإغريقية وتحصينات المدينة.",
+  "changes": "Factual error: the siege was under Sulayman, not al-Walid; rewrote; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1048",
+  "verdict": "fixed",
+  "question": "متى توفي سليمان بن عبد الملك أثناء حصار القسطنطينية؟",
+  "options": [
+   "سنة 98ه",
+   "سنة 99ه",
+   "سنة 100ه",
+   "سنة 96ه"
+  ],
+  "answer": 1,
+  "explanation": "توفي سليمان بن عبد الملك في مرج دابق سنة 99ه بينما كان جيشه يحاصر القسطنطينية. وقد خلفه عمر بن عبد العزيز الذي أمر برفع الحصار.",
+  "changes": "Factual error: it was Sulayman (not al-Walid, d. 96 AH) who died during the siege; corrected; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1049",
+  "verdict": "fixed",
+  "question": "من الخليفة الأموي الذي أمر ببناء الجامع الأموي في دمشق؟",
+  "options": [
+   "معاوية بن أبي سفيان",
+   "الوليد بن عبد الملك",
+   "عمر بن عبد العزيز",
+   "هشام بن عبد الملك"
+  ],
+  "answer": 1,
+  "explanation": "أمر الوليد بن عبد الملك ببناء الجامع الأموي في دمشق في بداية خلافته وأنفق عليه أموالًا طائلة. وقد استغرق بناؤه نحو عشر سنوات.",
+  "changes": "Original was ambiguous (al-Walid also expanded the Prophet's Mosque early in his reign); rewrote; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1050",
+  "verdict": "fixed",
+  "question": "في أي سنة هجرية تولى يزيد بن عبد الملك الخلافة بعد عمر بن عبد العزيز؟",
+  "options": [
+   "سنة 99ه",
+   "سنة 101ه",
+   "سنة 105ه",
+   "سنة 96ه"
+  ],
+  "answer": 1,
+  "explanation": "تولى يزيد بن عبد الملك الخلافة في رجب سنة 101ه بعد وفاة عمر بن عبد العزيز. وكان من أبرز أحداث عهده ثورة يزيد بن المهلب في العراق.",
+  "changes": "Original mixed two questions (events + age 29) and the age is disputed; rewrote to a single verifiable fact; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1051",
+  "verdict": "fixed",
+  "question": "ما الإقليم الذي كانت سمرقند أكبر مدنه وثار أهله على الأمويين في عهد يزيد بن عبد الملك؟",
+  "options": [
+   "الصغد",
+   "خوارزم",
+   "السند",
+   "أذربيجان"
+  ],
+  "answer": 0,
+  "explanation": "الصغد إقليم في بلاد ما وراء النهر بين نهري جيحون وسيحون وأشهر مدنه سمرقند. وقد ثار الصغديون على الحكم الأموي نحو سنة 102ه (720–721م) بدعم من الترك.",
+  "changes": "Original 'Battle of Tulusha' and its outcome could not be verified; rewrote to a verifiable fact about Sogdia in Yazid II's reign; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1052",
+  "verdict": "fixed",
+  "question": "ما مصير يزيد بن المهلب بعد ثورته على الخليفة يزيد بن عبد الملك؟",
+  "options": [
+   "انتصر وتولى الخلافة",
+   "هُزم وقُتل",
+   "فرّ إلى بلاد الهند",
+   "عفا عنه الخليفة"
+  ],
+  "answer": 1,
+  "explanation": "هُزم يزيد بن المهلب أمام جيش مسلمة بن عبد الملك وقُتل في معركة العقر قرب الكوفة سنة 102ه. وقد تتبع الأمويون بعدها آل المهلب فقتلوا كثيرًا منهم.",
+  "changes": "Shortened long two-part question; simplified options; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1053",
+  "verdict": "fixed",
+  "question": "من الحاكم الذي حكم في دمشق من عام 661 إلى عام 680م؟",
+  "options": [
+   "عبد الملك بن مروان",
+   "معاوية بن أبي سفيان",
+   "يزيد بن معاوية",
+   "مروان بن الحكم"
+  ],
+  "answer": 1,
+  "explanation": "حكم معاوية بن أبي سفيان الدولة الإسلامية من دمشق من عام 661م حتى وفاته عام 680م. وهو مؤسس الدولة الأموية وأول خلفائها.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1054",
+  "verdict": "fixed",
+  "question": "ما الفترة الزمنية التي حكم فيها يزيد بن معاوية؟",
+  "options": [
+   "680 – 683",
+   "683 – 684",
+   "684 – 685",
+   "661 – 680"
+  ],
+  "answer": 0,
+  "explanation": "تولى يزيد بن معاوية الخلافة بعد وفاة أبيه عام 680م وتوفي عام 683م. ووقعت في عهده معركة كربلاء ووقعة الحرة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1055",
+  "verdict": "fixed",
+  "question": "من تولى الحكم بعد معاوية بن يزيد؟",
+  "options": [
+   "مروان بن الحكم",
+   "عبد الملك بن مروان",
+   "الوليد بن عبد الملك",
+   "يزيد بن معاوية"
+  ],
+  "answer": 0,
+  "explanation": "تنازل معاوية بن يزيد عن الحكم بعد أشهر قليلة وتوفي، فبويع مروان بن الحكم في مؤتمر الجابية سنة 64ه. وبذلك انتقلت الخلافة الأموية من الفرع السفياني إلى الفرع المرواني.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1056",
+  "verdict": "fixed",
+  "question": "ما الفترة التي حكم فيها عبد الملك بن مروان؟",
+  "options": [
+   "685 – 705",
+   "705 – 715",
+   "720 – 724",
+   "661 – 680"
+  ],
+  "answer": 0,
+  "explanation": "حكم عبد الملك بن مروان من عام 685م حتى وفاته عام 705م. ومن أبرز إنجازاته تعريب الدواوين وسك الدينار الإسلامي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1057",
+  "verdict": "fixed",
+  "question": "من الحاكم الذي حكم من عام 705 إلى عام 715م في دمشق؟",
+  "options": [
+   "سليمان بن عبد الملك",
+   "الوليد بن عبد الملك",
+   "عبد الرحمن الداخل",
+   "هشام بن عبد الملك"
+  ],
+  "answer": 1,
+  "explanation": "حكم الوليد بن عبد الملك من عام 705م حتى وفاته عام 715م. وبلغت الدولة الأموية في عهده اتساعًا كبيرًا من الأندلس غربًا إلى السند شرقًا.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1058",
+  "verdict": "fixed",
+  "question": "ما فترة حكم سليمان بن عبد الملك؟",
+  "options": [
+   "715 – 717",
+   "717 – 720",
+   "720 – 724",
+   "705 – 715"
+  ],
+  "answer": 0,
+  "explanation": "حكم سليمان بن عبد الملك من عام 715م حتى وفاته في سبتمبر 717م أثناء حصار القسطنطينية. وقد خلفه عمر بن عبد العزيز بعهد منه.",
+  "changes": "Correct option '715 – 718' was wrong (Sulayman died in 717); corrected to 715 – 717 and replaced distractors; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1059",
+  "verdict": "fixed",
+  "question": "ما فترة حكم عمر بن عبد العزيز؟",
+  "options": [
+   "717 – 720",
+   "720 – 724",
+   "724 – 743",
+   "715 – 717"
+  ],
+  "answer": 0,
+  "explanation": "حكم عمر بن عبد العزيز من عام 717م حتى وفاته عام 720م. واشتهر بعدله وزهده حتى عُدّ خامس الخلفاء الراشدين عند كثيرين.",
+  "changes": "Rephrased 'when' to 'reign period'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1060",
+  "verdict": "fixed",
+  "question": "ما فترة حكم يزيد بن عبد الملك؟",
+  "options": [
+   "720 – 724",
+   "724 – 743",
+   "743 – 744",
+   "705 – 715"
+  ],
+  "answer": 0,
+  "explanation": "حكم يزيد بن عبد الملك من عام 720م حتى وفاته عام 724م. وقد خلفه أخوه هشام بن عبد الملك.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1061",
+  "verdict": "fixed",
+  "question": "من الحاكم الذي حكم من عام 724 إلى عام 743م؟",
+  "options": [
+   "هشام بن عبد الملك",
+   "الوليد بن يزيد",
+   "يزيد بن الوليد",
+   "مروان بن محمد"
+  ],
+  "answer": 0,
+  "explanation": "حكم هشام بن عبد الملك من عام 724م حتى وفاته عام 743م في واحدة من أطول فترات الحكم الأموي. ووقعت في عهده معركة بلاط الشهداء عام 732م.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1062",
+  "verdict": "ok",
+  "question": "في أي عام ميلادي تولّى الوليد بن يزيد الخلافة الأموية؟",
+  "options": [
+   "705م",
+   "743م",
+   "724م",
+   "750م"
+  ],
+  "answer": 1,
+  "explanation": "تولى الوليد بن يزيد الخلافة سنة 743م (125ه) بعد وفاة عمه هشام بن عبد الملك. وقد قُتل سنة 744م بعد ثورة قادها ابن عمه يزيد بن الوليد.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1063",
+  "verdict": "fixed",
+  "question": "من الذي خرج على الوليد بن يزيد وتولى الخلافة بعد مقتله سنة 744م؟",
+  "options": [
+   "يزيد بن الوليد",
+   "إبراهيم بن الوليد",
+   "مروان بن محمد",
+   "هشام بن عبد الملك"
+  ],
+  "answer": 0,
+  "explanation": "قاد يزيد بن الوليد بن عبد الملك الثورة على الوليد بن يزيد وتولى الخلافة بعد مقتله سنة 744م. وقد توفي بعد نحو ستة أشهر فخلفه أخوه إبراهيم بن الوليد.",
+  "changes": "Ambiguous: Ibrahim ibn al-Walid also ruled very briefly in 744; rephrased to uniquely identify Yazid III; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1064",
+  "verdict": "fixed",
+  "question": "ما الفترة التي حكم فيها مروان بن محمد؟",
+  "options": [
+   "744 – 750",
+   "750 – 756",
+   "756 – 788",
+   "724 – 743"
+  ],
+  "answer": 0,
+  "explanation": "حكم مروان بن محمد آخر خلفاء بني أمية في المشرق من عام 744م حتى عام 750م. وقد هُزم أمام العباسيين في معركة الزاب ثم قُتل في مصر.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1065",
+  "verdict": "ok",
+  "question": "من الحاكم الذي حكم الأندلس من قرطبة بين عامي 756 و788م؟",
+  "options": [
+   "عبد الرحمن الناصر",
+   "هشام الأول",
+   "عبد الرحمن الداخل",
+   "الحكم الأول"
+  ],
+  "answer": 2,
+  "explanation": "أسس عبد الرحمن الداخل الإمارة الأموية في الأندلس عام 756م وحكمها من قرطبة حتى وفاته عام 788م. وقد لقبه أبو جعفر المنصور بصقر قريش لنجاته من العباسيين وتأسيسه دولة جديدة.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1066",
+  "verdict": "fixed",
+  "question": "ما فترة حكم هشام بن عبد الرحمن الداخل؟",
+  "options": [
+   "788 – 796",
+   "796 – 822",
+   "822 – 852",
+   "756 – 788"
+  ],
+  "answer": 0,
+  "explanation": "حكم هشام الأول بن عبد الرحمن الداخل الأندلس من عام 788م حتى وفاته عام 796م. وفي عهده انتشر المذهب المالكي في الأندلس.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1067",
+  "verdict": "fixed",
+  "question": "ما فترة حكم الحكم بن هشام في الأندلس؟",
+  "options": [
+   "796 – 822",
+   "822 – 852",
+   "852 – 886",
+   "788 – 796"
+  ],
+  "answer": 0,
+  "explanation": "حكم الحكم الأول بن هشام الأندلس من عام 796م حتى وفاته عام 822م. وقد واجه في عهده ثورة الربض في قرطبة.",
+  "changes": "Rephrased awkward 'متى تولى الحكم الحكم'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1068",
+  "verdict": "fixed",
+  "question": "من الحاكم الذي حكم الأندلس من عام 852 إلى عام 886م؟",
+  "options": [
+   "محمد بن عبد الرحمن الأوسط",
+   "المنذر بن محمد",
+   "عبد الله بن محمد بن عبد الرحمن",
+   "عبد الرحمن الأوسط"
+  ],
+  "answer": 0,
+  "explanation": "حكم الأمير محمد الأول بن عبد الرحمن الأوسط الأندلس من عام 852م حتى وفاته عام 886م. وقد خلفه ابنه المنذر بن محمد.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1069",
+  "verdict": "fixed",
+  "question": "ما فترة حكم المنذر بن محمد في الأندلس؟",
+  "options": [
+   "886 – 888",
+   "888 – 912",
+   "912 – 929",
+   "852 – 886"
+  ],
+  "answer": 0,
+  "explanation": "حكم المنذر بن محمد الأندلس مدة قصيرة من عام 886م حتى وفاته عام 888م. وتوفي وهو يحاصر عمر بن حفصون في ببشتر.",
+  "changes": "Rephrased 'when'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1070",
+  "verdict": "fixed",
+  "question": "من الحاكم الذي حكم الأندلس من عام 888 إلى عام 912م؟",
+  "options": [
+   "عبد الله بن محمد بن عبد الرحمن",
+   "عبد الرحمن الناصر لدين الله",
+   "الحكم المستنصر بالله",
+   "المنذر بن محمد"
+  ],
+  "answer": 0,
+  "explanation": "حكم الأمير عبد الله بن محمد الأندلس من عام 888م حتى وفاته عام 912م في فترة كثرت فيها الثورات. وقد خلفه حفيده عبد الرحمن الناصر لدين الله.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1071",
+  "verdict": "fixed",
+  "question": "ما الفترة التي حكم فيها عبد الرحمن الناصر لدين الله الأندلس؟",
+  "options": [
+   "912 – 961",
+   "961 – 976",
+   "888 – 912",
+   "976 – 1009"
+  ],
+  "answer": 0,
+  "explanation": "حكم عبد الرحمن الناصر لدين الله الأندلس أميرًا من عام 912م ثم أعلن نفسه خليفة عام 929م وظل يحكم حتى وفاته عام 961م. وبلغت الأندلس في عهده أوج قوتها.",
+  "changes": "Original marked '912 – 929' (only his emirate) while '929 – 961' was also part of his reign; corrected to the full reign 912 – 961; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1072",
+  "verdict": "fixed",
+  "question": "ما فترة حكم الحكم المستنصر بالله؟",
+  "options": [
+   "961 – 976",
+   "976 – 1009",
+   "1009 – 1010",
+   "929 – 961"
+  ],
+  "answer": 0,
+  "explanation": "حكم الحكم الثاني المستنصر بالله الأندلس من عام 961م حتى وفاته عام 976م. واشتهر بحب العلم وجمع مكتبة ضخمة في قرطبة.",
+  "changes": "Rephrased; corrected '976 – 1008' to '976 – 1009' and '1008 – 1009' to '1009 – 1010' for accuracy; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1073",
+  "verdict": "fixed",
+  "question": "من الخليفة الذي حكم الأندلس من عام 976 إلى عام 1009م؟",
+  "options": [
+   "هشام المؤيد بالله",
+   "محمد المهدي بالله",
+   "سليمان المستعين بالله",
+   "عبد الرحمن الناصر لدين الله"
+  ],
+  "answer": 0,
+  "explanation": "تولى هشام الثاني المؤيد بالله الخلافة صغيرًا عام 976م وظل حكمه الأول حتى خلعه محمد المهدي عام 1009م. وكان الحكم الفعلي في عهده بيد الحاجب المنصور بن أبي عامر وأبنائه.",
+  "changes": "Hisham II's first reign ended in 1009, not 1008; corrected year; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muhammad_III_of_C%C3%B3rdoba"
+  ]
+ },
+ {
+  "id": "ar-history-1074",
+  "verdict": "fixed",
+  "question": "ما الفترة التي حكم فيها محمد المهدي بالله قرطبة؟",
+  "options": [
+   "1009 – 1010",
+   "961 – 976",
+   "1027 – 1031",
+   "1021 – 1022"
+  ],
+  "answer": 0,
+  "explanation": "استولى محمد المهدي بالله على الحكم بعد خلع هشام المؤيد عام 1009م ثم عاد إليه مرة ثانية قبل مقتله عام 1010م. وكان عهده بداية الفتنة التي أنهت الخلافة الأموية في الأندلس.",
+  "changes": "Marked '1008 – 1009' was wrong (he seized power Feb 1009 and was killed 1010); corrected; replaced distractors; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1075",
+  "verdict": "fixed",
+  "question": "في أي فترة حكم سليمان المستعين بالله قرطبة للمرة الأولى؟",
+  "options": [
+   "1009 – 1010",
+   "976 – 1009",
+   "1027 – 1031",
+   "961 – 976"
+  ],
+  "answer": 0,
+  "explanation": "دخل سليمان المستعين بالله قرطبة بمساعدة البربر عام 1009م وحكم حتى عام 1010م. ثم عاد إلى الحكم مرة ثانية بين عامي 1013 و1016م.",
+  "changes": "Ambiguous: distractor '1012 – 1017' roughly matched his second reign; specified first reign and replaced distractors; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1076",
+  "verdict": "fixed",
+  "question": "في أي فترة عاد هشام المؤيد بالله إلى حكم قرطبة؟",
+  "options": [
+   "1010 – 1013",
+   "1021 – 1022",
+   "1027 – 1031",
+   "961 – 976"
+  ],
+  "answer": 0,
+  "explanation": "أعيد هشام المؤيد بالله إلى الخلافة عام 1010م بعد مقتل محمد المهدي، وظل حتى دخل سليمان المستعين قرطبة عام 1013م. وقد اختفى أثره بعد ذلك ولم يُعرف مصيره على وجه اليقين.",
+  "changes": "Marked '1010 – 1012' was inaccurate (restored reign ended 1013); corrected; replaced distractors; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1077",
+  "verdict": "fixed",
+  "question": "من الخليفة الأموي الذي حكم قرطبة سبعة وأربعين يومًا فقط بين عامي 1023 و1024م؟",
+  "options": [
+   "عبد الرحمن المرتضى",
+   "عبد الرحمن بن هشام المستظهر بالله",
+   "محمد المستكفي",
+   "هشام بن محمد المعتد بالله"
+  ],
+  "answer": 1,
+  "explanation": "بويع عبد الرحمن الخامس المستظهر بالله في ديسمبر 1023م وقُتل بعد سبعة وأربعين يومًا. وقد خلفه محمد المستكفي الذي شارك في التآمر عليه.",
+  "changes": "Original '1021 – 1022 = Abd al-Rahman al-Murtada' was wrong (al-Murtada was proclaimed in 1018); rewrote to a verifiable reign (Abd al-Rahman V); added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muhammad_III_of_C%C3%B3rdoba",
+   "https://en.wikipedia.org/wiki/Abd_al-Rahman_IV"
+  ]
+ },
+ {
+  "id": "ar-history-1078",
+  "verdict": "fixed",
+  "question": "ما فترة حكم محمد المستكفي بالله في قرطبة؟",
+  "options": [
+   "1024 – 1025",
+   "1027 – 1031",
+   "1009 – 1010",
+   "961 – 976"
+  ],
+  "answer": 0,
+  "explanation": "حكم محمد الثالث المستكفي بالله قرطبة من يناير 1024م حتى فراره منها في مايو 1025م. ثم دخلها يحيى بن علي بن حمود فانتقل الحكم مؤقتًا إلى الحموديين.",
+  "changes": "Marked '1023 – 1024' was wrong; Muhammad III reigned Jan 1024 – May 1025; corrected and replaced distractors; 4 options.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muhammad_III_of_C%C3%B3rdoba"
+  ]
+ },
+ {
+  "id": "ar-history-1079",
+  "verdict": "fixed",
+  "question": "من الحاكم الذي حكم قرطبة من عام 1027 إلى عام 1031م؟",
+  "options": [
+   "هشام بن محمد المعتد بالله",
+   "عبد الرحمن بن هشام المستظهر بالله",
+   "محمد المستكفي",
+   "سليمان المستعين بالله"
+  ],
+  "answer": 0,
+  "explanation": "كان هشام الثالث المعتد بالله آخر خلفاء بني أمية في الأندلس وقد خلعه أهل قرطبة عام 1031م. وبخلعه أُلغيت الخلافة وبدأ عصر ملوك الطوائف.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1080",
+  "verdict": "fixed",
+  "question": "من الإمبراطور الروماني الذي بدأ بناء الحائط المعروف باسمه في شمال بريطانيا؟",
+  "options": [
+   "تراجان",
+   "هادريان",
+   "أنطونيوس بيوس",
+   "ماركوس أوريليوس"
+  ],
+  "answer": 1,
+  "explanation": "بدأ الإمبراطور هادريان بناء حائطه في شمال بريطانيا نحو عام 122م لحماية حدود الإمبراطورية. وقد بنى خليفته أنطونيوس بيوس حائطًا آخر إلى الشمال منه.",
+  "changes": "Removed the giveaway name from the question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1081",
+  "verdict": "fixed",
+  "question": "بأي لقب عُرف لويس الرابع عشر ملك فرنسا؟",
+  "options": [
+   "قلب الأسد",
+   "الملك الشمس",
+   "المحبوب",
+   "الأصلع"
+  ],
+  "answer": 1,
+  "explanation": "عُرف لويس الرابع عشر بلقب الملك الشمس لأنه اتخذ الشمس رمزًا لحكمه المطلق. وقد حكم فرنسا 72 عامًا وبنى قصر فرساي.",
+  "changes": "Original question (another 'Sun King' who is not Louis XIV) has no valid answer; marked Leopold I is incorrect. Rewrote to the correct underlying fact; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1082",
+  "verdict": "fixed",
+  "question": "من السلطان العثماني الذي قاد الحصار الأول لفيينا عام 1529م؟",
+  "options": [
+   "محمد الفاتح",
+   "سليمان القانوني",
+   "سليم الأول",
+   "بايزيد الثاني"
+  ],
+  "answer": 1,
+  "explanation": "قاد السلطان سليمان القانوني الحصار الأول لفيينا عام 1529م لكنه انسحب بسبب الشتاء وصعوبة الإمدادات. وكان الحصار الثاني عام 1683م في عهد محمد الرابع.",
+  "changes": "Added 4th option; minor wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1083",
+  "verdict": "fixed",
+  "question": "ما اسم المعركة التي انتصر فيها ويليام الفاتح على هارولد جودوينسون عام 1066م؟",
+  "options": [
+   "معركة ستامفورد بريدج",
+   "معركة هاستينغز",
+   "معركة فولفورد",
+   "معركة أجينكور"
+  ],
+  "answer": 1,
+  "explanation": "انتصر ويليام دوق نورماندي على الملك هارولد جودوينسون في معركة هاستينغز في 14 أكتوبر 1066م. وبهذا النصر بدأ الحكم النورماندي لإنجلترا.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1084",
+  "verdict": "fixed",
+  "question": "من الفيلسوف الذي كتب «الجمهورية» وكان تلميذًا لسقراط؟",
+  "options": [
+   "أرسطو",
+   "أفلاطون",
+   "زينوفون",
+   "فيثاغورس"
+  ],
+  "answer": 1,
+  "explanation": "ألّف أفلاطون تلميذ سقراط محاورة «الجمهورية» التي تناول فيها العدالة والدولة المثالية. وقد أسس أكاديميته في أثينا وتتلمذ عليه أرسطو.",
+  "changes": "Fixed escaped quotes to «»; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1085",
+  "verdict": "fixed",
+  "question": "في أي سنة اغتيل يوليوس قيصر؟",
+  "options": [
+   "46 ق.م",
+   "44 ق.م",
+   "42 ق.م",
+   "50 ق.م"
+  ],
+  "answer": 1,
+  "explanation": "اغتيل يوليوس قيصر في روما يوم 15 مارس سنة 44 قبل الميلاد على يد مجموعة من أعضاء مجلس الشيوخ. وكان من أبرز المتآمرين عليه بروتوس وكاسيوس.",
+  "changes": "Simplified wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1086",
+  "verdict": "fixed",
+  "question": "من آخر ملكة حكمت مصر من السلالة البطلمية قبل ضمها إلى روما عام 30 ق.م؟",
+  "options": [
+   "كليوباترا السابعة",
+   "نفرتيتي",
+   "برنيكي الرابعة",
+   "أرسينوي الرابعة"
+  ],
+  "answer": 0,
+  "explanation": "كانت كليوباترا السابعة آخر ملكات البطالمة وانتحرت عام 30 قبل الميلاد بعد هزيمتها مع مارك أنطونيو. وبعد وفاتها ضم أوكتافيوس مصر إلى روما.",
+  "changes": "Ambiguous: Caesarion (Ptolemy XV) is sometimes counted as the last ruler; changed 'king' to 'queen' and replaced Caesarion option; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1087",
+  "verdict": "fixed",
+  "question": "ما اسم المعاهدة التي أنهت الحرب الأمريكية الإسبانية عام 1898م؟",
+  "options": [
+   "معاهدة باريس 1898",
+   "معاهدة مدريد",
+   "معاهدة سانتياغو",
+   "معاهدة واشنطن"
+  ],
+  "answer": 0,
+  "explanation": "وُقّعت معاهدة باريس في ديسمبر 1898م فأنهت الحرب الأمريكية الإسبانية. وبموجبها تنازلت إسبانيا عن الفلبين وغوام وبورتوريكو للولايات المتحدة.",
+  "changes": "Removed 'full name'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1088",
+  "verdict": "fixed",
+  "question": "من الإمبراطور البيزنطي الذي استعاد القسطنطينية بعد الحكم اللاتيني؟",
+  "options": [
+   "يوحنا الثامن باليولوج",
+   "ميخائيل الثامن باليولوج",
+   "ثيودور الأول لاسكاريس",
+   "قسطنطين الحادي عشر"
+  ],
+  "answer": 1,
+  "explanation": "استعاد ميخائيل الثامن باليولوج القسطنطينية عام 1261م منهيًا الحكم اللاتيني الذي بدأ مع الحملة الصليبية الرابعة. وأسس بذلك أسرة باليولوج التي حكمت حتى سقوط المدينة عام 1453م.",
+  "changes": "Arabic name 'جون' -> 'يوحنا'; wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1089",
+  "verdict": "fixed",
+  "question": "أي حضارة بنت مدينة تشيتشن إيتزا؟",
+  "options": [
+   "الآزتك",
+   "المايا",
+   "الإنكا",
+   "الفراعنة"
+  ],
+  "answer": 1,
+  "explanation": "تشيتشن إيتزا مدينة أثرية بناها شعب المايا في شبه جزيرة يوكاتان بالمكسيك. ومن أشهر معالمها هرم كوكولكان المعروف بالقلعة.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1090",
+  "verdict": "fixed",
+  "question": "من مؤلف كتاب «الحوليات» عن تاريخ الإمبراطورية الرومانية؟",
+  "options": [
+   "سويتونيوس",
+   "تاسيتوس",
+   "بلوتارخ",
+   "يوليوس قيصر"
+  ],
+  "answer": 1,
+  "explanation": "كتب المؤرخ الروماني تاسيتوس «الحوليات» متناولًا تاريخ روما من وفاة أغسطس حتى عهد نيرون. ومن مؤلفاته الأخرى كتاب «التواريخ».",
+  "changes": "Clarified title, fixed quotes; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1091",
+  "verdict": "fixed",
+  "question": "ما الحدث التاريخي الذي بدأ به العصر الفيكتوري في بريطانيا؟",
+  "options": [
+   "اعتلاء الملكة فيكتوريا العرش",
+   "اكتشاف الذهب في أستراليا",
+   "بداية الثورة الصناعية",
+   "معركة واترلو"
+  ],
+  "answer": 0,
+  "explanation": "يبدأ العصر الفيكتوري باعتلاء الملكة فيكتوريا عرش بريطانيا عام 1837م وينتهي بوفاتها عام 1901م. أما تتويجها الرسمي فكان عام 1838م.",
+  "changes": "Option 'coronation' (1838) replaced with 'accession' (1837), which marks the era's start; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1092",
+  "verdict": "fixed",
+  "question": "من مؤسس الإمبراطورية الأخمينية في بلاد فارس؟",
+  "options": [
+   "كورش الكبير",
+   "داريوس الأول",
+   "قمبيز الثاني",
+   "خشايارشا الأول"
+  ],
+  "answer": 0,
+  "explanation": "أسس كورش الكبير الإمبراطورية الأخمينية في القرن السادس قبل الميلاد بعد انتصاره على الميديين. وقد فتح بابل عام 539 قبل الميلاد.",
+  "changes": "Spelling 'كمبيس' -> 'قمبيز'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1093",
+  "verdict": "fixed",
+  "question": "متى بدأت حرب الثلاثين عامًا في أوروبا؟",
+  "options": [
+   "1610",
+   "1618",
+   "1625",
+   "1648"
+  ],
+  "answer": 1,
+  "explanation": "بدأت حرب الثلاثين عامًا عام 1618م بحادثة رمي مبعوثين من نافذة قلعة براغ. وقد انتهت بصلح وستفاليا عام 1648م.",
+  "changes": "Name of war standardized; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1094",
+  "verdict": "fixed",
+  "question": "من آخر خلفاء الدولة الأموية في الأندلس؟",
+  "options": [
+   "هشام الثالث",
+   "محمد الثاني",
+   "عبد الرحمن الخامس",
+   "سليمان المستعين"
+  ],
+  "answer": 0,
+  "explanation": "كان هشام الثالث المعتد بالله آخر خلفاء بني أمية في الأندلس وقد خُلع عام 1031م. وبعد خلعه تفككت الأندلس إلى دويلات ملوك الطوائف.",
+  "changes": "'ملوك' -> 'خلفاء'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1095",
+  "verdict": "fixed",
+  "question": "ما المعركة التي خاضها الإسكندر الأكبر ضد الملك بوروس في الهند؟",
+  "options": [
+   "معركة غوغميلا",
+   "معركة هيداسبس",
+   "معركة إيسوس",
+   "معركة غرانيكوس"
+  ],
+  "answer": 1,
+  "explanation": "هزم الإسكندر الأكبر الملك بوروس في معركة نهر هيداسبس عام 326 قبل الميلاد في البنجاب. وبعدها رفض جنوده مواصلة الزحف شرقًا.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1096",
+  "verdict": "fixed",
+  "question": "من الملك الفارسي الذي هزمه الإسكندر الأكبر في معركة غوغميلا؟",
+  "options": [
+   "كورش الثاني",
+   "داريوس الثالث",
+   "خشايارشا",
+   "أرتحشستا الأول"
+  ],
+  "answer": 1,
+  "explanation": "هزم الإسكندر الأكبر داريوس الثالث في معركة غوغميلا عام 331 قبل الميلاد. وكان داريوس آخر ملوك الأخمينيين وقُتل بعدها على يد أحد قادته.",
+  "changes": "'Military commander' -> 'king' (Darius III was the king); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1097",
+  "verdict": "fixed",
+  "question": "ما المعاهدة التي وُقّعت في مارس 1878م فأنهت الحرب الروسية العثمانية ثم عدّلها مؤتمر برلين؟",
+  "options": [
+   "معاهدة لوزان",
+   "معاهدة سان ستيفانو",
+   "معاهدة بوخارست",
+   "معاهدة باريس"
+  ],
+  "answer": 1,
+  "explanation": "أنهت معاهدة سان ستيفانو الحرب الروسية العثمانية في مارس 1878م وأنشأت بلغاريا كبرى. لكن القوى الأوروبية عدّلتها في مؤتمر برلين في يوليو من العام نفسه.",
+  "changes": "Marked answer (Treaty of Berlin) is disputable: the war was ended by San Stefano, later revised at Berlin. Rephrased question, set San Stefano as answer, replaced Berlin option with Lausanne; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1098",
+  "verdict": "fixed",
+  "question": "ما الحدث التاريخي الذي يُعد عادة بداية العصور الوسطى في أوروبا؟",
+  "options": [
+   "سقوط الإمبراطورية الرومانية الغربية",
+   "تتويج شارلمان إمبراطورًا",
+   "إصدار ماجنا كارتا",
+   "اكتشاف أمريكا"
+  ],
+  "answer": 0,
+  "explanation": "يؤرخ كثير من المؤرخين لبداية العصور الوسطى بسقوط الإمبراطورية الرومانية الغربية عام 476م. وتنتهي هذه العصور عادة في القرن الخامس عشر.",
+  "changes": "Added 'usually'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1099",
+  "verdict": "fixed",
+  "question": "من البابا الذي أصدر مرسوم «Inter caetera» الذي قسم العالم الجديد بين إسبانيا والبرتغال؟",
+  "options": [
+   "البابا يوليوس الثاني",
+   "البابا ألكسندر السادس",
+   "البابا ليو العاشر",
+   "البابا أوربان الثاني"
+  ],
+  "answer": 1,
+  "explanation": "أصدر البابا ألكسندر السادس مرسوم «Inter caetera» عام 1493م بعد رحلة كولومبوس الأولى. ثم عُدّل خط التقسيم في معاهدة تورديسيلاس عام 1494م.",
+  "changes": "Fixed escaped quotes; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1100",
+  "verdict": "fixed",
+  "question": "في أي سنة وقعت معركة ثرموبيلاي في الحروب اليونانية الفارسية؟",
+  "options": [
+   "490 ق.م",
+   "480 ق.م",
+   "479 ق.م",
+   "431 ق.م"
+  ],
+  "answer": 1,
+  "explanation": "وقعت معركة ثرموبيلاي عام 480 قبل الميلاد حين صمد الملك الإسبرطي ليونيداس ورجاله أمام جيش خشايارشا. وفي العام نفسه انتصر الإغريق في معركة سلاميس البحرية.",
+  "changes": "Name spelling standardized; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1101",
+  "verdict": "fixed",
+  "question": "من الإمبراطور الصيني الذي صُنع جيش التيراكوتا (المحاربون الطينيون) ليُدفن معه؟",
+  "options": [
+   "هان وودي",
+   "تشين شي هوانغ",
+   "وو زيتيان",
+   "قوبلاي خان"
+  ],
+  "answer": 1,
+  "explanation": "صُنع جيش التيراكوتا ليرافق تشين شي هوانغ أول إمبراطور للصين الموحدة في ضريحه قرب شيان. وقد اكتُشف هذا الجيش مصادفة عام 1974م.",
+  "changes": "Clarified question; fixed transliteration (كين شي -> تشين شي); replaced fictitious option 'كين ون هوانغ'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1102",
+  "verdict": "fixed",
+  "question": "من الفرعون الذي حكم بعد توت عنخ آمون مباشرة؟",
+  "options": [
+   "آي",
+   "حور محب",
+   "سمنخ كا رع",
+   "رمسيس الأول"
+  ],
+  "answer": 0,
+  "explanation": "تولى آي الحكم بعد وفاة توت عنخ آمون مباشرة وكان من كبار رجال البلاط. وقد خلفه حور محب آخر ملوك الأسرة الثامنة عشرة.",
+  "changes": "Added 4th option; spacing in name.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1103",
+  "verdict": "fixed",
+  "question": "ما المعركة التي أوقفت تقدم العثمانيين في أوروبا عام 1683م؟",
+  "options": [
+   "معركة موهاكس",
+   "معركة فيينا",
+   "معركة نيكوبوليس",
+   "معركة ليبانتو"
+  ],
+  "answer": 1,
+  "explanation": "انتهت معركة فيينا عام 1683م بهزيمة الجيش العثماني بقيادة قره مصطفى باشا أمام تحالف قاده ملك بولندا يان سوبيسكي. وكانت بداية تراجع العثمانيين في وسط أوروبا.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1104",
+  "verdict": "fixed",
+  "question": "من أحد القائدين الرومانيين اللذين قادا الجيش الروماني في معركة كاناي ضد هانيبال؟",
+  "options": [
+   "سكيبيو الإفريقي",
+   "غايوس فلامينيوس",
+   "فارو",
+   "بومبي"
+  ],
+  "answer": 2,
+  "explanation": "قاد القنصلان غايوس ترينتيوس فارو ولوكيوس إيميليوس باولوس الجيش الروماني في معركة كاناي عام 216 قبل الميلاد. وقد انتهت بهزيمة ساحقة للرومان أمام هانيبال.",
+  "changes": "Two consuls commanded at Cannae; reworded to 'one of the two'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1105",
+  "verdict": "fixed",
+  "question": "من القائد الياباني الذي أسس شوغونية توكوغاوا عام 1603م؟",
+  "options": [
+   "أودا نوبوناغا",
+   "تويوتومي هيديوشي",
+   "توكوغاوا إياسو",
+   "الإمبراطور ميجي"
+  ],
+  "answer": 2,
+  "explanation": "أسس توكوغاوا إياسو شوغونية توكوغاوا عام 1603م بعد انتصاره في معركة سيكيغاهارا عام 1600م. وقد حكمت أسرته اليابان حتى عام 1868م.",
+  "changes": "Original ('wars of the three knights in Japan') refers to no real event; rewrote to a verifiable fact on Japanese unification; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1106",
+  "verdict": "fixed",
+  "question": "من الملك الإنجليزي الذي وقّع على الماجنا كارتا؟",
+  "options": [
+   "هنري الثالث",
+   "جون",
+   "إدوارد الأول",
+   "ريتشارد قلب الأسد"
+  ],
+  "answer": 1,
+  "explanation": "وافق الملك جون على الماجنا كارتا عام 1215م تحت ضغط البارونات المتمردين. وتُعد من أهم الوثائق في تاريخ تقييد سلطة الملوك.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1107",
+  "verdict": "fixed",
+  "question": "ما المعركة الكبرى التي خاضها نابليون قرب موسكو أثناء غزوه لروسيا عام 1812م؟",
+  "options": [
+   "معركة بورودينو",
+   "معركة واترلو",
+   "معركة أوسترليتز",
+   "معركة لايبزيغ"
+  ],
+  "answer": 0,
+  "explanation": "دارت معركة بورودينو في سبتمبر 1812م وكانت أكثر معارك الحملة دموية، وانسحب بعدها الروس فدخل نابليون موسكو. لكن الحملة انتهت بانسحاب كارثي للجيش الفرنسي.",
+  "changes": "Factual error: Napoleon was not defeated at Borodino (a costly French tactical victory); rephrased question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1108",
+  "verdict": "fixed",
+  "question": "من المرأة الوحيدة التي حكمت الصين باسمها بلقب إمبراطور؟",
+  "options": [
+   "وو زيتيان",
+   "الإمبراطورة الأرملة تسيشي",
+   "سونغ تشينغ لينغ",
+   "هوا مولان"
+  ],
+  "answer": 0,
+  "explanation": "حكمت وو زيتيان الصين باسمها بلقب إمبراطور من عام 690م إلى 705م وأسست سلالة تشو. أما تسيشي فكانت وصية على العرش تحكم من وراء الستار.",
+  "changes": "Rephrased for precision (Cixi ruled as regent); replaced obscure option 'ليو شي'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1109",
+  "verdict": "fixed",
+  "question": "ما اسم المعاهدة التي أنهت حرب 1812 بين المملكة المتحدة والولايات المتحدة؟",
+  "options": [
+   "معاهدة غنت",
+   "معاهدة باريس",
+   "معاهدة فرساي",
+   "معاهدة أوترخت"
+  ],
+  "answer": 0,
+  "explanation": "وُقّعت معاهدة غنت في بلجيكا في ديسمبر 1814م فأنهت حرب 1812. وقد أعادت الحدود بين الطرفين إلى ما كانت عليه قبل الحرب.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1110",
+  "verdict": "fixed",
+  "question": "من الإمبراطور الروماني الذي أسس مدينة القسطنطينية؟",
+  "options": [
+   "يوليان المرتد",
+   "ثيودوسيوس الأول",
+   "قسطنطين الأول",
+   "أغسطس"
+  ],
+  "answer": 2,
+  "explanation": "أسس الإمبراطور قسطنطين الأول القسطنطينية على موقع مدينة بيزنطة وافتتحها عاصمة له عام 330م. وظلت عاصمة الإمبراطورية البيزنطية حتى فتحها العثمانيون عام 1453م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1111",
+  "verdict": "fixed",
+  "question": "ما المعركة التي هُزم فيها القائد الألماني إروين رومل هزيمة حاسمة في شمال أفريقيا عام 1942م؟",
+  "options": [
+   "معركة العلمين",
+   "معركة غزالة",
+   "معركة ممر القصرين",
+   "معركة ستالينغراد"
+  ],
+  "answer": 0,
+  "explanation": "هُزم رومل في معركة العلمين الثانية في أواخر عام 1942م أمام الجيش البريطاني بقيادة مونتغمري. وكانت نقطة تحول في حملة شمال أفريقيا.",
+  "changes": "Replaced 'Tobruk' (Rommel failed the 1941 siege, ambiguous) with Kasserine Pass (a Rommel success); added year; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1112",
+  "verdict": "fixed",
+  "question": "من الكاهن الإسباني الذي عمل أمينًا عامًا لمحكمة التفتيش ثم نشر تاريخًا نقديًا لها عام 1817م؟",
+  "options": [
+   "خوان أنطونيو يورينتي",
+   "توماس دي توركيمادا",
+   "ميغيل دي ثربانتس",
+   "جون فوكس"
+  ],
+  "answer": 0,
+  "explanation": "كان خوان أنطونيو يورينتي أمينًا عامًا لمحكمة التفتيش الإسبانية ثم ألّف «التاريخ النقدي لمحاكم التفتيش في إسبانيا» ونُشر في باريس عام 1817م. واعتمد فيه على وثائق المحكمة التي اطلع عليها بنفسه.",
+  "changes": "Ambiguous: Henry Kamen also wrote a well-known book titled 'The Spanish Inquisition'; rewrote to identify Llorente uniquely; replaced Kamen option; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1113",
+  "verdict": "fixed",
+  "question": "ما المعاهدة التي أنهت حرب الثلاثين عامًا عام 1648م؟",
+  "options": [
+   "معاهدة وستفاليا",
+   "معاهدة أوترخت",
+   "معاهدة بازل",
+   "معاهدة فرساي"
+  ],
+  "answer": 0,
+  "explanation": "أنهى صلح وستفاليا عام 1648م حرب الثلاثين عامًا في أوروبا. ويُعد أساسًا لمبدأ سيادة الدول في العلاقات الدولية الحديثة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1114",
+  "verdict": "ok",
+  "question": "من مؤلف ملحمة «الشاهنامه» الفارسية الشهيرة؟",
+  "options": [
+   "سعدي الشيرازي",
+   "الفردوسي",
+   "نظامي الكنجوي",
+   "عمر الخيام"
+  ],
+  "answer": 1,
+  "explanation": "نظم الفردوسي ملحمة «الشاهنامه» أي كتاب الملوك وأتمها نحو عام 1010م. وتروي الملحمة تاريخ ملوك الفرس وأساطيرهم منذ بدء الخليقة حتى الفتح الإسلامي.",
+  "changes": "Explanation rewritten as two sentences.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1115",
+  "verdict": "fixed",
+  "question": "من الإمبراطور البيزنطي الذي تُنسب إليه الأسوار البرية الكبرى للقسطنطينية في القرن الخامس؟",
+  "options": [
+   "ثيودوسيوس الثاني",
+   "جستنيان الأول",
+   "ليو الأول",
+   "قسطنطين الحادي عشر"
+  ],
+  "answer": 0,
+  "explanation": "بُنيت الأسوار الثيودوسية في عهد ثيودوسيوس الثاني في أوائل القرن الخامس وأعيد بناؤها في عهده بعد زلزال عام 447م. وظلت تحمي المدينة حتى فتحها العثمانيون عام 1453م.",
+  "changes": "Rephrased (walls were built and rebuilt under Theodosius II); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1116",
+  "verdict": "fixed",
+  "question": "من الأخوان اللذان تنسب إليهما الأسطورة تأسيس روما؟",
+  "options": [
+   "رومولوس وريموس",
+   "كاستور وبولوكس",
+   "أبولو وأرتميس",
+   "زيوس وهاديس"
+  ],
+  "answer": 0,
+  "explanation": "تقول الأسطورة إن التوأمين رومولوس وريموس أرضعتهما ذئبة، وإن رومولوس أسس روما عام 753 قبل الميلاد. وقد سُميت المدينة باسمه بعد أن قتل أخاه ريموس.",
+  "changes": "Original was ambiguous (Aeneas' flight from Troy is also part of Rome's founding legend); rewrote; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1117",
+  "verdict": "fixed",
+  "question": "في أي سنة اندلعت ثورة الملاكمين (البوكسر) في الصين؟",
+  "options": [
+   "1860",
+   "1899",
+   "1911",
+   "1937"
+  ],
+  "answer": 1,
+  "explanation": "اندلعت ثورة الملاكمين في شمال الصين عام 1899م ضد النفوذ الأجنبي والمبشرين. وقد قمعها تحالف من ثماني دول بين عامي 1900 و1901م.",
+  "changes": "Added Arabic name; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1118",
+  "verdict": "fixed",
+  "question": "أي دولة تُعد أول اتحاد فيدرالي حديث بموجب دستورها الصادر عام 1787م؟",
+  "options": [
+   "الولايات المتحدة الأمريكية",
+   "سويسرا",
+   "الهند",
+   "البرازيل"
+  ],
+  "answer": 0,
+  "explanation": "أسس دستور الولايات المتحدة عام 1787م أول نظام اتحادي فيدرالي حديث يوزع السلطة بين الحكومة المركزية والولايات. أما سويسرا فلم تصبح دولة اتحادية بدستور حديث إلا عام 1848م.",
+  "changes": "Original was arguable (Swiss Confederation is older); specified the modern federal constitution of 1787; removed English glosses; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1119",
+  "verdict": "fixed",
+  "question": "ما النظام السياسي الذي يتحكم فيه الجيش في الحكم غالبًا بعد انقلاب؟",
+  "options": [
+   "الثيوقراطية",
+   "الديمقراطية",
+   "الحكم العسكري",
+   "الملكية الدستورية"
+  ],
+  "answer": 2,
+  "explanation": "الحكم العسكري نظام يستولي فيه الجيش على السلطة غالبًا عبر انقلاب ويحكم بلا انتخابات حرة. وكثيرًا ما يُعلق فيه الدستور وتُقيد الحريات العامة.",
+  "changes": "Option 'العسكرية' -> 'الحكم العسكري'; removed English glosses; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1120",
+  "verdict": "fixed",
+  "question": "ما الذي ترتب على تأميم قناة السويس عام 1956م؟",
+  "options": [
+   "ثورة يوليو",
+   "حرب الاستنزاف",
+   "العدوان الثلاثي على مصر",
+   "حرب أكتوبر"
+  ],
+  "answer": 2,
+  "explanation": "أمم جمال عبد الناصر قناة السويس في يوليو 1956م فشنت بريطانيا وفرنسا وإسرائيل العدوان الثلاثي على مصر في أكتوبر من العام نفسه. وانسحبت القوات المعتدية تحت ضغط دولي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1121",
+  "verdict": "fixed",
+  "question": "ما الدول والأراضي التي اعتدت عليها إسرائيل عام 1967م؟",
+  "options": [
+   "مصر ولبنان",
+   "سوريا والعراق",
+   "مصر والأردن وفلسطين وسوريا",
+   "مصر والسعودية"
+  ],
+  "answer": 2,
+  "explanation": "شنت إسرائيل في يونيو 1967م حربًا على مصر وسوريا والأردن واحتلت سيناء والجولان والضفة الغربية وقطاع غزة. وتُعرف هذه الحرب بنكسة 1967 أو حرب الأيام الستة.",
+  "changes": "Wording ('states and territories', since Palestine was not then a state); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1122",
+  "verdict": "fixed",
+  "question": "من الذين اكتشفوا طريق رأس الرجاء الصالح؟",
+  "options": [
+   "الفينيقيون",
+   "الإسبان",
+   "البرتغاليون",
+   "الهولنديون"
+  ],
+  "answer": 2,
+  "explanation": "وصل البحار البرتغالي بارتولوميو دياز إلى رأس الرجاء الصالح عام 1488م. ثم سلك فاسكو دا غاما هذا الطريق ليصل إلى الهند عام 1498م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1123",
+  "verdict": "fixed",
+  "question": "في أي بلد اتخذت الحركة السنوسية مركزها الرئيس؟",
+  "options": [
+   "في الجزائر",
+   "في السودان",
+   "في ليبيا",
+   "في مصر"
+  ],
+  "answer": 2,
+  "explanation": "أسس محمد بن علي السنوسي حركته في مكة ثم نقل مركزها إلى برقة في ليبيا حيث انتشرت زواياها. وقادت السنوسية لاحقًا المقاومة الليبية ضد الاحتلال الإيطالي.",
+  "changes": "Ambiguous: the order was founded in Mecca by an Algerian-born founder; reworded to 'main centre'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1124",
+  "verdict": "fixed",
+  "question": "في أي سنة دخل صلاح الدين الأيوبي دمشق فبدأ توحيد مصر والشام تحت حكمه؟",
+  "options": [
+   "عام 550ه",
+   "عام 590ه",
+   "عام 570ه",
+   "عام 560ه"
+  ],
+  "answer": 2,
+  "explanation": "دخل صلاح الدين دمشق سنة 570ه (1174م) بعد وفاة نور الدين محمود فضمها إلى مصر. ثم أكمل ضم حلب سنة 579ه ليوحد الجبهة الإسلامية قبل حطين.",
+  "changes": "Unification was a process (Damascus 570, Aleppo 579 AH); made question specific; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1125",
+  "verdict": "fixed",
+  "question": "في أي سنة هجرية تولى محمد الفاتح السلطنة العثمانية بعد وفاة أبيه مراد الثاني؟",
+  "options": [
+   "850ه",
+   "860ه",
+   "855ه",
+   "865ه"
+  ],
+  "answer": 2,
+  "explanation": "تولى محمد الفاتح السلطنة سنة 855ه (1451م) بعد وفاة أبيه مراد الثاني. وبعد عامين فتح القسطنطينية سنة 857ه (1453م).",
+  "changes": "Factual wording: he became sultan, not caliph; he had a brief earlier reign (848 AH), so specified accession after his father's death; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1126",
+  "verdict": "fixed",
+  "question": "في أي معركة قُتل السلطان المملوكي قانصوه الغوري عام 1516م؟",
+  "options": [
+   "معركة مرج دابق",
+   "معركة الريدانية",
+   "معركة عين جالوت",
+   "معركة حطين"
+  ],
+  "answer": 0,
+  "explanation": "قُتل السلطان قانصوه الغوري في معركة مرج دابق شمال حلب عام 1516م أمام جيش السلطان العثماني سليم الأول. وبعدها بأشهر انتهت دولة المماليك بهزيمة طومان باي في الريدانية.",
+  "changes": "Original (his ordinal rank among Mamluk sultans) varies by counting method and cannot be verified uniquely; rewrote to a verifiable fact; fixed spelling (قنصوة -> قانصوه); 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1127",
+  "verdict": "fixed",
+  "question": "متى بدأ صلاح الدين الأيوبي بناء قلعة الجبل في القاهرة؟",
+  "options": [
+   "570ه",
+   "575ه",
+   "572ه",
+   "580ه"
+  ],
+  "answer": 2,
+  "explanation": "بدأ صلاح الدين بناء قلعة الجبل على جبل المقطم سنة 572ه (1176م) لتكون حصنًا ومقرًا للحكم. وأكمل بناءها من بعده الملك الكامل الذي اتخذها مقرًا له.",
+  "changes": "'Built' -> 'began building' (construction continued after his death); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1128",
+  "verdict": "fixed",
+  "question": "حتى أي عام ظلت النرويج خاضعة للتاج الدنماركي؟",
+  "options": [
+   "حتى 1810م",
+   "حتى 1905م",
+   "حتى 1814م",
+   "حتى 1830م"
+  ],
+  "answer": 2,
+  "explanation": "تنازلت الدنمارك عن النرويج للسويد بموجب معاهدة كيل عام 1814م بعد هزيمتها في الحروب النابليونية. ثم ظلت النرويج في اتحاد مع السويد حتى استقلالها عام 1905م.",
+  "changes": "Norway was in union with Denmark, not a colony; reworded; replaced '1820' with '1905' and added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1129",
+  "verdict": "fixed",
+  "question": "في أي بلد حالي كان مركز دولة الأغالبة؟",
+  "options": [
+   "المغرب",
+   "مصر",
+   "تونس",
+   "العراق"
+  ],
+  "answer": 2,
+  "explanation": "قامت دولة الأغالبة في إفريقية وكانت عاصمتها القيروان في تونس الحالية. وقد حكمت من عام 800م حتى أسقطها الفاطميون عام 909م.",
+  "changes": "Libya option arguable (Aghlabid realm included Tripolitania); asked for the centre and replaced Libya with Egypt; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1130",
+  "verdict": "fixed",
+  "question": "في أي عام قامت دولتا كوريا الشمالية وكوريا الجنوبية رسميًا؟",
+  "options": [
+   "عام 1945م",
+   "عام 1960م",
+   "عام 1953م",
+   "عام 1948م"
+  ],
+  "answer": 3,
+  "explanation": "أعلنت كوريا الجنوبية قيامها في أغسطس 1948م وكوريا الشمالية في سبتمبر 1948م. وكانت شبه الجزيرة قد قُسمت إلى منطقتي احتلال أمريكي وسوفيتي عام 1945م.",
+  "changes": "Marked answer 1953 (armistice) was wrong; the two states were founded in 1948 (division into zones in 1945); rewrote question and added 1948 as the answer.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1131",
+  "verdict": "fixed",
+  "question": "من الرئيس الأمريكي الذي كان قبل رئاسته القائد الأعلى لقوات الحلفاء في أوروبا في الحرب العالمية الثانية؟",
+  "options": [
+   "فرانكلين روزفلت",
+   "هاري ترومان",
+   "دوايت أيزنهاور",
+   "جون كينيدي"
+  ],
+  "answer": 2,
+  "explanation": "قاد الجنرال دوايت أيزنهاور قوات الحلفاء في أوروبا وأشرف على إنزال نورماندي عام 1944م. ثم أصبح الرئيس الرابع والثلاثين للولايات المتحدة عام 1953م.",
+  "changes": "Clarified question (Roosevelt was commander-in-chief as president); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1132",
+  "verdict": "fixed",
+  "question": "من قائد أول حملة إسلامية على الأندلس؟",
+  "options": [
+   "طارق بن زياد",
+   "موسى بن نصير",
+   "طريف بن مالك",
+   "عبد الرحمن الغافقي"
+  ],
+  "answer": 2,
+  "explanation": "قاد طريف بن مالك سرية استطلاعية عبرت إلى الأندلس في رمضان سنة 91ه ونزلت في الموضع الذي سُمي بعد ذلك طريفة. ثم عبر طارق بن زياد بالجيش الكبير في العام التالي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://www.aljazeera.net/blogs/2026/3/16/رمضان-وفتح-الأندلس-ثلاثة-أعوام-صنعت"
+  ]
+ },
+ {
+  "id": "ar-history-1133",
+  "verdict": "fixed",
+  "question": "ما الفرقة التي سلبت الحجر الأسود؟",
+  "options": [
+   "الخوارج",
+   "الحشاشون",
+   "القرامطة",
+   "المماليك"
+  ],
+  "answer": 2,
+  "explanation": "هاجم القرامطة بقيادة أبي طاهر الجنابي مكة سنة 317ه واقتلعوا الحجر الأسود وحملوه إلى هجر. وظل عندهم نحو اثنتين وعشرين سنة حتى أعيد سنة 339ه.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1134",
+  "verdict": "fixed",
+  "question": "إلى من يُنسب الخلفاء العباسيون؟",
+  "options": [
+   "العباس بن عبد المطلب",
+   "أبو طالب بن عبد المطلب",
+   "إبراهيم الإمام",
+   "حمزة بن عبد المطلب"
+  ],
+  "answer": 0,
+  "explanation": "يُنسب العباسيون إلى العباس بن عبد المطلب عم النبي صلى الله عليه وسلم وهو جدهم الأعلى. وأول خلفائهم أبو العباس السفاح الذي بويع سنة 132ه.",
+  "changes": "Marked answer (Ibrahim al-Imam, brother of the first two caliphs) was wrong: the Abbasids' ancestor is al-Abbas ibn Abd al-Muttalib. Rephrased; replaced Abdullah ibn Abbas (also an ancestor) with Abu Talib; added 4th option; answer changed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1135",
+  "verdict": "fixed",
+  "question": "ما الاسم الذي عُرفت به المنطقة التي قامت فيها دولة الإمارات قبل اتحادها عام 1971م؟",
+  "options": [
+   "محمية عدن",
+   "ساحل الذهب",
+   "الإمارات المتصالحة",
+   "إمارة نجد"
+  ],
+  "answer": 2,
+  "explanation": "عُرفت الإمارات قبل الاتحاد باسم الإمارات المتصالحة نسبة إلى معاهدات الصلح البحري مع بريطانيا في القرن التاسع عشر. وقد قام اتحاد دولة الإمارات العربية المتحدة في 2 ديسمبر 1971م.",
+  "changes": "Ambiguous: 'ساحل عمان' (Trucial Oman / Oman Coast) and 'إمارات الساحل' were also used for the area; replaced them with clearly wrong options; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1136",
+  "verdict": "fixed",
+  "question": "أي خليفة أموي اشتهر بمنع ولاته وعماله من الاشتغال بالتجارة؟",
+  "options": [
+   "الوليد بن عبد الملك",
+   "هشام بن عبد الملك",
+   "عمر بن عبد العزيز",
+   "يزيد بن عبد الملك"
+  ],
+  "answer": 2,
+  "explanation": "كتب عمر بن عبد العزيز إلى عماله ينهاهم عن الاشتغال بالتجارة في ولاياتهم حتى لا يستغلوا مناصبهم. وكان يوسع عليهم في الأرزاق ليغنيهم عن الحاجة والخيانة.",
+  "changes": "'First caliph' claim is unverifiable (Umar ibn al-Khattab also restricted governors' wealth); rephrased to 'Umayyad caliph known for', replaced non-Umayyad distractors; 4 options. Confidence medium: well-known attribution to Umar II but not verified from a primary source here.",
+  "confidence": "medium",
+  "sources": []
+ }
+]

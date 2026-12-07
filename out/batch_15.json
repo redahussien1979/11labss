@@ -1,0 +1,2362 @@
+[
+ {
+  "id": "ar-science-0669",
+  "verdict": "fixed",
+  "question": "ما المادة الأساسية التي يُصنع منها المورفين؟",
+  "options": [
+   "الكورتيزون",
+   "البنزويات",
+   "الأكسجين",
+   "الأفيون"
+  ],
+  "answer": 3,
+  "explanation": "يُستخلص المورفين من الأفيون، وهو العصارة اللبنية المجففة لثمار نبات الخشخاش. وقد عزله الصيدلي الألماني فريدريش سيرتورنر في أوائل القرن التاسع عشر.",
+  "changes": "Fixed ماهي spacing, space before ؟, hamza in الأفيون.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0670",
+  "verdict": "fixed",
+  "question": "ما اسم التبغ النادر بطيء الاحتراق قوي المذاق الذي يُضاف إلى خلطات تبغ الغليون لأنه أقوى من أن يُدخَّن منفردًا؟",
+  "options": [
+   "فرجينيا",
+   "كافنديش",
+   "بيريك",
+   "هافانا"
+  ],
+  "answer": 2,
+  "explanation": "تبغ بيريك نوع نادر يُزرع في ولاية لويزيانا الأمريكية ويتميز بنكهته القوية، لذلك يُستخدم بكميات صغيرة في خلطات الغليون. ويُعالج هذا التبغ بالضغط والتخمير في براميل لعدة أشهر.",
+  "changes": "Rewrote statement into a question ending with ؟; removed Latin comma.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0671",
+  "verdict": "fixed",
+  "question": "ما الحيوان الذي ظهر في شارة مهمة أبولو 11، أول مهمة لهبوط الإنسان على القمر؟",
+  "options": [
+   "دب",
+   "صقر",
+   "أسد",
+   "نسر"
+  ],
+  "answer": 3,
+  "explanation": "تُظهر شارة أبولو 11 نسرًا أصلع يهبط على سطح القمر حاملًا غصن زيتون رمزًا للسلام. وقد سُميت المركبة القمرية في تلك المهمة باسم النسر أيضًا.",
+  "changes": "Latin comma to Arabic; الصقر -> صقر for consistent option style.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0672",
+  "verdict": "fixed",
+  "question": "ما الوظيفة الأساسية للقزحية في العين؟",
+  "options": [
+   "التحكم في كمية الضوء التي تدخل العين",
+   "تركيز الضوء على الشبكية",
+   "ترطيب سطح العين",
+   "تحويل الضوء إلى إشارات عصبية"
+  ],
+  "answer": 0,
+  "explanation": "تتحكم القزحية في حجم البؤبؤ فتضيّقه في الضوء الساطع وتوسّعه في الضوء الخافت. وهي الجزء الملوّن من العين الذي يحدد لونها.",
+  "changes": "Fixed grammar of option 1; replaced arguably-correct options (improving vision / protecting the eye) with clearly wrong ones; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0673",
+  "verdict": "fixed",
+  "question": "أي هذه الكائنات الحية الدقيقة تمتلك خلاياها نواة حقيقية؟",
+  "options": [
+   "العتيقة",
+   "البكتيريا",
+   "الطحالب",
+   "الفيروسات"
+  ],
+  "answer": 2,
+  "explanation": "الطحالب كائنات حقيقية النواة، بينما البكتيريا والعتائق بدائيات نوى لا نواة لها، أما الفيروسات فليست خلايا أصلًا. وكانت البكتيريا الزرقاء تُسمى قديمًا الطحالب الخضراء المزرقة رغم أنها بكتيريا.",
+  "changes": "Reworded question for clarity; added ال to options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0674",
+  "verdict": "ok",
+  "question": "ما المقصود من علم السيتولوجيا؟",
+  "options": [
+   "علم الأحياء الدقيقة",
+   "علم الحيوان",
+   "علم الخلايا",
+   "علم النبات"
+  ],
+  "answer": 2,
+  "explanation": "السيتولوجيا هو العلم الذي يدرس تركيب الخلايا ووظائفها، والكلمة مشتقة من اليونانية cyto بمعنى خلية. ويُستخدم هذا العلم في الطب لفحص الخلايا والكشف عن الأمراض مثل السرطان.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0675",
+  "verdict": "fixed",
+  "question": "ما النسبة التقريبية للدهون من الوزن الجاف للدماغ البشري؟",
+  "options": [
+   "60%",
+   "10%",
+   "25%",
+   "85%"
+  ],
+  "answer": 0,
+  "explanation": "تُشكل الدهون نحو 60% من وزن الدماغ بعد استبعاد الماء، ومنها الكوليسترول والفوسفوليبيدات المكونة لأغشية الخلايا والمايلين. أما الماء فيُشكل نحو ثلاثة أرباع الوزن الكلي للدماغ.",
+  "changes": "Specified dry weight (by wet weight fat is only ~10%, which was an option); options as percentages; replaced 0.4 with 85% to avoid near-ambiguity. Medium: published dry-weight lipid figures range roughly 50-60%.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0676",
+  "verdict": "fixed",
+  "question": "كم من الوقت يستغرق المريخ لإكمال دورة واحدة حول الشمس؟",
+  "options": [
+   "225 يومًا",
+   "525 يومًا",
+   "687 يومًا",
+   "456 يومًا"
+  ],
+  "answer": 2,
+  "explanation": "يُكمل المريخ دورته حول الشمس في نحو 687 يومًا أرضيًا لأنه أبعد عن الشمس من الأرض. أما الرقم 225 يومًا فهو مدة دوران كوكب الزهرة حول الشمس.",
+  "changes": "Unified spelling يومًا in options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0677",
+  "verdict": "fixed",
+  "question": "ما الكوكب الذي يمتلك أكبر عدد من الأقمار المعروفة في المجموعة الشمسية حتى عام 2026؟",
+  "options": [
+   "أورانوس",
+   "المشتري",
+   "زحل",
+   "نبتون"
+  ],
+  "answer": 2,
+  "explanation": "أُعلن في مارس 2025 عن اكتشاف 128 قمرًا جديدًا لزحل ليصل عدد أقماره المعروفة إلى 274 قمرًا. ويأتي المشتري في المرتبة الثانية بنحو 95 قمرًا.",
+  "changes": "ANSWER CHANGED from Jupiter to Saturn (Saturn has 274 known moons since March 2025); added date qualifier and 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://www.nationalgeographic.com/science/article/saturn-new-moons-record",
+   "https://www.aip.org/news-and-analysis/aas/its-official-saturn-has-128-new-moons"
+  ]
+ },
+ {
+  "id": "ar-science-0678",
+  "verdict": "fixed",
+  "question": "أي من الأنشطة التالية قد يسبب ضررًا دائمًا لشبكية العين؟",
+  "options": [
+   "القراءة في ضوء خافت",
+   "النظر المباشر إلى الشمس",
+   "قراءة الحروف الصغيرة",
+   "الجلوس قرب التلفاز"
+  ],
+  "answer": 1,
+  "explanation": "النظر المباشر إلى الشمس قد يحرق خلايا الشبكية ويسبب ما يُعرف باعتلال الشبكية الشمسي، وقد يكون الضرر دائمًا. أما القراءة في الضوء الخافت فتسبب إجهادًا مؤقتًا للعين دون ضرر دائم.",
+  "changes": "Original 'none of these' answer was ambiguous (prolonged near work is linked to myopia progression). Rewrote with a clear correct answer (looking at the sun) and clearly wrong options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0679",
+  "verdict": "ok",
+  "question": "ما المرض المسمى بداء الملوك؟",
+  "options": [
+   "السرطان",
+   "السكري",
+   "الضغط الدموي",
+   "النقرس"
+  ],
+  "answer": 3,
+  "explanation": "سُمي النقرس داء الملوك لارتباطه قديمًا بالإفراط في أكل اللحوم وشرب الخمور الذي كان شائعًا لدى الأثرياء. وينتج عن تراكم بلورات حمض اليوريك في المفاصل مسببًا التهابًا مؤلمًا.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0680",
+  "verdict": "fixed",
+  "question": "ما أكبر عضلة منفردة في جسم الإنسان من حيث الكتلة؟",
+  "options": [
+   "عضلة الذراع ذات الرأسين",
+   "العضلة الألوية الكبرى",
+   "عضلة الصدر الكبرى",
+   "عضلة الساق التوأمية"
+  ],
+  "answer": 1,
+  "explanation": "العضلة الألوية الكبرى في منطقة الأرداف هي أكبر عضلة منفردة في الجسم من حيث الكتلة، وتعمل على مد مفصل الورك. أما العضلة الظهرية العريضة فهي الأكبر من حيث المساحة السطحية.",
+  "changes": "ANSWER FIXED: largest single muscle is gluteus maximus, not 'thigh muscle' (a group); replaced 'back muscle' (latissimus dorsi is largest by area) and vague options with specific clearly-wrong muscles; clarified 'by mass'.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gluteus_maximus",
+   "https://www.livescience.com/health/anatomy/whats-the-largest-muscle-in-the-body-and-the-smallest"
+  ]
+ },
+ {
+  "id": "ar-science-0681",
+  "verdict": "fixed",
+  "question": "ما الشجرة التي يُستخرج منها الصمغ العربي؟",
+  "options": [
+   "المانجو",
+   "السنط",
+   "الزيتون",
+   "التين"
+  ],
+  "answer": 1,
+  "explanation": "يُستخرج الصمغ العربي من أشجار السنط أو الأكاسيا التي تنمو في المناطق الجافة. ويُعد السودان من أكبر منتجي الصمغ العربي في العالم.",
+  "changes": "Specified gum arabic; fixed wording and space before ؟.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0682",
+  "verdict": "fixed",
+  "question": "في أي جزء من ثمرة التفاح تتركز مركبات جليكوسيدات السيانوجين السامة؟",
+  "options": [
+   "اللب",
+   "البذور",
+   "القشر",
+   "العنق"
+  ],
+  "answer": 1,
+  "explanation": "تحتوي بذور التفاح على مادة الأميغدالين التي تُطلق السيانيد عند مضغ البذور وهضمها. لكن الكمية في بذور تفاحة واحدة صغيرة جدًا ولا تُسبب ضررًا عادة.",
+  "changes": "Restricted to the fruit and replaced leaves/flowers (whose content is uncertain) with clearly wrong fruit parts.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0683",
+  "verdict": "fixed",
+  "question": "أي كوكب يقترب من الأرض أكثر من أي كوكب آخر عند أقرب نقطة بينهما؟",
+  "options": [
+   "المشتري",
+   "المريخ",
+   "الزهرة",
+   "عطارد"
+  ],
+  "answer": 2,
+  "explanation": "يقترب كوكب الزهرة من الأرض حتى نحو 38 مليون كيلومتر، وهي أقرب مسافة يبلغها أي كوكب. ويُسمى الزهرة توأم الأرض لتقاربهما في الحجم والكتلة.",
+  "changes": "Clarified 'closest approach' (on time-average Mercury is closest); يوبيتر -> المشتري.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0684",
+  "verdict": "fixed",
+  "question": "أي من مجموعات الكائنات الحية التالية تستطيع تصنيع فيتامين ب12 في الطبيعة؟",
+  "options": [
+   "الحيوانات",
+   "الفطريات",
+   "النباتات",
+   "البكتيريا"
+  ],
+  "answer": 3,
+  "explanation": "لا تصنع النباتات ولا الحيوانات ولا الفطريات فيتامين ب12، بل تصنعه بعض البكتيريا والعتائق فقط. ويحصل عليه الإنسان من الأغذية الحيوانية التي تراكم فيها هذا الفيتامين.",
+  "changes": "Converted statement into a question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0685",
+  "verdict": "fixed",
+  "question": "أي هذه المشروبات يحتوي على الكافيين؟",
+  "options": [
+   "قهوة",
+   "عصير البرتقال",
+   "ماء معدني",
+   "بيرة"
+  ],
+  "answer": 0,
+  "explanation": "تحتوي حبوب البن على الكافيين الذي ينبه الجهاز العصبي المركزي ويقلل الشعور بالنعاس. ويوجد الكافيين أيضًا في الشاي والكاكاو وبعض المشروبات الغازية.",
+  "changes": "Reworded question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0686",
+  "verdict": "fixed",
+  "question": "أي هذه الحيوانات لديه أطول فترة حمل؟",
+  "options": [
+   "الحوت الأزرق",
+   "الفيل",
+   "الزرافة",
+   "النمر"
+  ],
+  "answer": 1,
+  "explanation": "تستمر فترة حمل أنثى الفيل نحو 22 شهرًا، وهي من أطول فترات الحمل بين الثدييات. أما الحوت الأزرق فيحمل نحو 11 إلى 12 شهرًا فقط.",
+  "changes": "Reworded question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0687",
+  "verdict": "fixed",
+  "question": "ما اسم السفينة التي سافر عليها تشارلز داروين خلال رحلته العلمية؟",
+  "options": [
+   "ديسكفري",
+   "إنديفور",
+   "تايتانيك",
+   "بيغل"
+  ],
+  "answer": 3,
+  "explanation": "أبحر داروين على متن السفينة البريطانية بيغل في رحلة حول العالم بين عامي 1831 و1836. وقد ساعدته ملاحظاته في جزر غالاباغوس على تطوير نظريته في الانتقاء الطبيعي.",
+  "changes": "Fixed spellings: بيوديسكا (not a real ship) -> ديسكفري، إندهاف -> إنديفور، تايتانك -> تايتانيك.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0688",
+  "verdict": "ok",
+  "question": "أين تقع الغدة النخامية في جسم الإنسان؟",
+  "options": [
+   "في الكلى",
+   "في الجانب الأمامي السفلي من الدماغ",
+   "في الكبد",
+   "في البطن"
+  ],
+  "answer": 1,
+  "explanation": "تقع الغدة النخامية أسفل الدماغ داخل تجويف عظمي صغير يُسمى السرج التركي. وتُلقب بسيدة الغدد لأنها تنظم عمل كثير من الغدد الصماء الأخرى.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0689",
+  "verdict": "fixed",
+  "question": "ما الحيوان الذي يُعد العائل الأساسي لطفيلي التوكسوبلازما جوندي المسبب لداء المقوسات؟",
+  "options": [
+   "الكلاب",
+   "القطط",
+   "الحمام",
+   "الأبقار"
+  ],
+  "answer": 1,
+  "explanation": "تُعد القطط وفصيلة السنوريات العائل النهائي الوحيد الذي يتكاثر فيه هذا الطفيلي جنسيًا. ويمكن أن ينتقل إلى الإنسان عبر فضلات القطط أو اللحوم غير المطهوة جيدًا.",
+  "changes": "Slight rewording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0690",
+  "verdict": "fixed",
+  "question": "ما أطول عظمة في جسم الإنسان؟",
+  "options": [
+   "عظمة اليد",
+   "عظمة الكتف",
+   "عظمة الساق",
+   "عظمة الفخذ"
+  ],
+  "answer": 3,
+  "explanation": "عظمة الفخذ هي أطول عظام الجسم وأقواها، ويبلغ طولها نحو ربع طول الإنسان تقريبًا. وتمتد من مفصل الورك حتى مفصل الركبة.",
+  "changes": "Fixed hamza الانسان -> الإنسان; ما هي -> ما.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0691",
+  "verdict": "fixed",
+  "question": "ما الحالة التي تُعرف بالحالة الرابعة للمادة إلى جانب الصلبة والسائلة والغازية؟",
+  "options": [
+   "الهلام",
+   "البلازما",
+   "الرغوة",
+   "الضباب"
+  ],
+  "answer": 1,
+  "explanation": "البلازما غاز متأين شديد الحرارة تنفصل فيه الإلكترونات عن الذرات، ولذلك تُعد حالة رابعة للمادة. وهي أكثر حالات المادة انتشارًا في الكون إذ تتكون منها النجوم.",
+  "changes": "Original 'how many basic states' was ambiguous (3 or 4 with plasma, both offered). Rewrote to ask for the fourth state.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0692",
+  "verdict": "fixed",
+  "question": "ما العدد الذري للكالسيوم؟",
+  "options": [
+   "20",
+   "22",
+   "19",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "تحتوي نواة ذرة الكالسيوم على 20 بروتونًا، لذلك عدده الذري 20 ورمزه Ca. وهو أكثر المعادن وفرة في جسم الإنسان ويدخل في بناء العظام والأسنان.",
+  "changes": "Simplified question wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0693",
+  "verdict": "ok",
+  "question": "ما نوع التلسكوبات التي يستخدمها مرصد شاندرا الفضائي التابع لناسا والذي تم إطلاقه في 23 يوليو 1999؟",
+  "options": [
+   "تلسكوبات الأشعة تحت الحمراء",
+   "تلسكوبات الأشعة السينية",
+   "التلسكوبات الراديوية",
+   "التلسكوبات البصرية"
+  ],
+  "answer": 1,
+  "explanation": "مرصد شاندرا متخصص في رصد الأشعة السينية الصادرة عن الأجرام شديدة الحرارة مثل بقايا المستعرات العظمى ومحيط الثقوب السوداء. وسُمي باسم عالم الفيزياء الفلكية الهندي الأمريكي سوبرامانيان شاندراسيخار.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0694",
+  "verdict": "fixed",
+  "question": "كم يبلغ عدد العضلات الهيكلية في جسم الإنسان تقريبًا؟",
+  "options": [
+   "أكثر من 600 عضلة",
+   "نحو 400 عضلة",
+   "نحو 200 عضلة",
+   "نحو 120 عضلة"
+  ],
+  "answer": 0,
+  "explanation": "يحتوي جسم الإنسان على أكثر من 600 عضلة هيكلية، ويختلف العدد الدقيق بحسب طريقة التصنيف والعد. وتُشكل العضلات نحو 40% من وزن جسم الرجل البالغ تقريبًا.",
+  "changes": "Exact count (620) is not agreed upon (sources give ~600-650); changed options to approximate ranges with a single clear answer.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0695",
+  "verdict": "fixed",
+  "question": "أي من الأطعمة التالية يُعد مصدرًا غنيًا بفيتامين ب12؟",
+  "options": [
+   "المحار",
+   "التفاح",
+   "الأرز",
+   "الخيار"
+  ],
+  "answer": 0,
+  "explanation": "يُعد المحار من أغنى الأطعمة بفيتامين ب12 الضروري لصحة الأعصاب وتكوين خلايا الدم الحمراء. أما الأغذية النباتية مثل الفواكه والحبوب فلا تحتوي عليه بصورة طبيعية.",
+  "changes": "Converted true/false statement into a 4-option question with the same fact.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0696",
+  "verdict": "fixed",
+  "question": "ما أسرع كواكب المجموعة الشمسية في دورانه حول الشمس؟",
+  "options": [
+   "عطارد",
+   "المريخ",
+   "الزهرة",
+   "الأرض"
+  ],
+  "answer": 0,
+  "explanation": "عطارد أقرب الكواكب إلى الشمس، لذلك يتحرك في مداره بأعلى سرعة ويُكمل دورته في نحو 88 يومًا فقط. ووفق قوانين كبلر تزداد السرعة المدارية للكوكب كلما اقترب من الشمس.",
+  "changes": "Removed redundant Kepler clause (all planets obey it); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0697",
+  "verdict": "fixed",
+  "question": "ما الخاصية التي تنفرد بها الأرض عن غيرها من كواكب المجموعة الشمسية حسب علمنا؟",
+  "options": [
+   "وجود الحياة",
+   "عدم وجود غلاف جوي",
+   "وجود الحلقات",
+   "الدوران حول الشمس"
+  ],
+  "answer": 0,
+  "explanation": "الأرض هي الكوكب الوحيد المعروف حتى الآن بوجود حياة عليه بفضل الماء السائل والغلاف الجوي المناسب. أما الحلقات فتوجد حول زحل والمشتري وأورانوس ونبتون.",
+  "changes": "Clarified question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0698",
+  "verdict": "fixed",
+  "question": "ما البروتين الرئيسي الموجود في بياض البيض؟",
+  "options": [
+   "الألبومين",
+   "الكيراتين",
+   "الغلوتين",
+   "البروتين الفوسفوري"
+  ],
+  "answer": 0,
+  "explanation": "يتكون بياض البيض أساسًا من بروتينات الألبومين وأهمها الأوفالبومين الذي يُشكل أكثر من نصفها. ويتخثر الألبومين بالحرارة فيتحول البياض من شفاف إلى أبيض.",
+  "changes": "Replaced nonsense option الليفين with الكيراتين; fixed spelling الغولتين -> الغلوتين.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0699",
+  "verdict": "fixed",
+  "question": "أي كوكب يدور وهو شبه مستلقٍ على جانبه بسبب ميل محوره الكبير البالغ نحو 98 درجة؟",
+  "options": [
+   "المريخ",
+   "نبتون",
+   "أورانوس",
+   "المشتري"
+  ],
+  "answer": 2,
+  "explanation": "يميل محور أورانوس بنحو 98 درجة، فيبدو كأنه يتدحرج على جانبه في مداره حول الشمس. ويُرجح العلماء أن ذلك نتج عن اصطدام جرم ضخم به في بداية تكوّنه.",
+  "changes": "Venus (axial tilt ~177°) could also be called very tilted; replaced it with Mars, specified the 98° tilt, added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0700",
+  "verdict": "ok",
+  "question": "ما هو FireWire؟",
+  "options": [
+   "فيلم",
+   "موقع ويب لمشاركة الموسيقى ومشاركة الملفات من نظير إلى نظير",
+   "ماوس عالي الجودة",
+   "طريقة لنقل البيانات بين جهازين رقميين"
+  ],
+  "answer": 3,
+  "explanation": "فاير واير هو معيار للنقل التسلسلي السريع للبيانات طورته شركة آبل ويُعرف رسميًا بالمعيار IEEE 1394. وقد استُخدم كثيرًا لتوصيل كاميرات الفيديو الرقمية والأقراص الخارجية بالحواسيب.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0701",
+  "verdict": "fixed",
+  "question": "ما أندر فصيلة دم بين فصائل نظامي ABO والعامل الريسوسي؟",
+  "options": [
+   "O سلبي",
+   "AB سلبي",
+   "B سلبي",
+   "A سلبي"
+  ],
+  "answer": 1,
+  "explanation": "فصيلة AB السالبة هي الأندر بين الفصائل الثماني الشائعة، إذ لا تتجاوز نسبتها نحو 1% من السكان في معظم الدول. وتختلف نسب الفصائل من شعب إلى آخر.",
+  "changes": "Specified the ABO/Rh system (rarer types like Rh-null exist outside it).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0702",
+  "verdict": "fixed",
+  "question": "أي طالبين أسسا جوجل في عام 1998؟",
+  "options": [
+   "بيل جيتس وبول ألان",
+   "مارك زوكربيرج وإدواردو سافرين",
+   "ستيف جوبز وستيف وزنياك",
+   "لاري بيج وسيرغي برين"
+  ],
+  "answer": 3,
+  "explanation": "أسس لاري بيج وسيرغي برين شركة جوجل عام 1998 حين كانا طالبي دكتوراه في جامعة ستانفورد. وبدأ مشروعهما بمحرك بحث اسمه BackRub قبل تغيير اسمه إلى جوجل.",
+  "changes": "Fixed name spelling إدوارد سافارين -> إدواردو سافرين.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0703",
+  "verdict": "fixed",
+  "question": "ما كتلة الكرة الأرضية تقريبًا؟",
+  "options": [
+   "6.5 × 10^24 كيلوغرام",
+   "7.0 × 10^24 كيلوغرام",
+   "5.9722 × 10^24 كيلوغرام",
+   "5.2 × 10^24 كيلوغرام"
+  ],
+  "answer": 2,
+  "explanation": "تبلغ كتلة الأرض نحو 5.97 × 10^24 كيلوغرام، وتُحسب من قانون الجذب العام وقياس ثابت الجاذبية. والأرض أكبر الكواكب الصخرية كتلة في المجموعة الشمسية.",
+  "changes": "Added تقريبًا and a 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0704",
+  "verdict": "fixed",
+  "question": "عند الإصابة بعدوى فيروسية تفرز الخلايا بروتين الإنترفيرون، فكيف يساعد الجسم على مكافحة العدوى؟",
+  "options": [
+   "بإطلاق أحماض قاتلة للفيروسات في الجسم",
+   "بتحطيم أغلفة الفيروسات مباشرة",
+   "بجعل الخلايا المجاورة مقاومة لتكاثر الفيروس",
+   "بتكوين طبقة مخاطية تمنع دخول الفيروس إلى الجسم"
+  ],
+  "answer": 2,
+  "explanation": "تُطلق الخلايا المصابة الإنترفيرون فيرتبط بالخلايا المجاورة ويحفزها على إنتاج بروتينات تعيق تكاثر الفيروس داخلها. كما ينشط الإنترفيرون بعض الخلايا المناعية مثل الخلايا القاتلة الطبيعية.",
+  "changes": "ANSWER FIXED: marked answer (kills infected and neighboring cells) is wrong; interferons induce an antiviral state in neighboring cells. Replaced that option text with the correct mechanism; replaced 'stimulates antibodies' and 'boosts WBC' (partly arguable) with clearly wrong options; interferon is a cytokine protein, not a hormone; shortened question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0705",
+  "verdict": "fixed",
+  "question": "في أي عام أُجريت أول تجربة ناجحة للانشطار النووي الذي تنقسم فيه نواة الذرة إلى نواتين أصغر؟",
+  "options": [
+   "1936",
+   "1938",
+   "1934",
+   "1932"
+  ],
+  "answer": 1,
+  "explanation": "اكتشف الكيميائيان الألمانيان أوتو هان وفريتز شتراسمان الانشطار النووي في ديسمبر 1938 عند قذف اليورانيوم بالنيوترونات. وفسرت ليزا مايتنر وأوتو فريش النتائج فيزيائيًا مطلع عام 1939.",
+  "changes": "Restructured question; removed Latin commas.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0706",
+  "verdict": "fixed",
+  "question": "ما العضو الذي يرشح الدم ويخلصه من الفضلات على شكل بول؟",
+  "options": [
+   "المرارة",
+   "الكليتان",
+   "الكبد",
+   "البنكرياس"
+  ],
+  "answer": 1,
+  "explanation": "تُرشح الكليتان الدم باستمرار عبر ملايين الوحدات الدقيقة المسماة النفرونات وتطرح الفضلات في البول. وتُرشحان نحو 180 لترًا من الدم يوميًا يُعاد امتصاص معظمها.",
+  "changes": "Original wording was ambiguous (the liver also cleans blood); specified filtration into urine.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0707",
+  "verdict": "fixed",
+  "question": "ما العضو الذي يتصل بالرئتين مباشرة عبر الشرايين والأوردة الرئوية؟",
+  "options": [
+   "المريء",
+   "المعدة",
+   "الأمعاء",
+   "القلب"
+  ],
+  "answer": 3,
+  "explanation": "يضخ البطين الأيمن الدم إلى الرئتين عبر الشريان الرئوي، ثم يعود الدم المؤكسج إلى الأذين الأيسر عبر الأوردة الرئوية. وتُسمى هذه الحلقة الدورة الدموية الصغرى.",
+  "changes": "ANSWER CHANGED from المريء (not connected to the lungs) to القلب; clarified the connection in the question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0708",
+  "verdict": "ok",
+  "question": "ما المركب الكيميائي المعروف باسم فيتامين سي؟",
+  "options": [
+   "حمض الهيالورونيك",
+   "حمض الأسكوربيك",
+   "حمض أسيتيل الساليسيليك",
+   "حمض أمينوبنزويك"
+  ],
+  "answer": 1,
+  "explanation": "فيتامين سي هو حمض الأسكوربيك، وقد اشتق اسمه من قدرته على منع مرض الإسقربوط. أما حمض أسيتيل الساليسيليك فهو الاسم الكيميائي للأسبرين.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0709",
+  "verdict": "fixed",
+  "question": "أي من رواد الفضاء الثلاثة في مهمة أبولو 11 بقي في وحدة القيادة بينما هبط الآخران على القمر؟",
+  "options": [
+   "مايكل كولينز",
+   "إدوين باز ألدرين",
+   "نيل أرمسترونغ",
+   "جون غلين"
+  ],
+  "answer": 0,
+  "explanation": "بقي مايكل كولينز يدور حول القمر في وحدة القيادة كولومبيا بينما هبط أرمسترونغ وألدرين بالوحدة القمرية. وقد كان كولينز مسؤولًا عن إعادة الالتحام بهما والعودة إلى الأرض.",
+  "changes": "Shortened astronaut names; added 4th option (John Glenn, not on Apollo 11); minor rewording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0710",
+  "verdict": "ok",
+  "question": "ما وحدة قياس الضغط التي تساوي نيوتن لكل متر مربع؟",
+  "options": [
+   "الجول",
+   "النيوتن",
+   "الواط",
+   "الباسكال"
+  ],
+  "answer": 3,
+  "explanation": "الباسكال وحدة الضغط في النظام الدولي ويساوي قوة نيوتن واحد موزعة على متر مربع. أما الجول فوحدة الطاقة والواط وحدة القدرة والنيوتن وحدة القوة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0711",
+  "verdict": "fixed",
+  "question": "كم عدد الكوكبات النجمية المعترف بها رسميًا من الاتحاد الفلكي الدولي؟",
+  "options": [
+   "100",
+   "88",
+   "44",
+   "66"
+  ],
+  "answer": 1,
+  "explanation": "اعتمد الاتحاد الفلكي الدولي عام 1922 قائمة تضم 88 كوكبة نجمية تغطي السماء كلها. وحُددت حدودها الرسمية بدقة عام 1930.",
+  "changes": "Removed English term; specified IAU.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0712",
+  "verdict": "fixed",
+  "question": "كم عدد الفقرات التي يتكون منها العمود الفقري للطفل حديث الولادة؟",
+  "options": [
+   "24",
+   "33",
+   "26",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "يولد الإنسان بنحو 33 فقرة منفصلة في العمود الفقري. ومع النمو تلتحم فقرات العجز والعصعص فيصبح عدد عظام العمود الفقري لدى البالغ 26 عظمة.",
+  "changes": "Clarified 'newborn' (adult count is 26, which is also an option).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0713",
+  "verdict": "fixed",
+  "question": "في عام 2009 تولى الطبيب توماس فريدن إدارة أي وكالة صحية أمريكية يقع مقرها في أتلانتا؟",
+  "options": [
+   "مايو كلينيك",
+   "مراكز مكافحة الأمراض والوقاية منها (CDC)",
+   "هيئة الغذاء والدواء",
+   "جمعية الرئة الأمريكية"
+  ],
+  "answer": 1,
+  "explanation": "عُين توماس فريدن مديرًا لمراكز مكافحة الأمراض والوقاية منها عام 2009 واستمر حتى 2017. وتتبع هذه المراكز وزارة الصحة والخدمات الإنسانية الأمريكية ومقرها قرب مدينة أتلانتا بولاية جورجيا.",
+  "changes": "Converted statement to a question; shortened; corrected CDC Arabic name.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0714",
+  "verdict": "fixed",
+  "question": "بإضافة أي مادة يمكن إزالة العسر الدائم للماء؟",
+  "options": [
+   "كبريتات الصوديوم",
+   "كلوريد الصوديوم",
+   "كبريتات الكالسيوم",
+   "كربونات الصوديوم"
+  ],
+  "answer": 3,
+  "explanation": "تتفاعل كربونات الصوديوم المعروفة بصودا الغسيل مع أملاح الكالسيوم والمغنيسيوم الذائبة فتُرسبها على شكل كربونات غير ذائبة. ولا يزول العسر الدائم بالغليان بخلاف العسر المؤقت.",
+  "changes": "Converted to a question; replaced 'sodium phosphate' (also used to soften water, so arguably correct) with calcium sulfate (a cause of permanent hardness).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0715",
+  "verdict": "fixed",
+  "question": "ما العَرَض المميز لبعض أنواع مرض البرفيرية؟",
+  "options": [
+   "ضعف السمع",
+   "اسوداد الأظافر",
+   "حساسية الجلد الشديدة لضوء الشمس",
+   "فقدان حاسة الشم"
+  ],
+  "answer": 2,
+  "explanation": "تتراكم في البرفيرية مركبات البورفيرين في الجلد فتتفاعل مع ضوء الشمس مسببة حروقًا وتقرحات. وقد رُبط هذا المرض في بعض الحكايات الشعبية بأسطورة مصاصي الدماء دون أساس علمي.",
+  "changes": "ANSWER FIXED: marked answer 'drinking blood' is a myth, not a symptom. Rewrote options with the real hallmark symptom (photosensitivity) and clearly wrong options; fixed spelling البروفيريا -> البرفيرية.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0716",
+  "verdict": "fixed",
+  "question": "ما العلم الذي يدرس توقيت الظواهر الدورية في حياة النبات كالإزهار وتساقط الأوراق وعلاقتها بالمناخ؟",
+  "options": [
+   "علم الفينولوجيا",
+   "الجيولوجيا",
+   "علم الأحياء الدقيقة",
+   "علم الحفريات"
+  ],
+  "answer": 0,
+  "explanation": "الفينولوجيا هو علم الظواهر الموسمية الذي يدرس مواعيد الأحداث الدورية في حياة النباتات والحيوانات. ويُستخدم اليوم لرصد آثار التغير المناخي على مواعيد الإزهار والهجرة.",
+  "changes": "Original question was vague (biology also studies plant changes); specified periodic events; replaced علم الأحياء with علم الحفريات; fixed space before ؟.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0717",
+  "verdict": "fixed",
+  "question": "أطلس هو أحد أقمار أي كوكب؟",
+  "options": [
+   "أورانوس",
+   "نبتون",
+   "زحل",
+   "المريخ"
+  ],
+  "answer": 2,
+  "explanation": "أطلس قمر صغير يدور قرب الحافة الخارجية لحلقة زحل A، واكتُشف عام 1980 من صور مسبار فوياجر. ويتميز بشكله الذي يشبه الصحن الطائر.",
+  "changes": "Removed meaningless word يابس.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0718",
+  "verdict": "fixed",
+  "question": "أي المعادن التالية يُعد الحليب منزوع الدسم مصدرًا جيدًا له؟",
+  "options": [
+   "الكالسيوم",
+   "الحديد",
+   "النحاس",
+   "المنغنيز"
+  ],
+  "answer": 0,
+  "explanation": "لا تؤثر إزالة الدسم في محتوى الحليب من الكالسيوم لأنه يوجد في الجزء غير الدهني. أما فيتامين أ فيُزال مع الدسم ولذلك يُدعّم به الحليب منزوع الدسم في كثير من الدول.",
+  "changes": "Converted true/false into a 4-option question; the original statement was only true for fortified milk (vitamin A is removed with the fat).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0719",
+  "verdict": "fixed",
+  "question": "كم عدد ضربات القلب الطبيعي في الدقيقة الواحدة للشخص البالغ أثناء الراحة؟",
+  "options": [
+   "ما بين 50 إلى 70 ضربة",
+   "ما بين 40 إلى 80 ضربة",
+   "ما بين 60 إلى 100 ضربة",
+   "ما بين 70 إلى 90 ضربة"
+  ],
+  "answer": 2,
+  "explanation": "يتراوح المعدل الطبيعي لنبض البالغ أثناء الراحة بين 60 و100 ضربة في الدقيقة. وقد ينخفض لدى الرياضيين المدربين إلى نحو 40 ضربة دون أن يدل ذلك على مرض.",
+  "changes": "Added 'normal at rest'; fixed مابين -> ما بين and الى -> إلى.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0720",
+  "verdict": "fixed",
+  "question": "ما الذي يشكل دلتا النيل؟",
+  "options": [
+   "تراكم ترسبات النهر",
+   "تحولات جيولوجية",
+   "اندماج مياه النيل بمياه المحيط",
+   "نشاط بركاني قديم"
+  ],
+  "answer": 0,
+  "explanation": "تتكون الدلتا عندما يُرسب النهر الطمي الذي يحمله عند مصبه في البحر فتتراكم الرواسب على شكل مثلث. ويصب النيل في البحر المتوسط شمال القاهرة عبر فرعي دمياط ورشيد.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0721",
+  "verdict": "ok",
+  "question": "ماذا يعني الاختصار DNA؟",
+  "options": [
+   "أدينوسين ثلاثي الفوسفات",
+   "الحمض الأميني",
+   "الحمض النووي الريبي منقوص الأكسجين",
+   "الحمض النووي الريبي"
+  ],
+  "answer": 2,
+  "explanation": "DNA اختصار Deoxyribonucleic Acid أي الحمض النووي الريبي منقوص الأكسجين الذي يحمل المعلومات الوراثية. أما الحمض النووي الريبي فاختصاره RNA ويختلف عنه في نوع السكر.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0722",
+  "verdict": "ok",
+  "question": "ممّ يتكوّن أيون الهيدروجين الموجب (H⁺) في أبسط صوره؟",
+  "options": [
+   "نيوترون واحد",
+   "بروتون واحد",
+   "إلكترون واحد",
+   "بروتون وإلكترون"
+  ],
+  "answer": 1,
+  "explanation": "تتكون ذرة الهيدروجين العادية من بروتون وإلكترون، وعندما تفقد الإلكترون يبقى بروتون واحد هو أيون H⁺. ولذلك يُطلق على هذا الأيون في الكيمياء اسم البروتون.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0723",
+  "verdict": "fixed",
+  "question": "ما اسم الطبقة الخارجية للأرض التي نعيش عليها؟",
+  "options": [
+   "الوشاح (المانتل)",
+   "اللب الخارجي",
+   "القشرة",
+   "اللب الداخلي"
+  ],
+  "answer": 2,
+  "explanation": "القشرة هي الطبقة الصخرية الخارجية للأرض وأرقّ طبقاتها، إذ يتراوح سمكها بين نحو 5 كيلومترات تحت المحيطات و70 كيلومترًا تحت الجبال. ويليها الوشاح ثم اللب الخارجي ثم اللب الداخلي.",
+  "changes": "Clarified ambiguous wording ('closest layer to the Earth'); replaced vague options الباطن/النواة with standard layer names.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0724",
+  "verdict": "fixed",
+  "question": "ما الذي يُعتقد أنه يسبب تمدد الكون بمعدل متسارع؟",
+  "options": [
+   "الطاقة المظلمة",
+   "المادة المظلمة",
+   "الإشعاع الكوني الخلفي",
+   "الثقوب السوداء"
+  ],
+  "answer": 0,
+  "explanation": "يفترض العلماء وجود الطاقة المظلمة لتفسير تسارع تمدد الكون الذي اكتُشف عام 1998 من رصد المستعرات العظمى البعيدة. وتُشكل الطاقة المظلمة وفق التقديرات نحو 68% من محتوى الكون.",
+  "changes": "Reworded (dark energy is a hypothesis); replaced circular option التمدد الكوني; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0725",
+  "verdict": "fixed",
+  "question": "من هو صاحب نظرية النسبية الخاصة؟",
+  "options": [
+   "آيزاك نيوتن",
+   "غاليليو غاليلي",
+   "ألبرت أينشتاين",
+   "ماكس بلانك"
+  ],
+  "answer": 2,
+  "explanation": "نشر ألبرت أينشتاين نظرية النسبية الخاصة عام 1905 وبيّن فيها أن سرعة الضوء ثابتة لجميع المراقبين. ومن نتائجها المعادلة الشهيرة التي تربط الكتلة بالطاقة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0726",
+  "verdict": "fixed",
+  "question": "ما اسم العملية التي يندمج فيها الحيوان المنوي والبويضة لتكوين الزيجوت؟",
+  "options": [
+   "الانقسام المنصف",
+   "التخصيب",
+   "الانقسام الخلوي",
+   "التبرعم"
+  ],
+  "answer": 1,
+  "explanation": "التخصيب هو اندماج نواة الحيوان المنوي بنواة البويضة لتكوين خلية واحدة تُسمى الزيجوت. ويحمل الزيجوت نصف صفاته الوراثية من الأب ونصفها من الأم.",
+  "changes": "Fixed wording of question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0727",
+  "verdict": "fixed",
+  "question": "ما الغاز النبيل الأكثر استخدامًا في المصابيح المتوهجة لحماية الفتيل من التأكسد؟",
+  "options": [
+   "النيون",
+   "الأرجون",
+   "الرادون",
+   "الهيليوم"
+  ],
+  "answer": 1,
+  "explanation": "يُملأ المصباح المتوهج غالبًا بالأرجون لأنه خامل ورخيص فيمنع احتراق فتيل التنجستن ويبطئ تبخره. ويُعد الأرجون أكثر الغازات النبيلة وفرة في الغلاف الجوي.",
+  "changes": "Replaced krypton (also used in some incandescent bulbs, so arguably correct) with radon; added 'most used'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0728",
+  "verdict": "fixed",
+  "question": "ماذا يُسمى المبدأ الذي ينص على أن ضغط كمية معينة من الغاز عند درجة حرارة ثابتة يتناسب عكسيًا مع حجمه؟",
+  "options": [
+   "قانون شارل",
+   "قانون بويل",
+   "قانون أفوجادرو",
+   "قانون هوك"
+  ],
+  "answer": 1,
+  "explanation": "صاغ روبرت بويل هذا القانون عام 1662، ويعني أن مضاعفة الضغط على الغاز تقلل حجمه إلى النصف عند ثبات الحرارة. أما قانون شارل فيربط الحجم بدرجة الحرارة عند ثبات الضغط.",
+  "changes": "Slight grammar fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0729",
+  "verdict": "fixed",
+  "question": "ما الجزيء الذي يحمل الأحماض الأمينية إلى الريبوسوم في عملية تصنيع البروتين؟",
+  "options": [
+   "mRNA",
+   "tRNA",
+   "rRNA",
+   "DNA"
+  ],
+  "answer": 1,
+  "explanation": "ينقل الحمض النووي الريبي الناقل tRNA كل حمض أميني إلى الريبوسوم ويطابقه مع الشفرة الموجودة على mRNA. وأما rRNA فهو المكون الأساسي لبنية الريبوسوم نفسه.",
+  "changes": "Added 4th option; ما هو -> ما.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0730",
+  "verdict": "fixed",
+  "question": "من اكتشف البنسلين، أول مضاد حيوي في العالم؟",
+  "options": [
+   "توماس إديسون",
+   "لويس باستور",
+   "ألكسندر فليمنغ",
+   "إدوارد جينر"
+  ],
+  "answer": 2,
+  "explanation": "اكتشف ألكسندر فليمنغ البنسلين عام 1928 عندما لاحظ أن فطر البنسليوم يمنع نمو البكتيريا. وحصل على جائزة نوبل في الطب عام 1945 مع فلوري وتشين.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0731",
+  "verdict": "fixed",
+  "question": "ما القانون الذي ينص على أن الطاقة لا تفنى ولا تُستحدث من العدم، بل تتحول من شكل إلى آخر؟",
+  "options": [
+   "قانون بقاء الشحنة",
+   "قانون حفظ الطاقة",
+   "قانون نيوتن الثاني",
+   "قانون أوم"
+  ],
+  "answer": 1,
+  "explanation": "ينص قانون حفظ الطاقة على أن مجموع الطاقة في نظام معزول يبقى ثابتًا وإن تغيرت أشكالها. ومثال ذلك تحول الطاقة الكيميائية في الوقود إلى طاقة حرارية وحركية.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0732",
+  "verdict": "fixed",
+  "question": "ما الاسم الكيميائي للمادة المتفجرة المعروفة بالاختصار TNT؟",
+  "options": [
+   "النيتروجين",
+   "التيتانيوم",
+   "الترينيتروتولوين",
+   "نترات الأمونيوم"
+  ],
+  "answer": 2,
+  "explanation": "TNT اختصار ثلاثي نيترو التولوين، وهو مركب عضوي وليس عنصرًا كيميائيًا. ويُستخدم مقياسًا لقوة الانفجارات فيُقال إن قنبلة تعادل كذا طنًا من TNT.",
+  "changes": "TNT is a compound, not an element: reworded question; removed Latin quotes; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0733",
+  "verdict": "fixed",
+  "question": "ما الوحدة القياسية للتردد في النظام الدولي للوحدات؟",
+  "options": [
+   "أمبير",
+   "هرتز",
+   "واط",
+   "نيوتن"
+  ],
+  "answer": 1,
+  "explanation": "الهرتز يساوي دورة واحدة في الثانية، وسُمي باسم الفيزيائي الألماني هاينريش هرتز. أما الأمبير فوحدة التيار الكهربائي والواط وحدة القدرة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0734",
+  "verdict": "fixed",
+  "question": "ما الفلز الذي يمتلك أعلى درجة انصهار بين جميع الفلزات؟",
+  "options": [
+   "الحديد",
+   "التنجستن",
+   "النيوبيوم",
+   "الرصاص"
+  ],
+  "answer": 1,
+  "explanation": "ينصهر التنجستن عند نحو 3422 درجة مئوية، وهي أعلى درجة انصهار بين الفلزات. ولهذا استُخدم في صنع فتائل المصابيح المتوهجة.",
+  "changes": "Carbon (option) is often cited as having the highest melting/sublimation point of all elements, making the original ambiguous; restricted to metals and replaced carbon with iron; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0735",
+  "verdict": "fixed",
+  "question": "ماذا تُسمى العملية التي يتحول فيها الغاز مباشرة إلى صلب دون المرور بالحالة السائلة؟",
+  "options": [
+   "الترسب (التسامي العكسي)",
+   "التبخر",
+   "التكاثف",
+   "الانصهار"
+  ],
+  "answer": 0,
+  "explanation": "الترسب هو العملية العكسية للتسامي، إذ يتحول فيها بخار الماء مثلًا إلى جليد مباشرة. ومن أمثلته تكوّن الصقيع على الأسطح في الليالي الباردة.",
+  "changes": "ANSWER FIXED: gas-to-solid is deposition, not sublimation (solid-to-gas); corrected option text; fixed يُسمى -> تُسمى; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0736",
+  "verdict": "fixed",
+  "question": "من أبرز العلماء الذين طوروا نظرية الأوتار الفائقة التي تفترض أبعادًا إضافية للزمكان؟",
+  "options": [
+   "ستيفن هوكينج",
+   "جون شوارتز",
+   "ألبرت أينشتاين",
+   "نيلز بور"
+  ],
+  "answer": 1,
+  "explanation": "أسهم الفيزيائي الأمريكي جون شوارتز مع مايكل غرين عام 1984 في إثبات اتساق نظرية الأوتار الفائقة رياضيًا، فيما عُرف بالثورة الأولى للأوتار الفائقة. وتفترض النظرية أن الجسيمات الأساسية أوتار دقيقة مهتزة في عشرة أبعاد.",
+  "changes": "ANSWER FIXED: Michio Kaku did not propose superstring theory (he is known for string field theory and popularization); replaced with John Schwarz, a founder of superstring theory; reworded since no single proposer; fixed grammar بُعداً إضافية; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0737",
+  "verdict": "fixed",
+  "question": "ما الظاهرة التي تحدث عندما ترتد الموجة الضوئية عن السطح الفاصل بين وسطين مختلفين؟",
+  "options": [
+   "الانكسار",
+   "التشتت",
+   "الانعكاس",
+   "الحيود"
+  ],
+  "answer": 2,
+  "explanation": "الانعكاس هو ارتداد الضوء عن السطح الفاصل، وتكون زاوية السقوط فيه مساوية لزاوية الانعكاس. وعليه تعتمد المرايا في تكوين الصور.",
+  "changes": "Rephrased to avoid giving the answer in the question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0738",
+  "verdict": "fixed",
+  "question": "ما الجزء من الخلية العصبية المتخصص في استقبال الإشارات من الخلايا العصبية الأخرى؟",
+  "options": [
+   "المحور العصبي",
+   "الغمد المياليني",
+   "التغصنات",
+   "نهايات المحور العصبي"
+  ],
+  "answer": 2,
+  "explanation": "التغصنات تفرعات قصيرة تستقبل الإشارات من الخلايا العصبية الأخرى وتنقلها إلى جسم الخلية. أما المحور العصبي فينقل الإشارة بعيدًا عن جسم الخلية.",
+  "changes": "Replaced 'cell body' (it can also receive synaptic input) with myelin sheath; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0739",
+  "verdict": "fixed",
+  "question": "ما الاسم الذي يُطلق على زيادة حجم العضلات نتيجة نمو أليافها بعد التمرين المنتظم؟",
+  "options": [
+   "التضخم العضلي",
+   "الضمور العضلي",
+   "تضخم القلب",
+   "التليف العضلي"
+  ],
+  "answer": 0,
+  "explanation": "التضخم العضلي هو زيادة حجم الألياف العضلية نتيجة تمارين المقاومة وبناء بروتينات جديدة. وعكسه الضمور العضلي الذي يحدث عند قلة الحركة.",
+  "changes": "Replaced 'cell hypertrophy' (arguably also correct) with muscle atrophy; shortened question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0740",
+  "verdict": "fixed",
+  "question": "من العالم الذي قدّم النموذج الشمسي المركزي للنظام الشمسي في كتابه المنشور عام 1543؟",
+  "options": [
+   "غاليليو غاليلي",
+   "نيكولاس كوبرنيكوس",
+   "يوهانس كبلر",
+   "بطليموس"
+  ],
+  "answer": 1,
+  "explanation": "نشر كوبرنيكوس كتابه في دورات الأجرام السماوية عام 1543 وجعل فيه الشمس مركزًا تدور حوله الأرض والكواكب. وقد أيد غاليليو وكبلر هذا النموذج لاحقًا وطوّراه بالأرصاد والقوانين.",
+  "changes": "Reworded: 'discovered' is inaccurate and Aristarchus proposed heliocentrism earlier; specified 1543 book; fixed Kepler spelling; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0741",
+  "verdict": "fixed",
+  "question": "ما نوع التفاعلات النووية التي تولّد طاقة الشمس؟",
+  "options": [
+   "الانشطار النووي",
+   "الاندماج النووي",
+   "التفاعل الكيميائي",
+   "احتراق الغازات"
+  ],
+  "answer": 1,
+  "explanation": "تندمج نوى الهيدروجين في قلب الشمس لتكوين الهيليوم، ويتحول جزء من الكتلة إلى طاقة هائلة. ويحدث ذلك عند درجة حرارة تبلغ نحو 15 مليون درجة مئوية.",
+  "changes": "Question contained the answer; reworded; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0742",
+  "verdict": "fixed",
+  "question": "ما الغاز الذي يمتص معظم الأشعة فوق البنفسجية الضارة في طبقة الستراتوسفير؟",
+  "options": [
+   "ثاني أكسيد الكربون",
+   "النيتروجين",
+   "الأوزون",
+   "الأرجون"
+  ],
+  "answer": 2,
+  "explanation": "يمتص الأوزون معظم الأشعة فوق البنفسجية من النوع B وجميع النوع C تقريبًا فيحمي الكائنات الحية. وقد تضررت طبقة الأوزون بفعل مركبات الكلوروفلوروكربون قبل حظرها ببروتوكول مونتريال.",
+  "changes": "Replaced oxygen (O2 also absorbs some UV) with nitrogen; reworded; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0743",
+  "verdict": "fixed",
+  "question": "ما القانون الذي ينص على أن لكل فعل رد فعل مساوٍ له في القوة ومعاكس له في الاتجاه؟",
+  "options": [
+   "قانون الجاذبية العام",
+   "القانون الثاني لنيوتن",
+   "القانون الثالث لنيوتن",
+   "القانون الأول لنيوتن"
+  ],
+  "answer": 2,
+  "explanation": "القانون الثالث لنيوتن يعني أن القوى تنشأ دائمًا في أزواج متساوية ومتعاكسة بين جسمين. وعليه يعتمد اندفاع الصواريخ إذ تدفع الغازات للخلف فتندفع هي للأمام.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0744",
+  "verdict": "fixed",
+  "question": "ما اسم العملية التي تنقسم فيها الخلية حقيقية النواة إلى خليتين متطابقتين جينيًا؟",
+  "options": [
+   "الانقسام المنصف",
+   "الاندماج الخلوي",
+   "الانقسام المتساوي",
+   "الإخصاب"
+  ],
+  "answer": 2,
+  "explanation": "ينتج الانقسام المتساوي خليتين تحمل كل منهما عدد الكروموسومات نفسه الموجود في الخلية الأم. أما الانقسام المنصف فينتج أمشاجًا تحمل نصف عدد الكروموسومات.",
+  "changes": "Replaced 'direct division' (amitosis also yields two cells, arguable) with cell fusion; specified eukaryotic; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0745",
+  "verdict": "fixed",
+  "question": "من هو مكتشف الأشعة السينية؟",
+  "options": [
+   "ماري كوري",
+   "ويلهلم كونراد رونتجن",
+   "توماس إديسون",
+   "ألبرت أينشتاين"
+  ],
+  "answer": 1,
+  "explanation": "اكتشف الفيزيائي الألماني رونتجن الأشعة السينية عام 1895 أثناء تجاربه على أنابيب التفريغ. ونال بفضلها أول جائزة نوبل في الفيزياء عام 1901.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0746",
+  "verdict": "fixed",
+  "question": "ما المبدأ الذي ينص على أنه لا يمكن لإلكترونين في الذرة نفسها أن يتطابقا في أعداد الكم الأربعة؟",
+  "options": [
+   "قاعدة هوند",
+   "مبدأ باولي للاستبعاد",
+   "قاعدة الثمانيات",
+   "مبدأ أوفباو"
+  ],
+  "answer": 1,
+  "explanation": "وضع فولفغانغ باولي هذا المبدأ عام 1925، ويترتب عليه أن المدار الواحد لا يتسع لأكثر من إلكترونين متعاكسين في اتجاه الدوران المغزلي. وقد نال باولي جائزة نوبل في الفيزياء عام 1945.",
+  "changes": "Original question named the answer (tautological); reworded to the principle's statement; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0747",
+  "verdict": "fixed",
+  "question": "ما اسم العملية التي يتحول فيها الماء من الحالة السائلة إلى الغازية عند درجة حرارة أقل من نقطة الغليان؟",
+  "options": [
+   "التبخر",
+   "التكاثف",
+   "التجمد",
+   "التسامي"
+  ],
+  "answer": 0,
+  "explanation": "التبخر يحدث على سطح السائل في أي درجة حرارة عندما تكتسب بعض الجزيئات طاقة كافية للإفلات. ويزداد معدله بارتفاع الحرارة وهبوب الرياح وانخفاض الرطوبة.",
+  "changes": "الجليد (not a process) -> التجمد; shortened; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0748",
+  "verdict": "fixed",
+  "question": "ما الجزيء الذي يُعد حامل الطاقة الأساسي في الخلايا الحية؟",
+  "options": [
+   "الأدينوزين ثلاثي الفوسفات (ATP)",
+   "الجلوكوز",
+   "الحمض النووي",
+   "الكوليسترول"
+  ],
+  "answer": 0,
+  "explanation": "يخزن جزيء ATP الطاقة في روابط الفوسفات ويطلقها عند تحوله إلى ADP لتشغيل العمليات الخلوية. ويُنتج معظمه في الميتوكوندريا أثناء التنفس الخلوي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0749",
+  "verdict": "fixed",
+  "question": "من صاغ نظرية الانفجار العظيم لأصل الكون؟",
+  "options": [
+   "إسحاق نيوتن",
+   "جورج لومتر",
+   "ستيفن هوكينج",
+   "نيكولا تسلا"
+  ],
+  "answer": 1,
+  "explanation": "اقترح الكاهن والفيزيائي البلجيكي جورج لومتر عام 1931 فكرة الذرة البدائية التي نشأ منها الكون. وقد صاغ الفلكي فريد هويل لاحقًا اسم الانفجار العظيم ساخرًا من الفكرة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0750",
+  "verdict": "fixed",
+  "question": "ما الوحدة الدولية لقياس كثافة الفيض المغناطيسي؟",
+  "options": [
+   "فاراد",
+   "تيسلا",
+   "أمبير",
+   "فولت"
+  ],
+  "answer": 1,
+  "explanation": "التسلا وحدة كثافة الفيض المغناطيسي في النظام الدولي، وسُميت باسم المخترع نيكولا تسلا. أما الفاراد فوحدة السعة الكهربائية والأمبير وحدة التيار.",
+  "changes": "'Magnetic intensity' is ambiguous (field strength H is measured in A/m); specified magnetic flux density; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0751",
+  "verdict": "fixed",
+  "question": "ما اسم الظاهرة التي يولّد فيها مرور التيار الكهربائي مجالًا مغناطيسيًا حول الموصل؟",
+  "options": [
+   "التأثير الكهروضوئي",
+   "الأثر المغناطيسي للتيار الكهربائي",
+   "الانكسار",
+   "التحليل الكهربائي"
+  ],
+  "answer": 1,
+  "explanation": "اكتشف هانز أورستد عام 1820 أن التيار الكهربائي يحرف إبرة البوصلة، مثبتًا أن التيار يولد مجالًا مغناطيسيًا. أما الحث الكهرومغناطيسي فهو العكس إذ يولد المجال المغناطيسي المتغير تيارًا كهربائيًا.",
+  "changes": "ANSWER FIXED: electromagnetic induction is the reverse effect (changing magnetic field induces current); corrected the option text; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0752",
+  "verdict": "fixed",
+  "question": "ما العملية التي تحول بها النباتات الخضراء ثاني أكسيد الكربون والماء إلى سكر وأكسجين؟",
+  "options": [
+   "التنفس الخلوي",
+   "التمثيل الضوئي",
+   "الهضم",
+   "النتح"
+  ],
+  "answer": 1,
+  "explanation": "تستخدم النباتات طاقة ضوء الشمس الممتصة بالكلوروفيل لصنع الجلوكوز من ثاني أكسيد الكربون والماء. وتطلق الأكسجين ناتجًا ثانويًا لهذه العملية.",
+  "changes": "Fixed wording النباتات الضوئية; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0753",
+  "verdict": "fixed",
+  "question": "ما العنصر الكيميائي الذي رمزه Fe؟",
+  "options": [
+   "الفلور",
+   "الحديد",
+   "النيون",
+   "الفضة"
+  ],
+  "answer": 1,
+  "explanation": "الرمز Fe مأخوذ من الاسم اللاتيني للحديد Ferrum. والحديد أكثر العناصر وفرة في الأرض من حيث الكتلة لتركزه في لبها.",
+  "changes": "Simplified wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0754",
+  "verdict": "fixed",
+  "question": "من العالم الذي اقترح عام 1905 أن الضوء يتكون من كمّات من الطاقة سُميت لاحقًا بالفوتونات؟",
+  "options": [
+   "مايكل فاراداي",
+   "ألبرت أينشتاين",
+   "غاليليو غاليلي",
+   "توماس يونغ"
+  ],
+  "answer": 1,
+  "explanation": "فسر أينشتاين التأثير الكهروضوئي عام 1905 بافتراض أن الضوء يتكون من كمّات من الطاقة. وقد نال جائزة نوبل في الفيزياء عام 1921 عن هذا التفسير.",
+  "changes": "Newton (option) did propose a corpuscular theory of light, making it arguable; replaced with Faraday, added 1905 to question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0755",
+  "verdict": "fixed",
+  "question": "ما القانون الذي ينص على أن التيار الكهربائي المار في موصل يتناسب طرديًا مع الجهد المطبق عليه؟",
+  "options": [
+   "قانون أوم",
+   "قانون كولوم",
+   "قانون فاراداي",
+   "قانون بويل"
+  ],
+  "answer": 0,
+  "explanation": "ينص قانون أوم على أن الجهد يساوي التيار مضروبًا في المقاومة عند ثبات درجة الحرارة. وسُمي باسم الفيزيائي الألماني جورج سيمون أوم.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0756",
+  "verdict": "fixed",
+  "question": "ما اسم الجهاز المستخدم لقياس الضغط الجوي؟",
+  "options": [
+   "الثرمومتر",
+   "البارومتر",
+   "الهيغرومتر",
+   "الأنيمومتر"
+  ],
+  "answer": 1,
+  "explanation": "البارومتر يقيس الضغط الجوي، وقد اخترع الإيطالي توريشيلي البارومتر الزئبقي عام 1643. ويُستخدم في التنبؤ بالطقس لأن انخفاض الضغط يدل غالبًا على قدوم العواصف.",
+  "changes": "Options repeated the question wording; replaced with instrument names; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0757",
+  "verdict": "fixed",
+  "question": "ما الجزء من النبات الذي يحدث فيه معظم النتح؟",
+  "options": [
+   "الجذور",
+   "الساق",
+   "الأوراق",
+   "الأزهار"
+  ],
+  "answer": 2,
+  "explanation": "يحدث معظم النتح عبر الثغور الموجودة على سطح الأوراق حيث يتبخر الماء إلى الهواء. ويساعد النتح على سحب الماء والأملاح من الجذور إلى أعلى النبات.",
+  "changes": "Clarified term (التبخر النتحي includes soil evaporation); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0758",
+  "verdict": "fixed",
+  "question": "ما نوع الطاقة المخزنة في الزنبرك أو الشريط المطاطي المشدود؟",
+  "options": [
+   "الطاقة الحركية",
+   "الطاقة الكامنة المرنة",
+   "الطاقة الكيميائية",
+   "الطاقة النووية"
+  ],
+  "answer": 1,
+  "explanation": "تُخزن الطاقة الكامنة المرنة في الأجسام عند شدها أو ضغطها وتتحرر عند عودتها إلى شكلها الأصلي. ومن أمثلتها طاقة القوس المشدود قبل إطلاق السهم.",
+  "changes": "Grammar fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0759",
+  "verdict": "fixed",
+  "question": "من العالم الذي اقترح نظرية الانجراف القاري عام 1912، وهي أساس نظرية الصفائح التكتونية؟",
+  "options": [
+   "ألفريد فيغنر",
+   "تشارلز داروين",
+   "جورج كوفييه",
+   "جيمس واط"
+  ],
+  "answer": 0,
+  "explanation": "اقترح الألماني ألفريد فيغنر أن القارات كانت كتلة واحدة سماها بانجيا ثم تباعدت تدريجيًا. وقد تطورت فكرته في ستينيات القرن العشرين إلى نظرية الصفائح التكتونية.",
+  "changes": "Wegener proposed continental drift, not plate tectonics itself; corrected the question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0760",
+  "verdict": "fixed",
+  "question": "ما القانون الذي ينص على أن الكتلة الكلية للمواد المتفاعلة تساوي الكتلة الكلية للمواد الناتجة؟",
+  "options": [
+   "قانون بقاء الطاقة",
+   "قانون بقاء الكتلة",
+   "قانون الجاذبية",
+   "قانون أوم"
+  ],
+  "answer": 1,
+  "explanation": "صاغ الكيميائي الفرنسي أنطوان لافوازييه قانون بقاء الكتلة في القرن الثامن عشر. ويعني أن الذرات لا تفنى في التفاعل الكيميائي بل يُعاد ترتيبها.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0761",
+  "verdict": "fixed",
+  "question": "ما الاسم الذي يُطلق على الأحافير التي تُظهر الانتقال التدريجي من شكل حياتي إلى آخر؟",
+  "options": [
+   "الأحافير الانتقالية",
+   "الأحافير الحية",
+   "الأحافير المرشدة",
+   "الأحافير الأثرية"
+  ],
+  "answer": 0,
+  "explanation": "الأحافير الانتقالية تجمع صفات مجموعتين من الكائنات، مثل أحفورة الأركيوبتركس التي تحمل صفات الزواحف والطيور. أما الأحافير المرشدة فتُستخدم لتحديد أعمار الطبقات الصخرية.",
+  "changes": "Grammar fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0762",
+  "verdict": "fixed",
+  "question": "ما الجزيء المسؤول عن لون الدم الأحمر في الفقاريات؟",
+  "options": [
+   "الكلوروفيل",
+   "الهيموغلوبين",
+   "الميلانين",
+   "الكيراتين"
+  ],
+  "answer": 1,
+  "explanation": "يحتوي الهيموغلوبين على الحديد الذي يرتبط بالأكسجين ويمنح الدم لونه الأحمر. ويوجد داخل خلايا الدم الحمراء وينقل الأكسجين من الرئتين إلى أنسجة الجسم.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0763",
+  "verdict": "fixed",
+  "question": "ما المصطلح الذي يصف قدرة الكائن الحي على تنظيم درجة حرارة جسمه الداخلية؟",
+  "options": [
+   "التمثيل الضوئي",
+   "التنظيم الحراري",
+   "التخمر",
+   "النتح"
+  ],
+  "answer": 1,
+  "explanation": "التنظيم الحراري هو قدرة الكائن على إبقاء حرارة جسمه ضمن حدود مناسبة رغم تغير حرارة البيئة. ويتم ذلك عند الإنسان بوسائل مثل التعرق والارتجاف.",
+  "changes": "توازن حراري is a physics term; corrected to التنظيم الحراري; replaced vague options (behavioral adaptation can be a form of thermoregulation) with clearly wrong ones; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0764",
+  "verdict": "fixed",
+  "question": "ما اسم العملية التي تُكوّن فيها الخلية جزيئين من DNA مطابقين للجزيء الأصلي قبل انقسامها؟",
+  "options": [
+   "النسخ",
+   "الترجمة",
+   "تضاعف DNA",
+   "الطفرة"
+  ],
+  "answer": 2,
+  "explanation": "في تضاعف DNA ينفصل شريطا الجزيء ويُبنى على كل منهما شريط جديد مكمل بمساعدة إنزيم بوليميراز DNA. أما النسخ فهو تكوين RNA من DNA والترجمة هي بناء البروتين.",
+  "changes": "Original question was garbled; rewrote clearly; removed kashida in الـDNA; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0765",
+  "verdict": "fixed",
+  "question": "من عالم الأحياء الذي اقترح نظرية التطور عن طريق الانتقاء الطبيعي مع تشارلز داروين؟",
+  "options": [
+   "جريجور مندل",
+   "ألفرد راسل والاس",
+   "توماس مالتوس",
+   "لويس باستور"
+  ],
+  "answer": 1,
+  "explanation": "توصل ألفرد راسل والاس بصورة مستقلة إلى فكرة الانتقاء الطبيعي، وعُرضت ورقته مع أعمال داروين عام 1858. وقد عمل والاس سنوات طويلة في جمع العينات في الأمازون وأرخبيل الملايو.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0766",
+  "verdict": "fixed",
+  "question": "ما الغاز الرئيسي المسؤول عن تفاقم ظاهرة الاحتباس الحراري بفعل الأنشطة البشرية؟",
+  "options": [
+   "الأكسجين",
+   "ثاني أكسيد الكربون",
+   "النيتروجين",
+   "الأرجون"
+  ],
+  "answer": 1,
+  "explanation": "ينبعث ثاني أكسيد الكربون من حرق الوقود الأحفوري وإزالة الغابات ويحبس الحرارة في الغلاف الجوي. وتشمل الغازات الدفيئة الأخرى الميثان وأكسيد النيتروز وبخار الماء.",
+  "changes": "Clarified 'human-caused' (water vapor is the largest natural greenhouse contributor); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0767",
+  "verdict": "fixed",
+  "question": "ما القاعدة التي تنص على أن الذرات تميل إلى التفاعل بحيث يصبح في غلافها الخارجي ثمانية إلكترونات؟",
+  "options": [
+   "قاعدة الثمانيات",
+   "قانون حفظ الطاقة",
+   "مبدأ عدم التيقن",
+   "قانون بويل"
+  ],
+  "answer": 0,
+  "explanation": "تميل الذرات إلى اكتساب الإلكترونات أو فقدها أو مشاركتها لتصل إلى ترتيب مستقر يشبه ترتيب الغازات النبيلة. وللقاعدة استثناءات منها الهيدروجين الذي يكتفي بإلكترونين.",
+  "changes": "Rule not law; shortened; fixed الانحفاظ; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0768",
+  "verdict": "fixed",
+  "question": "ما الجسيم من مكونات الذرة الذي لا يحمل شحنة كهربائية؟",
+  "options": [
+   "الإلكترون",
+   "البروتون",
+   "النيوترون",
+   "البوزيترون"
+  ],
+  "answer": 2,
+  "explanation": "النيوترون جسيم متعادل الشحنة يوجد في نواة الذرة مع البروتونات الموجبة. وقد اكتشفه الفيزيائي البريطاني جيمس تشادويك عام 1932.",
+  "changes": "Wording fix; added 4th option (positron is positively charged).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0769",
+  "verdict": "fixed",
+  "question": "على أي عنصر اعتمد أول تصنيف طيفي للنجوم في مرصد جامعة هارفارد حين رتّب النجوم بحسب شدة خطوطه الطيفية؟",
+  "options": [
+   "الهيليوم",
+   "الهيدروجين",
+   "الصوديوم",
+   "الحديد"
+  ],
+  "answer": 1,
+  "explanation": "رتّب فلكيو هارفارد في أواخر القرن التاسع عشر النجوم في فئات من A فما بعدها بحسب شدة خطوط الهيدروجين في أطيافها. ثم أُعيد ترتيبها لاحقًا بحسب درجة الحرارة لتصبح السلسلة المعروفة O B A F G K M.",
+  "changes": "ANSWER FIXED: sodium is not a standard for stellar temperature; original premise was unsound. Rewrote to a verifiable fact (original Harvard classes ordered by hydrogen line strength); answer now hydrogen; added 4th option. Medium because of the rewrite of an unsound question.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0770",
+  "verdict": "fixed",
+  "question": "ما الظاهرة الضوئية التي يتغير فيها اتجاه الضوء عند عبوره من وسط إلى آخر بسبب اختلاف سرعته في الوسطين؟",
+  "options": [
+   "الانكسار",
+   "الانعكاس",
+   "التشتت",
+   "الحيود"
+  ],
+  "answer": 0,
+  "explanation": "ينكسر الضوء عند انتقاله بين وسطين لأن سرعته تتغير، فتبدو الملعقة في كوب الماء مكسورة. وعلى الانكسار تعتمد العدسات في النظارات والكاميرات.",
+  "changes": "Wording fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0771",
+  "verdict": "fixed",
+  "question": "من صاحب النظرية التي تصف الجاذبية بأنها انحناء في نسيج الزمكان؟",
+  "options": [
+   "غاليليو غاليلي",
+   "إسحاق نيوتن",
+   "ألبرت أينشتاين",
+   "نيلز بور"
+  ],
+  "answer": 2,
+  "explanation": "نشر أينشتاين نظرية النسبية العامة عام 1915 وفسر فيها الجاذبية بأنها انحناء الزمكان بفعل الكتلة والطاقة. أما قانون الجذب العام فقد وضعه نيوتن عام 1687 ويصف الجاذبية قوةً بين الأجسام.",
+  "changes": "Question mixed Newton's law of universal gravitation with Einstein's curvature description; fixed to ask about general relativity; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0772",
+  "verdict": "fixed",
+  "question": "ما الهرمون النباتي المسؤول عن انحناء النبات نحو الضوء (الانتحاء الضوئي)؟",
+  "options": [
+   "الأكسين",
+   "الإيثيلين",
+   "الجبريلين",
+   "حمض الأبسيسيك"
+  ],
+  "answer": 0,
+  "explanation": "يتجمع الأكسين في الجانب المظلل من الساق فيحفز استطالة خلاياه، فينحني النبات نحو الضوء. وكان الأكسين أول هرمون نباتي يُكتشف.",
+  "changes": "Gibberellin also strongly promotes stem elongation, making the original ambiguous; asked about phototropism instead; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0773",
+  "verdict": "fixed",
+  "question": "ما اسم الطاقة الناتجة عن حركة الإلكترونات في الموصلات؟",
+  "options": [
+   "الطاقة الميكانيكية",
+   "الطاقة الحرارية",
+   "الطاقة الكهربائية",
+   "الطاقة النووية"
+  ],
+  "answer": 2,
+  "explanation": "تنتج الطاقة الكهربائية عن تدفق الإلكترونات في الموصلات مكوّنة التيار الكهربائي. ويمكن تحويلها بسهولة إلى أشكال أخرى كالضوء والحرارة والحركة.",
+  "changes": "Specified 'in conductors'; الكهرباء -> الطاقة الكهربائية; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0774",
+  "verdict": "fixed",
+  "question": "ما القانون الذي ينص على أن حجم كمية ثابتة من الغاز يتناسب عكسيًا مع الضغط الواقع عليها عند ثبوت درجة الحرارة؟",
+  "options": [
+   "قانون بويل",
+   "قانون شارل",
+   "قانون جاي-لوساك",
+   "قانون أوم"
+  ],
+  "answer": 0,
+  "explanation": "يعبر قانون بويل عن ثبات حاصل ضرب الضغط في الحجم لكمية معينة من الغاز عند ثبوت درجة حرارتها. ومن تطبيقاته عمل المضخات والمحاقن الطبية.",
+  "changes": "Fixed 'constant gas volume' wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0775",
+  "verdict": "fixed",
+  "question": "ما الجزيء الذي يعمل حاملًا للتعليمات الوراثية في خلايا جميع الكائنات الحية؟",
+  "options": [
+   "البروتين",
+   "الحمض النووي الريبي (RNA)",
+   "الحمض النووي الريبي منقوص الأكسجين (DNA)",
+   "الدهون"
+  ],
+  "answer": 2,
+  "explanation": "يحمل جزيء DNA المعلومات الوراثية في تسلسل قواعده الأربع ويُنقل من الآباء إلى الأبناء. وقد وصف واطسون وكريك بنيته الحلزونية المزدوجة عام 1953.",
+  "changes": "Specified cellular organisms (some viruses use RNA genomes); unified RNA name; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0776",
+  "verdict": "fixed",
+  "question": "ما العملية الكيميائية التي تحول الفلزات إلى أكاسيدها بفعل أكسجين الهواء؟",
+  "options": [
+   "الحت",
+   "الكربنة",
+   "التأكسد",
+   "التقطير"
+  ],
+  "answer": 2,
+  "explanation": "التأكسد تفاعل يفقد فيه الفلز إلكترونات ويتحد بالأكسجين مكونًا أكسيدًا. ومن أشهر أمثلته صدأ الحديد في وجود الماء والهواء.",
+  "changes": "Wording fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0777",
+  "verdict": "fixed",
+  "question": "من العالم الذي عُرف بأبحاثه حول النشاط الإشعاعي واكتشافه للراديوم والبولونيوم؟",
+  "options": [
+   "ماري كوري",
+   "إرنست رذرفورد",
+   "نيلز بور",
+   "ألبرت أينشتاين"
+  ],
+  "answer": 0,
+  "explanation": "اكتشفت ماري كوري مع زوجها بيير عنصري البولونيوم والراديوم عام 1898. وهي أول شخص ينال جائزتي نوبل في مجالين علميين مختلفين هما الفيزياء والكيمياء.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0778",
+  "verdict": "fixed",
+  "question": "ما الجهاز الذي يُستخدم لقياس الشحنة الكهربائية؟",
+  "options": [
+   "الأوميتر",
+   "الفولتمتر",
+   "الإلكترومتر",
+   "البارومتر"
+  ],
+  "answer": 2,
+  "explanation": "الإلكترومتر جهاز حساس لقياس الشحنة الكهربائية أو فرق الجهد دون سحب تيار يُذكر. أما الأوميتر فيقيس المقاومة الكهربائية.",
+  "changes": "Replaced galvanometer (ballistic galvanometers measure charge, arguable) with ohmmeter; spelling الكهرومتر -> الإلكترومتر; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0779",
+  "verdict": "fixed",
+  "question": "ما الكوكب المعروف بالكوكب الأحمر بسبب لونه الناتج عن أكسيد الحديد على سطحه؟",
+  "options": [
+   "الزهرة",
+   "المريخ",
+   "المشتري",
+   "زحل"
+  ],
+  "answer": 1,
+  "explanation": "يغطي سطح المريخ غبار غني بأكسيد الحديد يمنحه لونه المائل إلى الحمرة. ويضم المريخ بركان أوليمبوس مونز الذي يُعد من أعلى الجبال في المجموعة الشمسية.",
+  "changes": "Removed Latin quote marks; shortened; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0780",
+  "verdict": "fixed",
+  "question": "ماذا تُسمى رحلات الحيوانات المنتظمة لمسافات طويلة بين مناطق مختلفة بحسب الفصول؟",
+  "options": [
+   "السبات الشتوي",
+   "التكاثر",
+   "الهجرة",
+   "التمويه"
+  ],
+  "answer": 2,
+  "explanation": "الهجرة انتقال موسمي منتظم للحيوانات بحثًا عن الغذاء أو المناخ المناسب أو أماكن التكاثر. ومن أشهر أمثلتها هجرة الطيور وهجرة حيوانات النو في شرق أفريقيا.",
+  "changes": "Question contained the answer (المهاجرة); reworded; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0781",
+  "verdict": "fixed",
+  "question": "ما الكمية الفيزيائية التي تعبر عن مقدار المادة في الجسم وتُقاس بالكيلوغرام؟",
+  "options": [
+   "الحجم",
+   "الطول",
+   "الكتلة",
+   "درجة الحرارة"
+  ],
+  "answer": 2,
+  "explanation": "الكتلة مقدار ما يحتويه الجسم من مادة ووحدتها في النظام الدولي الكيلوغرام. وهي لا تتغير بتغير المكان بخلاف الوزن الذي يعتمد على الجاذبية.",
+  "changes": "Wording fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0782",
+  "verdict": "fixed",
+  "question": "ما الطاقة المتجددة المستمدة من حرارة باطن الأرض؟",
+  "options": [
+   "الطاقة الشمسية",
+   "طاقة الرياح",
+   "الطاقة الحرارية الأرضية",
+   "طاقة المد والجزر"
+  ],
+  "answer": 2,
+  "explanation": "تُستغل الطاقة الحرارية الأرضية من البخار والمياه الساخنة في باطن الأرض لتوليد الكهرباء والتدفئة. وتُعد آيسلندا من أكثر الدول اعتمادًا عليها.",
+  "changes": "الطاقة الريحية -> طاقة الرياح; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0783",
+  "verdict": "fixed",
+  "question": "ما القانون الذي ينص على أن القوة تساوي الكتلة مضروبة في التسارع؟",
+  "options": [
+   "قانون نيوتن للجاذبية",
+   "قانون نيوتن الثاني (Newton's Second Law)",
+   "قانون فاراداي",
+   "قانون أوم"
+  ],
+  "answer": 1,
+  "explanation": "يربط قانون نيوتن الثاني القوة المحصلة بتسارع الجسم وكتلته، فكلما زادت القوة زاد التسارع. ووحدة القوة في النظام الدولي هي النيوتن.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0784",
+  "verdict": "fixed",
+  "question": "ما اسم العملية التي تحول فيها الكائنات الدقيقة النفايات العضوية إلى مواد مفيدة مثل السماد؟",
+  "options": [
+   "التحلل الحيوي (Biodegradation)",
+   "الاحتراق",
+   "التبخر",
+   "التقطير"
+  ],
+  "answer": 0,
+  "explanation": "تحلل البكتيريا والفطريات المواد العضوية كبقايا الطعام والنباتات إلى مركبات أبسط تُغني التربة. ويُعرف تحويل النفايات إلى سماد بهذه الطريقة بالتسميد العضوي أو الكمبوست.",
+  "changes": "Clarified wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0785",
+  "verdict": "fixed",
+  "question": "ما العنصر الذي تُنسب إليه بطاريات الهواتف المحمولة الحديثة القابلة للشحن؟",
+  "options": [
+   "الكالسيوم",
+   "الليثيوم (Lithium)",
+   "الذهب",
+   "الكبريت"
+  ],
+  "answer": 1,
+  "explanation": "تعتمد بطاريات أيونات الليثيوم على انتقال أيونات الليثيوم بين القطبين أثناء الشحن والتفريغ. والليثيوم أخف الفلزات وزنًا مما يجعله مثاليًا للأجهزة المحمولة.",
+  "changes": "Original question was trivial and fluorine (present in Li-ion electrolyte LiPF6) was arguable; reworded and replaced fluorine; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0786",
+  "verdict": "fixed",
+  "question": "ما الجهاز الذي يُستخدم لقياس الفولتية (الجهد الكهربائي)؟",
+  "options": [
+   "الفولتميتر (Voltmeter)",
+   "الأمبيرميتر",
+   "الهيدروميتر",
+   "البارومتر"
+  ],
+  "answer": 0,
+  "explanation": "يُوصل الفولتميتر على التوازي مع العنصر المراد قياس فرق الجهد بين طرفيه. أما الأمبيرميتر فيقيس شدة التيار ويُوصل على التوالي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0787",
+  "verdict": "fixed",
+  "question": "ما الظاهرة المسؤولة عن تحلل الضوء الأبيض إلى ألوان قوس قزح؟",
+  "options": [
+   "الانعكاس",
+   "التشتت (Dispersion)",
+   "الاستقطاب",
+   "الامتصاص"
+  ],
+  "answer": 1,
+  "explanation": "يتحلل الضوء الأبيض داخل قطرات المطر لأن كل لون ينكسر بزاوية مختلفة، وتُسمى هذه الظاهرة التشتت. ويظهر قوس قزح عندما تكون الشمس خلف الراصد والمطر أمامه.",
+  "changes": "Fixed broken wording ما تُعرف; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0788",
+  "verdict": "fixed",
+  "question": "ما الاسم العلمي للعملية التي تحول بها النباتات الجلوكوز إلى طاقة؟",
+  "options": [
+   "النتح",
+   "التمثيل الضوئي",
+   "التنفس الخلوي (Cellular Respiration)",
+   "الإنبات"
+  ],
+  "answer": 2,
+  "explanation": "في التنفس الخلوي يُكسر الجلوكوز بوجود الأكسجين لإنتاج جزيئات ATP وثاني أكسيد الكربون والماء. ويحدث معظمه داخل الميتوكوندريا في خلايا النبات والحيوان.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0789",
+  "verdict": "fixed",
+  "question": "من العالم الذي اقترح نظرية النسبية العامة التي تفسر الجاذبية بأنها انحناء في الزمكان؟",
+  "options": [
+   "غاليليو غاليلي",
+   "ألبرت أينشتاين (Albert Einstein)",
+   "ماكس بلانك",
+   "نيلز بور"
+  ],
+  "answer": 1,
+  "explanation": "نشر أينشتاين النسبية العامة عام 1915، وتنبأت بانحراف الضوء قرب الأجسام الضخمة. وقد تأكد هذا التنبؤ برصد كسوف الشمس عام 1919.",
+  "changes": "Added 4th option; minor wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0790",
+  "verdict": "fixed",
+  "question": "ما المصطلح الذي يُطلق على المركبات التي لها الصيغة الجزيئية نفسها ولكن بترتيب مختلف للذرات؟",
+  "options": [
+   "النظير",
+   "المتشاكل (Isomer)",
+   "السبيكة",
+   "المحلول"
+  ],
+  "answer": 1,
+  "explanation": "المتشاكلات مركبات تتطابق في صيغتها الجزيئية وتختلف في ترتيب ذراتها فتختلف خواصها، مثل الإيثانول وثنائي ميثيل الإيثر. أما النظائر فذرات للعنصر نفسه تختلف في عدد النيوترونات.",
+  "changes": "Mistranslation fixed: المتآصل means allotrope, not isomer (allotropes would also fit the vague original wording); corrected to المتشاكل and specified molecular formula; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0791",
+  "verdict": "fixed",
+  "question": "ما طور القمر عندما يقع القمر بين الأرض والشمس؟",
+  "options": [
+   "البدر",
+   "الهلال",
+   "المحاق (New Moon)",
+   "التربيع الأول"
+  ],
+  "answer": 2,
+  "explanation": "في طور المحاق يكون وجه القمر المضيء مواجهًا للشمس فلا نرى منه شيئًا من الأرض. وفي هذا الطور فقط يمكن أن يحدث كسوف الشمس.",
+  "changes": "Wording fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0792",
+  "verdict": "fixed",
+  "question": "ما الاسم العلمي للعملية التي تتحول فيها المواد الصلبة مباشرة إلى غاز دون المرور بالحالة السائلة؟",
+  "options": [
+   "التسامي (Sublimation)",
+   "التكثيف",
+   "التبخر",
+   "الانصهار"
+  ],
+  "answer": 0,
+  "explanation": "التسامي تحول مباشر من الصلب إلى الغاز، ومن أمثلته الثلج الجاف المكون من ثاني أكسيد الكربون الصلب. ويتسامى اليود والنفثالين أيضًا عند تسخينهما.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0793",
+  "verdict": "fixed",
+  "question": "ما العنصر الكيميائي الذي يشكل معظم كتلة الشمس؟",
+  "options": [
+   "الهيليوم (Helium)",
+   "الهيدروجين (Hydrogen)",
+   "الأكسجين (Oxygen)",
+   "الكربون (Carbon)"
+  ],
+  "answer": 1,
+  "explanation": "يشكل الهيدروجين نحو ثلاثة أرباع كتلة الشمس ويليه الهيليوم بنحو الربع. ويتحول الهيدروجين إلى هيليوم في قلب الشمس عبر الاندماج النووي.",
+  "changes": "In the Sun's core helium now exceeds hydrogen by mass, so the original 'core' wording was wrong/ambiguous; changed to the whole Sun; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0794",
+  "verdict": "fixed",
+  "question": "ما الجهاز الذي يُستخدم لقياس الجهد الكهربائي (Voltage) في دائرة كهربائية؟",
+  "options": [
+   "الفولتميتر (Voltmeter)",
+   "الأمبيرميتر (Ammeter)",
+   "الجلفانومتر (Galvanometer)",
+   "البارومتر (Barometer)"
+  ],
+  "answer": 0,
+  "explanation": "الفولتميتر يقيس فرق الجهد بين نقطتين ويُوصل على التوازي في الدائرة. ويتميز بمقاومته الداخلية الكبيرة حتى لا يؤثر في التيار المار.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0795",
+  "verdict": "fixed",
+  "question": "ما نوع الطاقة المخزنة في الروابط بين ذرات الجزيء؟",
+  "options": [
+   "الطاقة الحركية (Kinetic Energy)",
+   "الطاقة الكامنة الكيميائية (Chemical Potential Energy)",
+   "الطاقة الحرارية (Thermal Energy)",
+   "الطاقة النووية (Nuclear Energy)"
+  ],
+  "answer": 1,
+  "explanation": "تُخزن الطاقة الكيميائية في الروابط وتتحرر عند تكسرها وتكوين روابط أضعف في التفاعلات. ومن أمثلتها الطاقة المخزنة في الغذاء والوقود.",
+  "changes": "Wording fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0796",
+  "verdict": "fixed",
+  "question": "ما الظاهرة التي يتغير فيها اتجاه الموجة الصوتية عند انتقالها من وسط إلى آخر نتيجة تغير سرعتها؟",
+  "options": [
+   "الانعكاس (Reflection)",
+   "الانكسار (Refraction)",
+   "الحيود (Diffraction)",
+   "التداخل (Interference)"
+  ],
+  "answer": 1,
+  "explanation": "ينكسر الصوت عند انتقاله بين وسطين تختلف فيهما سرعته كالهواء والماء. ولهذا تُسمع الأصوات أوضح ليلًا أحيانًا لانكسارها نحو الأرض في طبقات الهواء الباردة.",
+  "changes": "Fixed broken wording تنتقل الصوتية; corrected mislabel التشتت (Diffraction) -> الحيود; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0797",
+  "verdict": "fixed",
+  "question": "ما المبدأ الذي ينص على أن لكل فعل رد فعل مساويًا له في القوة ومعاكسًا له في الاتجاه؟",
+  "options": [
+   "قانون نيوتن الأول (Newton's First Law)",
+   "قانون نيوتن الثالث (Newton's Third Law)",
+   "قانون الطاقة الحركية",
+   "قانون الجذب العام"
+  ],
+  "answer": 1,
+  "explanation": "ينص قانون نيوتن الثالث على أن القوى تنشأ في أزواج متساوية ومتعاكسة تؤثر في جسمين مختلفين. فعندما تدفع الحائط يدفعك الحائط بقوة مساوية.",
+  "changes": "Grammar fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0798",
+  "verdict": "fixed",
+  "question": "ما الجهاز الذي يفصل المواد وفقًا لكثافتها عن طريق الدوران السريع؟",
+  "options": [
+   "المطياف (Spectrometer)",
+   "جهاز الطرد المركزي (Centrifuge)",
+   "المجهر (Microscope)",
+   "الميزان الحساس (Balance)"
+  ],
+  "answer": 1,
+  "explanation": "يدور جهاز الطرد المركزي بسرعة عالية فتتجه المكونات الأعلى كثافة إلى القاع. ويُستخدم في المختبرات لفصل مكونات الدم مثل البلازما والخلايا.",
+  "changes": "Corrected Arabic name of centrifuge; reworded to avoid giving the answer; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0799",
+  "verdict": "fixed",
+  "question": "ما الحالة التي تحافظ فيها الكائنات الحية على استقرار بيئتها الداخلية رغم تغير الظروف الخارجية؟",
+  "options": [
+   "الاتزان الداخلي (Homeostasis)",
+   "التكيف البيئي (Environmental Adaptation)",
+   "التحول الجيني (Genetic Transformation)",
+   "التمثيل الغذائي (Metabolism)"
+  ],
+  "answer": 0,
+  "explanation": "الاتزان الداخلي هو قدرة الجسم على إبقاء متغيرات مثل الحرارة وسكر الدم ضمن حدود ثابتة. ومن أمثلته إفراز الإنسولين عند ارتفاع سكر الدم.",
+  "changes": "Mistranslation fixed: Homeostasis is الاتزان الداخلي, not التوازن الحراري; reworded; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0800",
+  "verdict": "fixed",
+  "question": "ما الجزيء الذي ينقل الأحماض الأمينية إلى الريبوسومات خلال تصنيع البروتين؟",
+  "options": [
+   "mRNA",
+   "tRNA",
+   "rRNA",
+   "DNA"
+  ],
+  "answer": 1,
+  "explanation": "يحمل كل جزيء tRNA حمضًا أمينيًا محددًا ويتعرف على الشفرة المناسبة له في mRNA عبر الشفرة المضادة. وبذلك تُرتب الأحماض الأمينية بالتسلسل الصحيح لبناء البروتين.",
+  "changes": "Removed redundant duplicated labels like mRNA (mRNA); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0801",
+  "verdict": "fixed",
+  "question": "ما القانون الذي ينص على أن حجم الغاز يتناسب عكسيًا مع ضغطه عند ثبوت درجة الحرارة؟",
+  "options": [
+   "قانون بويل (Boyle's Law)",
+   "قانون شارل (Charles's Law)",
+   "قانون أفوجادرو (Avogadro's Law)",
+   "قانون أوم (Ohm's Law)"
+  ],
+  "answer": 0,
+  "explanation": "ينص قانون بويل على أن زيادة الضغط على كمية ثابتة من الغاز تقلل حجمها عند ثبوت الحرارة. ولهذا تتمدد فقاعات الهواء عند صعودها من أعماق الماء.",
+  "changes": "Wording fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0802",
+  "verdict": "fixed",
+  "question": "ما الجزء من الدماغ الذي يتحكم في الغدة النخامية ويربط الجهاز العصبي بجهاز الغدد الصماء؟",
+  "options": [
+   "تحت المهاد (Hypothalamus)",
+   "المخيخ (Cerebellum)",
+   "اللوزة (Amygdala)",
+   "النخاع المستطيل (Medulla Oblongata)"
+  ],
+  "answer": 0,
+  "explanation": "يفرز تحت المهاد هرمونات تحفز الغدة النخامية أو تثبطها فيتحكم بذلك في معظم الإفرازات الهرمونية. كما ينظم حرارة الجسم والشعور بالجوع والعطش.",
+  "changes": "Hypothalamus was mistranslated as المهاد (thalamus); pituitary (option) also controls hormonal balance, making the original ambiguous; reworded and replaced options; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0803",
+  "verdict": "fixed",
+  "question": "ما الاسم العلمي لانتقال الطاقة الحرارية عبر الفراغ بواسطة الموجات الكهرومغناطيسية؟",
+  "options": [
+   "التوصيل الحراري (Conduction)",
+   "الإشعاع الحراري (Thermal Radiation)",
+   "الحمل الحراري (Convection)",
+   "التبخر (Evaporation)"
+  ],
+  "answer": 1,
+  "explanation": "الإشعاع الحراري لا يحتاج إلى وسط مادي، ولذلك تصل حرارة الشمس إلى الأرض عبر الفضاء. أما التوصيل والحمل فيحتاجان إلى مادة تنتقل فيها الحرارة.",
+  "changes": "Reworded; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0804",
+  "verdict": "fixed",
+  "question": "ما الجزيء الذي يحمل التعليمات الوراثية اللازمة لنمو الكائنات الحية الخلوية ووظائفها؟",
+  "options": [
+   "RNA",
+   "DNA",
+   "ATP",
+   "البروتين"
+  ],
+  "answer": 1,
+  "explanation": "يحمل DNA الجينات التي تحدد صفات الكائن الحي وتوجه بناء البروتينات في خلاياه. ويوجد معظمه في نواة الخلية وجزء صغير منه في الميتوكوندريا.",
+  "changes": "Removed redundant duplicated labels; specified cellular organisms; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0805",
+  "verdict": "fixed",
+  "question": "ما المصطلح الذي يصف الكائن الحي القادر على صنع غذائه بنفسه دون الحاجة إلى استهلاك كائنات أخرى؟",
+  "options": [
+   "الكائن ذاتي التغذية (Autotroph)",
+   "الكائن غيري التغذية (Heterotroph)",
+   "المحلل (Decomposer)",
+   "المتطفل (Parasite)"
+  ],
+  "answer": 0,
+  "explanation": "الكائنات ذاتية التغذية مثل النباتات والطحالب تصنع غذاءها من مواد بسيطة باستخدام ضوء الشمس أو الطاقة الكيميائية. وتُعد المنتجات الأولى في السلاسل الغذائية.",
+  "changes": "Wording fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0806",
+  "verdict": "fixed",
+  "question": "ما القانون الذي ينص على أن الطاقة لا تُفنى ولا تُستحدث من العدم بل تتحول من شكل إلى آخر؟",
+  "options": [
+   "قانون بقاء الكتلة (Law of Conservation of Mass)",
+   "قانون بقاء الطاقة (Law of Conservation of Energy)",
+   "قانون القصور الذاتي",
+   "قانون أوم"
+  ],
+  "answer": 1,
+  "explanation": "يُعرف هذا القانون أيضًا بالقانون الأول للديناميكا الحرارية في سياق الحرارة والشغل. ومثاله تحول الطاقة الكهربائية في المصباح إلى ضوء وحرارة.",
+  "changes": "Wording fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0807",
+  "verdict": "fixed",
+  "question": "ما الجهاز الذي يُستخدم لتكبير صور الأجسام الدقيقة؟",
+  "options": [
+   "التلسكوب (Telescope)",
+   "المجهر (Microscope)",
+   "المنظار المزدوج (Binoculars)",
+   "البارومتر (Barometer)"
+  ],
+  "answer": 1,
+  "explanation": "يستخدم المجهر عدسات أو حزمًا إلكترونية لتكبير الأجسام التي لا تُرى بالعين المجردة كالخلايا والبكتيريا. وقد طور الهولندي أنطوني فان ليفينهوك مجاهر بسيطة رأى بها الكائنات الدقيقة في القرن السابع عشر.",
+  "changes": "Wording fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0808",
+  "verdict": "fixed",
+  "question": "ما التفاعل الكيميائي الذي ينتج عنه انبعاث ضوء دون ارتفاع ملحوظ في درجة الحرارة؟",
+  "options": [
+   "التوهج (Incandescence)",
+   "الفسفورية (Phosphorescence)",
+   "التألق الكيميائي (Chemiluminescence)",
+   "الاحتراق (Combustion)"
+  ],
+  "answer": 2,
+  "explanation": "التألق الكيميائي ضوء بارد ينتج من تفاعل كيميائي، كما في العصي المضيئة. وعندما يحدث داخل كائن حي كاليراعة يُسمى التألق الحيوي.",
+  "changes": "Corrected Arabic term for chemiluminescence; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0809",
+  "verdict": "fixed",
+  "question": "ما الطبقة من الغلاف الجوي التي تحتوي على طبقة الأوزون؟",
+  "options": [
+   "التروبوسفير (Troposphere)",
+   "الستراتوسفير (Stratosphere)",
+   "الميزوسفير (Mesosphere)",
+   "الثيرموسفير (Thermosphere)"
+  ],
+  "answer": 1,
+  "explanation": "تتركز طبقة الأوزون في الستراتوسفير على ارتفاع يتراوح تقريبًا بين 15 و35 كيلومترًا فوق سطح الأرض. وتحمي الحياة على الأرض بامتصاص معظم الأشعة فوق البنفسجية الضارة.",
+  "changes": "Wording fix; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0810",
+  "verdict": "fixed",
+  "question": "أي عالم مسلم وصفه مؤرخ العلوم جورج سارتون بأنه أعظم عالم فيزياء في الإسلام؟",
+  "options": [
+   "ابن الهيثم",
+   "جابر بن حيان",
+   "البيروني",
+   "الخوارزمي"
+  ],
+  "answer": 0,
+  "explanation": "وصف جورج سارتون الحسن بن الهيثم بأنه أعظم عالم فيزياء مسلم ومن أعظم علماء البصريات في كل العصور. ومن أشهر مؤلفاته كتاب المناظر الذي أثر في علم البصريات الأوروبي.",
+  "changes": "Options 1 and 3 were the same person (ابن الهيثم / الحسن بن الهيثم); answer moved to index 0 and duplicate replaced with البيروني; added الخوارزمي; fixed name سارتو -> سارتون; converted to proper question.",
+  "confidence": "high",
+  "sources": [
+   "https://muslimheritage.com/ibn-al-haytham-psychophysics/"
+  ]
+ },
+ {
+  "id": "ar-science-0811",
+  "verdict": "fixed",
+  "question": "في أي مدينة أمريكية بدأت محطة KDKA بثها عام 1920، وتُعد من أوائل محطات الإذاعة التجارية في العالم؟",
+  "options": [
+   "نيويورك",
+   "شيكاغو",
+   "بيتسبرغ",
+   "بوسطن"
+  ],
+  "answer": 2,
+  "explanation": "بدأت محطة KDKA في بيتسبرغ بولاية بنسلفانيا بثها المنتظم في 2 نوفمبر 1920 بإذاعة نتائج الانتخابات الرئاسية الأمريكية. وتُعد من أوائل المحطات الإذاعية التجارية المرخصة في العالم.",
+  "changes": "Original 'first radio station' claim is disputed and option dates were wrong (Pittsburgh's KDKA started in 1920, not 1916). Rewrote around the verifiable KDKA fact with city options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0812",
+  "verdict": "fixed",
+  "question": "من العالم المصري الذي مُنح جائزة نوبل في الكيمياء عام 1999م؟",
+  "options": [
+   "نجيب محفوظ",
+   "مجدي يعقوب",
+   "أحمد زويل",
+   "مصطفى السيد"
+  ],
+  "answer": 2,
+  "explanation": "نال أحمد زويل جائزة نوبل في الكيمياء عام 1999 لأبحاثه في كيمياء الفيمتو التي ترصد التفاعلات الكيميائية في أجزاء متناهية الصغر من الثانية. أما نجيب محفوظ فنال جائزة نوبل في الأدب عام 1988.",
+  "changes": "Removed title الدكتور for consistency; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-science-0813",
+  "verdict": "fixed",
+  "question": "في أي عام اغتيل عالم الذرة المصري يحيى المشد في باريس؟",
+  "options": [
+   "عام 1970م",
+   "عام 1990م",
+   "عام 1980م",
+   "عام 1975م"
+  ],
+  "answer": 2,
+  "explanation": "اغتيل يحيى المشد في غرفته بأحد فنادق باريس في يونيو 1980 أثناء عمله في البرنامج النووي العراقي. وقد كان أستاذًا للهندسة النووية في جامعة الإسكندرية.",
+  "changes": "Made options uniform (years only) since the exact day is reported as 13 or 14 June; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-sports-0001",
+  "verdict": "fixed",
+  "question": "أي لاعب حطم الرقم القياسي لأكبر عدد من الأهداف في موسم واحد من الدوري البرازيلي عام 2004؟",
+  "options": [
+   "روبرتو دينامايت",
+   "إدموندو",
+   "بيليه",
+   "واشنطن"
+  ],
+  "answer": 3,
+  "explanation": "سجل المهاجم واشنطن 34 هدفًا مع نادي أتلتيكو بارانانسي في الدوري البرازيلي لموسم 2004، وهو رقم قياسي لموسم واحد. وكان الرقم السابق لإدموندو الذي سجل 29 هدفًا مع فاسكو دا غاما عام 1997.",
+  "changes": "Converted statement to a question; بيلي -> بيليه.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-sports-0002",
+  "verdict": "fixed",
+  "question": "أي منتخب سجّل أكبر عدد من الأهداف في كأس العالم 2018؟",
+  "options": [
+   "فرنسا",
+   "البرازيل",
+   "بلجيكا",
+   "كرواتيا"
+  ],
+  "answer": 2,
+  "explanation": "سجلت بلجيكا 16 هدفًا في مونديال 2018 بروسيا لتكون الأكثر تسجيلًا في البطولة، وحلت في المركز الثالث. أما فرنسا بطلة البطولة فسجلت 14 هدفًا.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ }
+]

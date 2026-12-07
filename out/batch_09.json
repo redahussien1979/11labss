@@ -1,0 +1,2368 @@
+[
+ {
+  "id": "ar-history-1137",
+  "verdict": "fixed",
+  "question": "من أول خليفة أموي جلس للمظالم بنفسه؟",
+  "options": [
+   "معاوية بن أبي سفيان",
+   "عبد الملك بن مروان",
+   "عمر بن عبد العزيز",
+   "هشام بن عبد الملك"
+  ],
+  "answer": 2,
+  "explanation": "ذكر الماوردي أن عمر بن عبد العزيز كان أول من ندب نفسه للنظر في المظالم وردّها إلى أصحابها. أما عبد الملك بن مروان فكان يخصص يوماً للظلامات لكنه يحيل المشكل منها إلى قاضيه.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1138",
+  "verdict": "fixed",
+  "question": "ما المعركة التي سماها المسلمون «فتح الفتوح» في حروبهم مع الفرس؟",
+  "options": [
+   "القادسية",
+   "اليرموك",
+   "نهاوند",
+   "جلولاء"
+  ],
+  "answer": 2,
+  "explanation": "سُمّيت معركة نهاوند سنة 21ه «فتح الفتوح» لأن الفرس لم تقم لهم بعدها قوة جامعة. وقد قاد المسلمين فيها النعمان بن مقرن الذي استشهد في أثنائها.",
+  "changes": "Original 'decisive battle' was ambiguous (Qadisiyyah also decisive); rephrased to the 'Fath al-Futuh' epithet; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1139",
+  "verdict": "fixed",
+  "question": "ما اسم الملك الذي يُعدّ أول فراعنة مصر وموحّد قطريها؟",
+  "options": [
+   "رمسيس",
+   "تحتمس",
+   "مينا",
+   "خوفو"
+  ],
+  "answer": 2,
+  "explanation": "يُنسب إلى الملك مينا توحيد مصر العليا والسفلى وتأسيس الأسرة الأولى نحو عام 3100 ق.م. ويرى كثير من المؤرخين أنه هو نفسه الملك نعرمر أو خليفته المباشر.",
+  "changes": "Clarified question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1140",
+  "verdict": "fixed",
+  "question": "من الخليفة الأموي الملقب ب«رشح الحجر»؟",
+  "options": [
+   "الوليد بن عبد الملك",
+   "مروان بن الحكم",
+   "عبد الملك بن مروان",
+   "سليمان بن عبد الملك"
+  ],
+  "answer": 2,
+  "explanation": "لُقّب عبد الملك بن مروان ب«رشح الحجر» لشدة بخله وإمساكه كما تذكر كتب التاريخ. وكان يُكنّى أيضاً «أبا الذبّان»، وهو الخليفة الأموي الخامس.",
+  "changes": "Corrected nickname wording (رشح الحجر as in sources); added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://fa.wikifeqh.ir/عبدالملک_بن_مروان"
+  ]
+ },
+ {
+  "id": "ar-history-1141",
+  "verdict": "fixed",
+  "question": "متى اجتاح تيمورلنك بغداد وأعمل فيها القتل والتدمير؟",
+  "options": [
+   "عام 1258م",
+   "عام 1300م",
+   "عام 1401م",
+   "عام 1453م"
+  ],
+  "answer": 2,
+  "explanation": "اقتحم تيمورلنك بغداد عام 1401م بعد حصارها وارتكب فيها مذبحة واسعة ودمّر كثيراً من معالمها. وكان قد دخلها قبل ذلك عام 1393م دون مقاومة تُذكر.",
+  "changes": "Rephrased (dropped 'Mongol' label, specified the sack); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1142",
+  "verdict": "fixed",
+  "question": "أين مات الإسكندر المقدوني عام 323 ق.م؟",
+  "options": [
+   "الإسكندرية",
+   "أثينا",
+   "بابل",
+   "بيلا"
+  ],
+  "answer": 2,
+  "explanation": "توفي الإسكندر المقدوني في بابل عام 323 ق.م وهو في الثانية والثلاثين من عمره تقريباً. وبعد وفاته تقاسم قادته إمبراطوريته الواسعة فيما عُرف بحروب خلفاء الإسكندر.",
+  "changes": "Fixed abbreviation ق.م; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1143",
+  "verdict": "fixed",
+  "question": "من القائد البريطاني الذي دخل القدس عام 1917م في الحرب العالمية الأولى؟",
+  "options": [
+   "ريتشارد قلب الأسد",
+   "مونتغمري",
+   "الجنرال اللنبي",
+   "كتشنر"
+  ],
+  "answer": 2,
+  "explanation": "دخل الجنرال إدموند اللنبي القدس في ديسمبر 1917م قائداً لقوات الحملة البريطانية في مصر وفلسطين. وتُنسب إليه في المصادر العربية عبارة «الآن انتهت الحروب الصليبية» وإن شكك مؤرخون في صحتها.",
+  "changes": "The famous quote's attribution to Allenby is disputed by historians; rephrased to the verifiable fact of his entry into Jerusalem; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1144",
+  "verdict": "fixed",
+  "question": "من القائد العباسي الذي لقبه الروم «التنين» لشدة بطشه بهم؟",
+  "options": [
+   "أبو مسلم الخراساني",
+   "جعفر البرمكي",
+   "الحسن بن قحطبة",
+   "طاهر بن الحسين"
+  ],
+  "answer": 2,
+  "explanation": "كان الحسن بن قحطبة الطائي من كبار قادة الدولة العباسية الأولى، وقد توغّل في بلاد الروم حتى سموه التنين لما أوقعه في نفوسهم من رعب. وتولى أرمينية في عهد أبي جعفر المنصور.",
+  "changes": "Fixed quote marks; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://fa.wikifeqh.ir/حسن_بن_قحطبه"
+  ]
+ },
+ {
+  "id": "ar-history-1145",
+  "verdict": "fixed",
+  "question": "من القائد الذي هزم السلطان العثماني بايزيد الأول وأسره في معركة أنقرة عام 1402م؟",
+  "options": [
+   "هولاكو",
+   "جنكيز خان",
+   "تيمورلنك",
+   "باتو خان"
+  ],
+  "answer": 2,
+  "explanation": "انتصر تيمورلنك على بايزيد الأول في معركة أنقرة عام 1402م وأسره حتى مات في الأسر. وأدت هذه الهزيمة إلى فترة فوضى في الدولة العثمانية عُرفت بعهد الفترة.",
+  "changes": "Original quote ('one lord in heaven, one on earth') is attributed to both Genghis Khan and Timur, so ambiguous; rewrote to an unambiguous Timur fact; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1146",
+  "verdict": "fixed",
+  "question": "أي خليفة عباسي اعتمد على الأتراك في جيشه وبنى لهم مدينة سامراء؟",
+  "options": [
+   "المأمون",
+   "هارون الرشيد",
+   "المعتصم بالله",
+   "أبو جعفر المنصور"
+  ],
+  "answer": 2,
+  "explanation": "اعتمد المعتصم بالله على الجند الأتراك اعتماداً واسعاً وجعلهم عماد جيشه، ثم بنى سامراء عام 221ه تقريباً لتكون مقراً له ولهم. وقد ازداد نفوذ الأتراك بعده حتى تحكموا في الخلفاء.",
+  "changes": "'First to introduce Turks' is disputed (al-Ma'mun already used them); rephrased to the undisputed Samarra fact; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1147",
+  "verdict": "fixed",
+  "question": "لماذا سُميت الدولة العثمانية بهذا الاسم؟",
+  "options": [
+   "نسبة لمدينة عثمان",
+   "نسبة لعثمان بن عفان",
+   "نسبة إلى مؤسسها عثمان بن أرطغرل",
+   "نسبة إلى السلطان عثمان الثاني"
+  ],
+  "answer": 2,
+  "explanation": "سُميت الدولة العثمانية نسبة إلى مؤسسها عثمان الأول بن أرطغرل الذي أعلن استقلال إمارته في الأناضول قرب نهاية القرن الثالث عشر الميلادي. وقد استمرت الدولة نحو ستة قرون حتى عام 1922م.",
+  "changes": "Changed 'الخلافة' to 'الدولة' (the state was not a caliphate at founding); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1148",
+  "verdict": "fixed",
+  "question": "في أي عام انتهت الحرب الروسية اليابانية بهزيمة روسيا؟",
+  "options": [
+   "عام 1812م",
+   "عام 1945م",
+   "عام 1905م",
+   "عام 1878م"
+  ],
+  "answer": 2,
+  "explanation": "انتهت الحرب الروسية اليابانية عام 1905م بهزيمة روسيا وتوقيع معاهدة بورتسموث. وكانت أول مرة في العصر الحديث تهزم فيها دولة آسيوية قوة أوروبية كبرى.",
+  "changes": "Original claim 'first defeat of Russia in its history' is false (e.g. Crimean War); rephrased to the end of the Russo-Japanese War; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1149",
+  "verdict": "fixed",
+  "question": "من الذين هزموا الأسطول الروسي في معركة تسوشيما البحرية عام 1905م؟",
+  "options": [
+   "الألمان",
+   "الإنجليز",
+   "اليابانيون",
+   "الصينيون"
+  ],
+  "answer": 2,
+  "explanation": "دمّر الأسطول الياباني بقيادة الأميرال توغو الأسطول الروسي في معركة تسوشيما في مايو 1905م. وحسمت هذه المعركة الحرب الروسية اليابانية لصالح اليابان.",
+  "changes": "Made standalone (was a follow-up question); fixed case اليابانيين→اليابانيون; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1150",
+  "verdict": "fixed",
+  "question": "قرابة كم عاماً قضتها بلغاريا تحت الحكم العثماني؟",
+  "options": [
+   "200 عام",
+   "1000 عام",
+   "500 عام",
+   "300 عام"
+  ],
+  "answer": 2,
+  "explanation": "خضعت بلغاريا للحكم العثماني منذ أواخر القرن الرابع عشر حتى عام 1878م، أي قرابة خمسة قرون. وقد نالت استقلالها الكامل عام 1908م.",
+  "changes": "Added 'approximately' (actual ~482 years); removed 'الإسلامي'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1151",
+  "verdict": "fixed",
+  "question": "متى غادر الملك فاروق مصر بعد تنازله عن العرش؟",
+  "options": [
+   "23 يوليو 1952م",
+   "15 مايو 1948م",
+   "26 يوليو 1952م",
+   "18 يونيو 1953م"
+  ],
+  "answer": 2,
+  "explanation": "أُجبر الملك فاروق على التنازل عن العرش لابنه أحمد فؤاد وغادر مصر من الإسكندرية في 26 يوليو 1952م. وجاء ذلك بعد ثلاثة أيام من قيام حركة الضباط الأحرار في 23 يوليو.",
+  "changes": "Clarified wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1152",
+  "verdict": "fixed",
+  "question": "متى أمّمت مصر شركة قناة السويس؟",
+  "options": [
+   "يونيو 1950م",
+   "أكتوبر 1973م",
+   "يوليو 1956م",
+   "نوفمبر 1869م"
+  ],
+  "answer": 2,
+  "explanation": "أعلن جمال عبد الناصر تأميم شركة قناة السويس في 26 يوليو 1956م في خطاب بالإسكندرية. وأدى القرار إلى العدوان الثلاثي على مصر في أكتوبر من العام نفسه.",
+  "changes": "Clarified wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1153",
+  "verdict": "fixed",
+  "question": "متى أُلغي النظام الملكي في العراق وأُعلنت الجمهورية؟",
+  "options": [
+   "عام 1921م",
+   "عام 1963م",
+   "عام 1958م",
+   "عام 1932م"
+  ],
+  "answer": 2,
+  "explanation": "أُعلنت الجمهورية في العراق إثر ثورة 14 يوليو 1958م التي أطاحت بالملك فيصل الثاني. وتولى عبد الكريم قاسم رئاسة الوزراء في العهد الجديد.",
+  "changes": "Added hamza; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1154",
+  "verdict": "ok",
+  "question": "أي حاكم مغولي من الإيلخانيين جعل الإسلام الدين الرسمي لدولته عام 1295م؟",
+  "options": [
+   "أرغون",
+   "هولاكو",
+   "محمود غازان",
+   "أباقا"
+  ],
+  "answer": 2,
+  "explanation": "أعلن محمود غازان إسلامه عام 1295م وجعل الإسلام الدين الرسمي للدولة الإيلخانية. وهو ابن أرغون وحفيد أباقا بن هولاكو.",
+  "changes": "Explanation rewritten into two sentences; no other change.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1155",
+  "verdict": "fixed",
+  "question": "من أول من أعلن الخلافة الأموية في الأندلس؟",
+  "options": [
+   "عبد الرحمن الداخل",
+   "هشام الأول",
+   "عبد الرحمن الناصر",
+   "الحكم المستنصر"
+  ],
+  "answer": 2,
+  "explanation": "أعلن عبد الرحمن الناصر نفسه خليفة في قرطبة عام 316ه الموافق 929م بعد أن كان أسلافه يكتفون بلقب الأمير. وبلغت الأندلس في عهده أوج قوتها.",
+  "changes": "Original count of Andalusian Umayyad caliphs (answer 'ten') is inaccurate/ambiguous (9 caliphs, 16 rulers incl. emirs); rewrote to the founder of the caliphate; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1156",
+  "verdict": "fixed",
+  "question": "ما اسم فرقة المشاة النظامية الشهيرة في الجيش العثماني؟",
+  "options": [
+   "الحشاشون",
+   "المماليك",
+   "الانكشارية",
+   "السباهية"
+  ],
+  "answer": 2,
+  "explanation": "الانكشارية فرقة مشاة نظامية أنشأها العثمانيون في القرن الرابع عشر الميلادي وكانت عماد جيشهم. وقد ألغاها السلطان محمود الثاني عام 1826م.",
+  "changes": "Claim 'first regular army in Islamic history' is dubious; rephrased; removed era from option; added 4th option (Sipahi were cavalry).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1157",
+  "verdict": "fixed",
+  "question": "ماذا يعني منصب الصدر الأعظم في الدولة العثمانية؟",
+  "options": [
+   "قائد الجيش",
+   "والي مكة",
+   "أعلى الوزراء قدراً وأعظمهم شأناً",
+   "قاضي القضاة"
+  ],
+  "answer": 2,
+  "explanation": "الصدر الأعظم هو كبير الوزراء في الدولة العثمانية وينوب عن السلطان في إدارة شؤون الحكم. ويشبه منصبه منصب رئيس الوزراء في الدول الحديثة.",
+  "changes": "Changed 'الخلافة' to 'الدولة'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1158",
+  "verdict": "fixed",
+  "question": "ما الأسرة التي حكمت مصر بين عامي 935م و969م؟",
+  "options": [
+   "الأيوبية",
+   "الفاطمية",
+   "الإخشيدية",
+   "الطولونية"
+  ],
+  "answer": 2,
+  "explanation": "حكمت الدولة الإخشيدية مصر منذ تولى مؤسسها محمد بن طغج ولايتها عام 935م حتى دخلها الفاطميون عام 969م. وكان كافور الإخشيدي أشهر من حكم في أواخر عهدها.",
+  "changes": "Corrected start year 933→935; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1159",
+  "verdict": "fixed",
+  "question": "أين قامت دولة الأدارسة؟",
+  "options": [
+   "في تونس",
+   "في الأندلس",
+   "بالمغرب الأقصى",
+   "في مصر"
+  ],
+  "answer": 2,
+  "explanation": "أسس إدريس بن عبد الله دولة الأدارسة في المغرب الأقصى عام 172ه الموافق 788م. وقد بنى ابنه إدريس الثاني مدينة فاس واتخذها عاصمة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1160",
+  "verdict": "fixed",
+  "question": "ما الدولة التي احتلت البحرين من عام 1521م إلى 1602م؟",
+  "options": [
+   "بريطانيا",
+   "هولندا",
+   "البرتغال",
+   "فرنسا"
+  ],
+  "answer": 2,
+  "explanation": "احتل البرتغاليون البحرين عام 1521م ضمن سعيهم للسيطرة على تجارة الخليج العربي. وانتهى وجودهم فيها عام 1602م حين طُردوا منها.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1161",
+  "verdict": "fixed",
+  "question": "ما الدولة التي سيطرت على بغداد والخلافة العباسية من عام 334ه إلى 447ه؟",
+  "options": [
+   "الدولة الفاطمية",
+   "الدولة السلجوقية",
+   "الدولة البويهية",
+   "الدولة الحمدانية"
+  ],
+  "answer": 2,
+  "explanation": "دخل البويهيون بغداد عام 334ه وصار الخليفة العباسي في عهدهم بلا سلطة فعلية. وانتهى نفوذهم حين دخلها طغرل بك السلجوقي عام 447ه.",
+  "changes": "Corrected dates (320–427 → 334–447 AH); replaced 'Abbasid state' option (also in Baghdad then) with Fatimid; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1162",
+  "verdict": "fixed",
+  "question": "أين قامت حضارتا الأزتيك والإنكا؟",
+  "options": [
+   "في شرق آسيا",
+   "في جنوب أفريقيا",
+   "في الأمريكتين الوسطى والجنوبية",
+   "في شمال أوروبا"
+  ],
+  "answer": 2,
+  "explanation": "قامت حضارة الأزتيك في وسط المكسيك، وقامت حضارة الإنكا في جبال الأنديز بأمريكا الجنوبية. وقد أسقطهما الغزاة الإسبان في القرن السادس عشر الميلادي.",
+  "changes": "Grammar (dual) and spelling الإنكا; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1163",
+  "verdict": "fixed",
+  "question": "من القائد المسلم الذي فتح سمرقند؟",
+  "options": [
+   "خالد بن الوليد",
+   "طارق بن زياد",
+   "قتيبة بن مسلم",
+   "موسى بن نصير"
+  ],
+  "answer": 2,
+  "explanation": "فتح قتيبة بن مسلم الباهلي سمرقند عام 93ه في عهد الوليد بن عبد الملك. وكان والياً على خراسان وقاد فتوح بلاد ما وراء النهر.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1164",
+  "verdict": "fixed",
+  "question": "متى فتح قتيبة بن مسلم سمرقند؟",
+  "options": [
+   "عام 50ه",
+   "عام 120ه",
+   "عام 93ه",
+   "عام 132ه"
+  ],
+  "answer": 2,
+  "explanation": "فتح قتيبة بن مسلم سمرقند عام 93ه الموافق 712م بعد حصار وصلح مع ملكها. وكانت سمرقند من أهم مدن بلاد ما وراء النهر.",
+  "changes": "Specified the conquest by Qutayba (earlier raids existed); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1165",
+  "verdict": "fixed",
+  "question": "من عاشر خليفة عباسي؟",
+  "options": [
+   "هارون الرشيد",
+   "المأمون",
+   "المتوكل على الله",
+   "المعتصم بالله"
+  ],
+  "answer": 2,
+  "explanation": "المتوكل على الله هو الخليفة العاشر بعد السفاح والمنصور والمهدي والهادي والرشيد والأمين والمأمون والمعتصم والواثق. وقد قُتل عام 247ه على يد قادة من الأتراك.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1166",
+  "verdict": "fixed",
+  "question": "من مؤسس الدولة الطاهرية؟",
+  "options": [
+   "طاهر بن الموفق",
+   "محمد بن طاهر",
+   "طاهر بن الحسين",
+   "عبد الله بن طاهر"
+  ],
+  "answer": 2,
+  "explanation": "أسس طاهر بن الحسين الدولة الطاهرية في خراسان بعد أن ولّاه المأمون عليها عام 205ه. وكان قائد جيش المأمون الذي انتصر على الأمين.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1167",
+  "verdict": "fixed",
+  "question": "ما المعركة التي انتصر فيها المغاربة على البرتغاليين عام 1578م؟",
+  "options": [
+   "معركة الزلاقة",
+   "معركة وادي لكة",
+   "معركة وادي المخازن (معركة القصر)",
+   "معركة حطين"
+  ],
+  "answer": 2,
+  "explanation": "انتصر المغاربة بقيادة السلطان عبد الملك السعدي على البرتغاليين في معركة وادي المخازن عام 1578م. وتُعرف أيضاً بمعركة الملوك الثلاثة لمقتل ثلاثة ملوك فيها.",
+  "changes": "Rephrased awkward question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1168",
+  "verdict": "fixed",
+  "question": "إلى أي دولة نُفي أمير الشعراء أحمد شوقي؟",
+  "options": [
+   "فرنسا",
+   "إيطاليا",
+   "إسبانيا",
+   "مالطة"
+  ],
+  "answer": 2,
+  "explanation": "نفى الإنجليز أحمد شوقي إلى إسبانيا عام 1915م فأقام في برشلونة حتى عام 1919م. وقد كتب هناك قصائد في الحنين إلى مصر وتأثر بآثار الأندلس.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1169",
+  "verdict": "fixed",
+  "question": "من آخر ملوك أفغانستان؟",
+  "options": [
+   "محمد داود خان",
+   "أمان الله خان",
+   "محمد ظاهر شاه",
+   "حبيب الله خان"
+  ],
+  "answer": 2,
+  "explanation": "كان محمد ظاهر شاه آخر ملوك أفغانستان وحكم من عام 1933م حتى أطاح به ابن عمه محمد داود خان عام 1973م. وقد أعلن داود الجمهورية وتولى رئاستها.",
+  "changes": "Normalised name; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1170",
+  "verdict": "fixed",
+  "question": "في أي عام وُلد عثمان بن أرطغرل مؤسس الدولة العثمانية حسب أشهر الروايات؟",
+  "options": [
+   "عام 600ه",
+   "عام 700ه",
+   "عام 656ه",
+   "عام 699ه"
+  ],
+  "answer": 2,
+  "explanation": "تذكر أشهر الروايات أن عثمان بن أرطغرل وُلد عام 656ه الموافق 1258م، وهو عام سقوط بغداد على يد المغول. وقد أسس إمارة صارت نواة الدولة العثمانية.",
+  "changes": "Added 'per most common account' (exact birth year uncertain); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1171",
+  "verdict": "fixed",
+  "question": "من السلطان الذي أنشأ أول مدرسة عثمانية كبرى في إزنيق؟",
+  "options": [
+   "محمد الفاتح",
+   "سليم الأول",
+   "السلطان أورخان بن عثمان",
+   "عثمان بن أرطغرل"
+  ],
+  "answer": 2,
+  "explanation": "أنشأ السلطان أورخان بن عثمان أول مدرسة عثمانية في مدينة إزنيق عام 1331م بعد فتحها. وتصفها بعض المصادر بأنها أول جامعة عثمانية.",
+  "changes": "'University' replaced with major madrasa for accuracy; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1172",
+  "verdict": "fixed",
+  "question": "من السلطان العثماني الذي ألغى فرقة الانكشارية عام 1826م؟",
+  "options": [
+   "محمد الفاتح",
+   "سليم الأول",
+   "محمود الثاني",
+   "عبد الحميد الثاني"
+  ],
+  "answer": 2,
+  "explanation": "ألغى السلطان محمود الثاني فرقة الانكشارية عام 1826م فيما عُرف بالواقعة الخيرية. وأنشأ بدلاً منها جيشاً حديثاً على النظم الأوروبية.",
+  "changes": "Original Janissary slogan answer could not be verified; rewrote to a verifiable Janissary fact; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1173",
+  "verdict": "fixed",
+  "question": "ما المدينة التي اتخذها السلطان مراد الأول عاصمة للدولة؟",
+  "options": [
+   "القسطنطينية",
+   "بورصة",
+   "مدينة أدرنة",
+   "قونية"
+  ],
+  "answer": 2,
+  "explanation": "اتخذ مراد الأول مدينة أدرنة عاصمة للدولة العثمانية بعد فتحها في ستينيات القرن الرابع عشر الميلادي. وظلت عاصمة حتى فتح القسطنطينية عام 1453م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1174",
+  "verdict": "fixed",
+  "question": "كيف مات السلطان مراد الأول؟",
+  "options": [
+   "سقط عن فرسه أثناء الصيد",
+   "بمرض مفاجئ",
+   "طعنه جندي صربي بخنجر في معركة قوصوه",
+   "غرقاً أثناء عبور نهر"
+  ],
+  "answer": 2,
+  "explanation": "قُتل السلطان مراد الأول عام 1389م في ساحة معركة قوصوه (كوسوفو) حين طعنه جندي صربي بخنجر. وتولى السلطنة بعده ابنه بايزيد الأول.",
+  "changes": "Removed disputed 'poisoned' detail; replaced vague option 'in an ordinary battle' (could overlap); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1175",
+  "verdict": "fixed",
+  "question": "من السلطان العثماني الذي خلف مراد الأول بعد مقتله في معركة قوصوه؟",
+  "options": [
+   "أورخان",
+   "محمد الأول",
+   "بايزيد الأول",
+   "مراد الثاني"
+  ],
+  "answer": 2,
+  "explanation": "تولى بايزيد الأول السلطنة عام 1389م بعد مقتل أبيه مراد الأول في معركة قوصوه. وقد لُقب بالصاعقة لسرعة تحركاته العسكرية.",
+  "changes": "Murad I's age at death is disputed (about 63 in Gregorian years, 65 in Hijri); rewrote to an unambiguous related fact; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1176",
+  "verdict": "fixed",
+  "question": "ما لقب السلطان العثماني بايزيد الأول؟",
+  "options": [
+   "الفاتح",
+   "القانوني",
+   "الصاعقة (يلدرم)",
+   "ياوز (الصارم)"
+  ],
+  "answer": 2,
+  "explanation": "لُقب بايزيد الأول بالصاعقة، وبالتركية يلدرم، لسرعة تنقله بين جبهات القتال. وقد أسره تيمورلنك في معركة أنقرة عام 1402م.",
+  "changes": "Number of battles of Murad I (37) is unverifiable; rewrote to a verifiable Ottoman fact; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1177",
+  "verdict": "fixed",
+  "question": "بأي لقب اشتهر السلطان العثماني محمد الأول؟",
+  "options": [
+   "الفاتح",
+   "القانوني",
+   "جلبي أي النبيل",
+   "الصاعقة"
+  ],
+  "answer": 2,
+  "explanation": "عُرف السلطان محمد الأول بلقب جلبي، وهي كلمة تركية تعني النبيل أو الشريف. وقد أعاد توحيد الدولة العثمانية عام 1413م بعد فترة الفوضى.",
+  "changes": "Original answer 'Pahlavan' is not supported by sources; his known epithet is Çelebi; corrected option text; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mehmed_I",
+   "https://dorar.net/history/event/3317"
+  ]
+ },
+ {
+  "id": "ar-history-1178",
+  "verdict": "fixed",
+  "question": "ما ترتيب السلطان محمد الفاتح بين سلاطين الدولة العثمانية؟",
+  "options": [
+   "الخامس",
+   "العاشر",
+   "السابع",
+   "الرابع"
+  ],
+  "answer": 2,
+  "explanation": "محمد الفاتح هو السلطان السابع بعد عثمان وأورخان ومراد الأول وبايزيد الأول ومحمد الأول ومراد الثاني. وقد فتح القسطنطينية عام 1453م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1179",
+  "verdict": "fixed",
+  "question": "كم كان عمر السلطان محمد الفاتح تقريباً حين فتح القسطنطينية عام 1453م؟",
+  "options": [
+   "18 سنة",
+   "30 سنة",
+   "21 سنة",
+   "25 سنة"
+  ],
+  "answer": 2,
+  "explanation": "وُلد محمد الفاتح في مارس 1432م وفتح القسطنطينية في 29 مايو 1453م وعمره نحو 21 عاماً. وكان قد تولى الحكم أول مرة وهو صبي ثم استقر فيه عام 1451م.",
+  "changes": "Original (age at accession, answer 22) was wrong/ambiguous: he acceded at 12 (1444) and at 18 (1451); rewrote to age at the conquest; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1180",
+  "verdict": "fixed",
+  "question": "من القائد الأموي الذي حاصر القسطنطينية سنة 98ه في عهد سليمان بن عبد الملك؟",
+  "options": [
+   "يزيد بن معاوية",
+   "قتيبة بن مسلم",
+   "مسلمة بن عبد الملك",
+   "موسى بن نصير"
+  ],
+  "answer": 2,
+  "explanation": "قاد مسلمة بن عبد الملك الحصار الأموي الكبير للقسطنطينية بين عامي 98ه و99ه. ورفع الحصار بأمر عمر بن عبد العزيز بعد توليه الخلافة.",
+  "changes": "Number of Umayyad attempts is counted differently in sources; rewrote to an unambiguous fact; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1181",
+  "verdict": "fixed",
+  "question": "أي خليفة عباسي قاد في شبابه حملة وصلت إلى البوسفور قبالة القسطنطينية في عهد أبيه المهدي؟",
+  "options": [
+   "المأمون",
+   "المعتصم بالله",
+   "هارون الرشيد",
+   "الأمين"
+  ],
+  "answer": 2,
+  "explanation": "قاد هارون الرشيد عام 782م حملة بلغت خريسوبوليس على البوسفور قبالة القسطنطينية فاضطرت الإمبراطورة إيريني إلى الصلح ودفع الجزية. وقد تولى الخلافة بعد ذلك عام 786م.",
+  "changes": "Original answer 'never reached it' is wrong (782 campaign reached the Bosphorus); rewrote; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1182",
+  "verdict": "fixed",
+  "question": "متى تزوج الملك عبد الله الثاني ملك الأردن الملكة رانيا؟",
+  "options": [
+   "في 1990/1/10م",
+   "في 1995/12/20م",
+   "في 1993/6/10م",
+   "في 1999/2/7م"
+  ],
+  "answer": 2,
+  "explanation": "تزوج عبد الله بن الحسين من رانيا الياسين في 10 يونيو 1993م حين كان أميراً. وقد تولى العرش في فبراير 1999م بعد وفاة والده الملك حسين.",
+  "changes": "Added 'الثاني', fixed verb usage; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1183",
+  "verdict": "fixed",
+  "question": "متى أعلنت حركة التحرير الوطني الفلسطيني (فتح) انطلاقتها؟",
+  "options": [
+   "في 15 مايو 1948م",
+   "في 1 يناير 1964م",
+   "في 1 يناير 1965م",
+   "في 5 يونيو 1967م"
+  ],
+  "answer": 2,
+  "explanation": "أعلنت حركة فتح انطلاقتها في 1 يناير 1965م بأول عملية عسكرية لجناحها العاصفة. وقد تأسست الحركة قبل ذلك بسنوات على يد ياسر عرفات ورفاقه.",
+  "changes": "Marked answer (1 Jan 1956) was wrong; corrected option to 1 Jan 1965; fixed movement name; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1184",
+  "verdict": "fixed",
+  "question": "في أي عام انتزعت الولايات المتحدة الفلبين من إسبانيا واحتلتها؟",
+  "options": [
+   "عام 1876م",
+   "عام 1941م",
+   "عام 1898م",
+   "عام 1920م"
+  ],
+  "answer": 2,
+  "explanation": "استولت الولايات المتحدة على الفلبين عام 1898م خلال الحرب الإسبانية الأمريكية، وتنازلت عنها إسبانيا بمعاهدة باريس في العام نفسه. ونالت الفلبين استقلالها عام 1946م.",
+  "changes": "Marked answer (1868) was wrong; correct year 1898; replaced options (1900 was during the occupation); 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1185",
+  "verdict": "fixed",
+  "question": "متى أعلن ماو تسي تونغ قيام جمهورية الصين الشعبية؟",
+  "options": [
+   "عام 1911م",
+   "عام 1955م",
+   "1 أكتوبر 1949م",
+   "عام 1927م"
+  ],
+  "answer": 2,
+  "explanation": "أعلن ماو تسي تونغ قيام جمهورية الصين الشعبية في 1 أكتوبر 1949م من ساحة تيان آن من في بكين. وجاء ذلك بعد انتصار الشيوعيين في الحرب الأهلية.",
+  "changes": "Marked date (10 Nov 1949) was wrong; corrected to 1 Oct 1949; rephrased question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1186",
+  "verdict": "fixed",
+  "question": "متى صدر قرار تحرير الأقنان في روسيا؟",
+  "options": [
+   "عام 1800م",
+   "عام 1917م",
+   "عام 1861م",
+   "عام 1905م"
+  ],
+  "answer": 2,
+  "explanation": "أصدر القيصر ألكسندر الثاني مرسوم تحرير الأقنان عام 1861م فحرر الملايين من الفلاحين. ولذلك لُقب بالقيصر المحرر.",
+  "changes": "Serfs (أقنان) not slaves; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1187",
+  "verdict": "fixed",
+  "question": "من أول رئيس أمريكي ينتمي إلى الحزب الجمهوري؟",
+  "options": [
+   "أبراهام لنكولن",
+   "جورج واشنطن",
+   "توماس جيفرسون",
+   "أندرو جاكسون"
+  ],
+  "answer": 0,
+  "explanation": "كان أبراهام لنكولن أول رئيس أمريكي من الحزب الجمهوري وتولى الرئاسة عام 1861م. وقد تأسس الحزب عام 1854م على يد معارضين لتوسع العبودية ولم يكن لنكولن مؤسسه.",
+  "changes": "Original premise false (Lincoln did not found the party); rewrote as first Republican president; answer index 0; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1188",
+  "verdict": "fixed",
+  "question": "متى احتلت إسرائيل ميناء إيلات (أم الرشراش)؟",
+  "options": [
+   "في 15 مايو 1948م",
+   "في 5 يونيو 1967م",
+   "في 10 مارس 1949م",
+   "في 29 أكتوبر 1956م"
+  ],
+  "answer": 2,
+  "explanation": "احتلت القوات الإسرائيلية قرية أم الرشراش على خليج العقبة في 10 مارس 1949م وأقامت مكانها ميناء إيلات. وتم ذلك بعد توقيع اتفاقية الهدنة مع مصر.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1189",
+  "verdict": "fixed",
+  "question": "من الحاكم المصري الذي انسحبت قواته من شبه الجزيرة العربية عام 1840م؟",
+  "options": [
+   "الخديوي إسماعيل",
+   "الملك فاروق",
+   "محمد علي باشا",
+   "عباس حلمي الأول"
+  ],
+  "answer": 2,
+  "explanation": "سحب محمد علي باشا قواته من الحجاز ونجد والشام بموجب معاهدة لندن عام 1840م. وقد فرضت عليه الدول الأوروبية ذلك مقابل حكم وراثي لمصر.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1190",
+  "verdict": "fixed",
+  "question": "من طرفا معركة الطرف الأغر عام 1805م؟",
+  "options": [
+   "الأسطول البريطاني والأسطول الروسي",
+   "الأسطول الإسباني والأسطول العثماني",
+   "الأسطول البريطاني بقيادة نيلسون ضد الأسطولين الفرنسي والإسباني",
+   "الأسطول الفرنسي والأسطول الهولندي"
+  ],
+  "answer": 2,
+  "explanation": "دارت معركة الطرف الأغر عام 1805م بين الأسطول البريطاني بقيادة الأميرال نيلسون والأسطولين الفرنسي والإسباني المتحالفين. ووقعت قرب رأس الطرف الأغر جنوب غرب إسبانيا.",
+  "changes": "Shortened correct option; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1191",
+  "verdict": "fixed",
+  "question": "من انتصر في معركة الطرف الأغر عام 1805م؟",
+  "options": [
+   "الأسطول الفرنسي",
+   "الأسطول الإسباني",
+   "الأسطول البريطاني",
+   "الأسطول الروسي"
+  ],
+  "answer": 2,
+  "explanation": "انتصر الأسطول البريطاني في معركة الطرف الأغر وأنهى خطط نابليون لغزو بريطانيا. وقُتل الأميرال نيلسون في أثناء المعركة.",
+  "changes": "Made standalone (was follow-up); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1192",
+  "verdict": "fixed",
+  "question": "ما اسم الملك الآشوري الذي دمّر مدينة بابل عام 689 ق.م؟",
+  "options": [
+   "نبوخذ نصر",
+   "حمورابي",
+   "سنحاريب بن سرجون الثاني",
+   "سرجون الأكدي"
+  ],
+  "answer": 2,
+  "explanation": "دمّر الملك الآشوري سنحاريب بابل عام 689 ق.م بعد ثوراتها المتكررة على الحكم الآشوري. أما نبوخذ نصر وحمورابي فهما من ملوك بابل نفسها.",
+  "changes": "Corrected misspelled name (سخاريت→سنحاريب); added year; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1193",
+  "verdict": "fixed",
+  "question": "من أسس مدينة طرابلس الشام؟",
+  "options": [
+   "الآشوريون",
+   "الروم",
+   "الفينيقيون",
+   "العثمانيون"
+  ],
+  "answer": 2,
+  "explanation": "أسس الفينيقيون طرابلس الشام على ساحل لبنان، ويُنسب إنشاؤها إلى أهل صور وصيدا وأرواد. ومن هنا جاء اسمها اليوناني الذي يعني المدن الثلاث.",
+  "changes": "Replaced 'Canaanites' option (Phoenicians were Canaanites, so arguably correct); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1194",
+  "verdict": "fixed",
+  "question": "متى بدأت الثورة الصناعية في العالم؟",
+  "options": [
+   "في القرن السابع عشر",
+   "في القرن التاسع عشر",
+   "في القرن الثامن عشر",
+   "في القرن الخامس عشر"
+  ],
+  "answer": 2,
+  "explanation": "بدأت الثورة الصناعية في بريطانيا خلال النصف الثاني من القرن الثامن عشر الميلادي. وكان اختراع الآلة البخارية وتطويرها من أبرز محركاتها.",
+  "changes": "Ordinal wording for centuries; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1195",
+  "verdict": "fixed",
+  "question": "متى أُعلن قيام دولة الإمارات العربية المتحدة؟",
+  "options": [
+   "2 ديسمبر 1960م",
+   "15 يناير 1971م",
+   "2 ديسمبر 1971م",
+   "2 ديسمبر 1972م"
+  ],
+  "answer": 2,
+  "explanation": "أُعلن قيام دولة الإمارات العربية المتحدة في 2 ديسمبر 1971م برئاسة الشيخ زايد بن سلطان آل نهيان. وانضمت إمارة رأس الخيمة إلى الاتحاد في فبراير 1972م.",
+  "changes": "Corrected country name; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1196",
+  "verdict": "fixed",
+  "question": "متى أُعيد افتتاح قناة السويس للملاحة بعد إغلاقها إثر حرب 1967م؟",
+  "options": [
+   "عام 1973م",
+   "عام 1980م",
+   "عام 1975م",
+   "عام 1969م"
+  ],
+  "answer": 2,
+  "explanation": "أُعيد افتتاح قناة السويس للملاحة في 5 يونيو 1975م بعد إغلاق دام ثماني سنوات منذ حرب 1967م. وقد افتتحها الرئيس أنور السادات بنفسه.",
+  "changes": "Marked answer (1978) was wrong; corrected option to 1975; clarified question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1197",
+  "verdict": "fixed",
+  "question": "إلى أي البلدان ترجع الحضارة الفينيقية؟",
+  "options": [
+   "مصر وليبيا",
+   "العراق والأردن",
+   "الشام (سوريا ولبنان)",
+   "اليونان"
+  ],
+  "answer": 2,
+  "explanation": "نشأت الحضارة الفينيقية على ساحل بلاد الشام في لبنان وسوريا الحاليتين ومن أشهر مدنها صور وصيدا وجبيل. وقد اشتهر الفينيقيون بالتجارة البحرية ونشر الأبجدية.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1198",
+  "verdict": "fixed",
+  "question": "إلى أي البلدان ترجع الحضارة الآشورية؟",
+  "options": [
+   "مصر",
+   "اليمن",
+   "العراق",
+   "الهند"
+  ],
+  "answer": 2,
+  "explanation": "نشأت الحضارة الآشورية في شمال بلاد الرافدين في العراق الحالي ومن عواصمها آشور ونينوى. وقد بلغت أوج قوتها في القرنين الثامن والسابع قبل الميلاد.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1199",
+  "verdict": "fixed",
+  "question": "في أي عام اندلعت الثورة الفرنسية الكبرى؟",
+  "options": [
+   "عام 1848م",
+   "عام 1830م",
+   "عام 1789م",
+   "عام 1871م"
+  ],
+  "answer": 2,
+  "explanation": "اندلعت الثورة الفرنسية الكبرى عام 1789م وكان اقتحام سجن الباستيل في 14 يوليو من رموزها. وقد أنهت الحكم الملكي المطلق ورفعت شعار الحرية والمساواة والإخاء.",
+  "changes": "'Most famous' is subjective; rephrased; replaced ambiguous 'July Revolution' option; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1200",
+  "verdict": "fixed",
+  "question": "ما الاسم الحقيقي لصلاح الدين الأيوبي؟",
+  "options": [
+   "يوسف بن أيوب",
+   "أحمد بن علي",
+   "محمد بن قلاوون",
+   "عماد الدين زنكي"
+  ],
+  "answer": 0,
+  "explanation": "اسم صلاح الدين الحقيقي يوسف بن أيوب بن شاذي، أما صلاح الدين فلقب له. وقد أسس الدولة الأيوبية واسترد القدس من الصليبيين عام 1187م.",
+  "changes": "Added 'الأيوبي'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1201",
+  "verdict": "fixed",
+  "question": "من أول رئيس لمجلس شورى النواب في مصر عام 1866م؟",
+  "options": [
+   "سعد زغلول",
+   "مصطفى كامل",
+   "محمد سلطان باشا",
+   "إسماعيل راغب باشا"
+  ],
+  "answer": 3,
+  "explanation": "ترأس إسماعيل راغب باشا أول مجلس نيابي مصري وهو مجلس شورى النواب الذي افتتح في نوفمبر 1866م في عهد الخديوي إسماعيل. أما محمد سلطان باشا فترأس المجلس لاحقاً عام 1881م.",
+  "changes": "Marked answer (Muhammad Sultan Pasha) was not the first president; first was Ismail Ragheb Pasha (1866); specified the 1866 council and added correct option; answer index 3.",
+  "confidence": "high",
+  "sources": [
+   "https://www.masrawy.com/news/news_egypt/details/2026/1/11/2923180/",
+   "https://www.wikipedia.org/wiki/Raghib_Pasha"
+  ]
+ },
+ {
+  "id": "ar-history-1202",
+  "verdict": "fixed",
+  "question": "من أول من أدخل نظام الدواوين في الإسلام؟",
+  "options": [
+   "أبو بكر الصديق",
+   "علي بن أبي طالب",
+   "عمر بن الخطاب",
+   "عثمان بن عفان"
+  ],
+  "answer": 2,
+  "explanation": "كان عمر بن الخطاب أول من دوّن الدواوين في الإسلام لتنظيم أعطيات الجند وشؤون الدولة. وقد اقتبس فكرتها من نظم الفرس والروم.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1203",
+  "verdict": "fixed",
+  "question": "من أول خليفة عباسي أمر بترجمة الكتب إلى العربية؟",
+  "options": [
+   "هارون الرشيد",
+   "المأمون",
+   "أبو جعفر المنصور",
+   "المهدي"
+  ],
+  "answer": 2,
+  "explanation": "يذكر المؤرخون أن أبا جعفر المنصور كان أول خليفة تُرجمت له كتب من اليونانية والفارسية والسريانية. ثم بلغت حركة الترجمة ذروتها في عهد المأمون وبيت الحكمة.",
+  "changes": "Added 'عباسي'; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1204",
+  "verdict": "fixed",
+  "question": "متى بدأ تشغيل أول ترام في القاهرة؟",
+  "options": [
+   "عام 1910 م",
+   "عام 1880 م",
+   "عام 1896 م",
+   "عام 1925 م"
+  ],
+  "answer": 2,
+  "explanation": "بدأ تشغيل أول خط ترام في القاهرة عام 1896م في عهد الخديوي عباس حلمي الثاني. وكان من أوائل خطوط الترام في الشرق الأوسط وأفريقيا.",
+  "changes": "Fixed odd wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1205",
+  "verdict": "fixed",
+  "question": "من آخر ملوك فرنسا الذين حملوا اسم لويس مع رقم؟",
+  "options": [
+   "لويس السادس عشر",
+   "لويس الرابع عشر",
+   "لويس الثامن عشر",
+   "لويس الخامس عشر"
+  ],
+  "answer": 2,
+  "explanation": "كان لويس الثامن عشر آخر ملوك فرنسا الذين حملوا اسم لويس مع رقم، وحكم بعد سقوط نابليون حتى عام 1824م. أما لويس السابع عشر فلم يحكم فعلياً.",
+  "changes": "Count of 'Louis' kings is ambiguous (Louis XVII never reigned; Louis-Philippe); rewrote to the last numbered Louis; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1206",
+  "verdict": "fixed",
+  "question": "ما المعركة البحرية التي دمّر فيها الأسطول الإنجليزي الأسطول الفرنسي قرب الإسكندرية عام 1798م؟",
+  "options": [
+   "معركة نافارين",
+   "معركة الطرف الأغر",
+   "معركة أبو قير",
+   "معركة ليبانتو"
+  ],
+  "answer": 2,
+  "explanation": "دمّر الأسطول الإنجليزي بقيادة نيلسون الأسطول الفرنسي في خليج أبو قير عام 1798م. وأدى ذلك إلى عزل الحملة الفرنسية في مصر.",
+  "changes": "Ambiguous (Trafalgar also destroyed French fleet); added place and year; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1207",
+  "verdict": "fixed",
+  "question": "ما الثورة المصرية التي بلغت ذروتها في مظاهرة عابدين عام 1881م؟",
+  "options": [
+   "ثورة 1919",
+   "ثورة يوليو",
+   "الثورة العرابية",
+   "ثورة القاهرة الأولى"
+  ],
+  "answer": 2,
+  "explanation": "قاد أحمد عرابي مظاهرة عابدين في سبتمبر 1881م أمام الخديوي توفيق مطالباً بمطالب الجيش والأمة. وانتهت الثورة العرابية بهزيمتها في التل الكبير والاحتلال البريطاني عام 1882م.",
+  "changes": "Original said 'against the British' in 1881 (the revolt was against the Khedive/foreign control; British came 1882); rephrased; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1208",
+  "verdict": "fixed",
+  "question": "متى اغتيل عباس الموسوي الأمين العام لحزب الله مع زوجته وابنه؟",
+  "options": [
+   "عام 2000 م",
+   "عام 1985 م",
+   "عام 1992 م",
+   "عام 1996 م"
+  ],
+  "answer": 2,
+  "explanation": "اغتالت مروحيات إسرائيلية عباس الموسوي في جنوب لبنان في 16 فبراير 1992م مع زوجته وابنه الصغير. وخلفه حسن نصر الله في الأمانة العامة للحزب.",
+  "changes": "Neutral wording; 'children'→'son' for accuracy; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1209",
+  "verdict": "fixed",
+  "question": "ما الاتحاد الذي أُنشئ في دول المغرب العربي عام 1989م؟",
+  "options": [
+   "مجلس التعاون المغاربي",
+   "جامعة المغرب العربي",
+   "اتحاد المغرب العربي",
+   "السوق المغاربية المشتركة"
+  ],
+  "answer": 2,
+  "explanation": "أُعلن تأسيس اتحاد المغرب العربي في مراكش في 17 فبراير 1989م. ويضم المغرب والجزائر وتونس وليبيا وموريتانيا.",
+  "changes": "Corrected official name; hamza; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1210",
+  "verdict": "fixed",
+  "question": "متى أُعلنت قبرص جمهورية مستقلة؟",
+  "options": [
+   "عام 1970 م",
+   "عام 1945 م",
+   "عام 1960 م",
+   "عام 1974 م"
+  ],
+  "answer": 2,
+  "explanation": "نالت قبرص استقلالها عن بريطانيا وأُعلنت جمهورية في 16 أغسطس 1960م. وكان مكاريوس الثالث أول رئيس لها.",
+  "changes": "Marked answer (1959) was wrong; corrected option to 1960; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1211",
+  "verdict": "fixed",
+  "question": "في أي عام وقع تفجير الشاحنة المفخخة في مرآب مركز التجارة العالمي بنيويورك؟",
+  "options": [
+   "عام 2001 م",
+   "عام 1990 م",
+   "عام 1993 م",
+   "عام 1998 م"
+  ],
+  "answer": 2,
+  "explanation": "وقع تفجير شاحنة مفخخة في مرآب مركز التجارة العالمي في 26 فبراير 1993م. أما هجمات الطائرات التي دمرت البرجين فكانت في 11 سبتمبر 2001م.",
+  "changes": "Ambiguous (2001 attack also); specified the 1993 truck bombing; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1212",
+  "verdict": "fixed",
+  "question": "متى توفي أحمد الشقيري أول رئيس لمنظمة التحرير الفلسطينية؟",
+  "options": [
+   "عام 1990 م",
+   "عام 1975 م",
+   "عام 1980 م",
+   "عام 1969 م"
+  ],
+  "answer": 2,
+  "explanation": "توفي أحمد الشقيري في فبراير 1980م في عمّان ودُفن في غور الأردن. وكان قد تولى رئاسة منظمة التحرير منذ تأسيسها عام 1964م حتى عام 1967م.",
+  "changes": "Marked answer (1981) was wrong; corrected option to 1980; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1213",
+  "verdict": "fixed",
+  "question": "في أي عام انضمت بلغاريا إلى دول المحور في الحرب العالمية الثانية؟",
+  "options": [
+   "عام 1914 م",
+   "عام 1939 م",
+   "عام 1941 م",
+   "عام 1943 م"
+  ],
+  "answer": 2,
+  "explanation": "انضمت بلغاريا إلى دول المحور في 1 مارس 1941م ودخلت القوات الألمانية أراضيها بموافقتها. ولذلك لم يكن الوجود الألماني فيها احتلالاً بالمعنى الدقيق.",
+  "changes": "Premise 'Germany occupied Bulgaria' is inaccurate (Bulgaria was an ally); rephrased; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1214",
+  "verdict": "fixed",
+  "question": "متى احتل الفرنسيون مصر؟",
+  "options": [
+   "عام 1882 م",
+   "عام 1801 م",
+   "عام 1798 م",
+   "عام 1807 م"
+  ],
+  "answer": 2,
+  "explanation": "وصلت الحملة الفرنسية بقيادة نابليون بونابرت إلى الإسكندرية في يوليو 1798م واحتلت مصر. وانتهت الحملة بخروج الفرنسيين عام 1801م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1215",
+  "verdict": "fixed",
+  "question": "ما الحزب الذي تزعمه هتلر في ألمانيا؟",
+  "options": [
+   "الحزب الشيوعي",
+   "الحزب الديمقراطي",
+   "الحزب النازي",
+   "حزب الوسط"
+  ],
+  "answer": 2,
+  "explanation": "تزعم أدولف هتلر حزب العمال الألماني الاشتراكي القومي المعروف بالحزب النازي منذ عام 1921م. ووصل إلى منصب المستشار عام 1933م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1216",
+  "verdict": "fixed",
+  "question": "متى استقلت غانا؟",
+  "options": [
+   "عام 1960 م",
+   "عام 1950 م",
+   "عام 1957 م",
+   "عام 1962 م"
+  ],
+  "answer": 2,
+  "explanation": "استقلت غانا عن بريطانيا في 6 مارس 1957م بقيادة كوامي نكروما. وكانت تُعرف قبل ذلك باسم ساحل الذهب.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1217",
+  "verdict": "fixed",
+  "question": "متى صدر الحكم بالإعدام على قتلة الرئيس المصري أنور السادات؟",
+  "options": [
+   "عام 1981 م",
+   "عام 1985 م",
+   "عام 1982 م",
+   "عام 1984 م"
+  ],
+  "answer": 2,
+  "explanation": "صدر الحكم بإعدام خالد الإسلامبولي ورفاقه في مارس 1982م ونُفذ في أبريل من العام نفسه. وقد اغتيل السادات في 6 أكتوبر 1981م أثناء العرض العسكري.",
+  "changes": "Plural 'killers' (several were sentenced); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1218",
+  "verdict": "fixed",
+  "question": "ما اسم ميناء إيلات قبل أن تحتله إسرائيل عام 1949م؟",
+  "options": [
+   "ميناء العقبة",
+   "ميناء غزة",
+   "أم الرشراش",
+   "ميناء العريش"
+  ],
+  "answer": 2,
+  "explanation": "كانت أم الرشراش قرية عربية على خليج العقبة احتلتها إسرائيل عام 1949م وأقامت مكانها ميناء إيلات. ويقع ميناء العقبة الأردني بجوارها.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1219",
+  "verdict": "fixed",
+  "question": "ما أول حزب شيوعي وصل إلى السلطة وانفرد بالحكم في العالم؟",
+  "options": [
+   "الحزب الصيني",
+   "الحزب الكوبي",
+   "الحزب الشيوعي في روسيا (البلاشفة)",
+   "الحزب الفيتنامي"
+  ],
+  "answer": 2,
+  "explanation": "استولى البلاشفة بقيادة لينين على السلطة في روسيا بثورة أكتوبر 1917م وأقاموا حكم الحزب الواحد. وأصبح الحزب لاحقاً الحزب الشيوعي للاتحاد السوفيتي.",
+  "changes": "Rephrased loaded wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1220",
+  "verdict": "fixed",
+  "question": "متى فجرت الصين أول قنبلة ذرية لها؟",
+  "options": [
+   "عام 1950 م",
+   "عام 1970 م",
+   "عام 1964 م",
+   "عام 1960 م"
+  ],
+  "answer": 2,
+  "explanation": "أجرت الصين أول تفجير نووي لها في 16 أكتوبر 1964م في موقع لوب نور. وبذلك أصبحت خامس دولة تمتلك السلاح النووي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1221",
+  "verdict": "fixed",
+  "question": "متى فجّر الاتحاد السوفيتي أول قنبلة ذرية له؟",
+  "options": [
+   "عام 1955 م",
+   "عام 1945 م",
+   "عام 1949 م",
+   "عام 1952 م"
+  ],
+  "answer": 2,
+  "explanation": "فجّر الاتحاد السوفيتي أول قنبلة ذرية في 29 أغسطس 1949م في كازاخستان. فأنهى بذلك احتكار الولايات المتحدة للسلاح النووي.",
+  "changes": "Russia→Soviet Union (correct state in 1949); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1222",
+  "verdict": "fixed",
+  "question": "متى فجرت الولايات المتحدة الأمريكية أول قنبلة ذرية لها؟",
+  "options": [
+   "عام 1952 م",
+   "عام 1940 م",
+   "عام 1945 م",
+   "عام 1949 م"
+  ],
+  "answer": 2,
+  "explanation": "فجرت الولايات المتحدة أول قنبلة ذرية في تجربة ترينيتي بولاية نيومكسيكو في 16 يوليو 1945م. وبعد أسابيع ألقت قنبلتين على هيروشيما وناغازاكي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1223",
+  "verdict": "fixed",
+  "question": "متى فجرت بريطانيا أول قنبلة ذرية لها؟",
+  "options": [
+   "عام 1945 م",
+   "عام 1960 م",
+   "عام 1952 م",
+   "عام 1949 م"
+  ],
+  "answer": 2,
+  "explanation": "فجرت بريطانيا أول قنبلة ذرية لها في 3 أكتوبر 1952م قرب جزر مونتي بيلو في أستراليا. وكانت ثالث دولة تمتلك السلاح النووي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1224",
+  "verdict": "fixed",
+  "question": "متى فجرت فرنسا أول قنبلة ذرية لها؟",
+  "options": [
+   "عام 1950 م",
+   "عام 1970 م",
+   "عام 1960 م",
+   "عام 1964 م"
+  ],
+  "answer": 2,
+  "explanation": "فجرت فرنسا أول قنبلة ذرية لها في 13 فبراير 1960م في صحراء الجزائر قرب رقان. وكانت رابع دولة تمتلك السلاح النووي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1225",
+  "verdict": "fixed",
+  "question": "ما اسم بليز حتى عام 1973م؟",
+  "options": [
+   "غيانا البريطانية",
+   "روديسيا",
+   "هندوراس البريطانية",
+   "ساحل الذهب"
+  ],
+  "answer": 2,
+  "explanation": "كانت بليز مستعمرة بريطانية تُعرف باسم هندوراس البريطانية حتى غيّرت اسمها عام 1973م. ونالت استقلالها عن بريطانيا عام 1981م.",
+  "changes": "Spelling بليز; removed article; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1226",
+  "verdict": "fixed",
+  "question": "ما الدولتان الأوروبيتان اللتان تعاقبتا على استعمار إندونيسيا قبل استقلالها عام 1945م؟",
+  "options": [
+   "ألمانيا وإيطاليا",
+   "إسبانيا والبرتغال",
+   "البرتغال ثم هولندا",
+   "بلجيكا والدنمارك"
+  ],
+  "answer": 2,
+  "explanation": "وصل البرتغاليون إلى جزر الملوك في القرن السادس عشر، ثم سيطر الهولنديون على معظم إندونيسيا لفترة طويلة امتدت قروناً. وأعلنت إندونيسيا استقلالها في 17 أغسطس 1945م.",
+  "changes": "Replaced 'Britain and France' (both briefly controlled Java 1806–1816, arguable); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1227",
+  "verdict": "fixed",
+  "question": "ما ترتيب الحاكم بأمر الله بين خلفاء الفاطميين؟",
+  "options": [
+   "الثالث",
+   "الخامس",
+   "السادس",
+   "الرابع"
+  ],
+  "answer": 2,
+  "explanation": "الحاكم بأمر الله هو الخليفة الفاطمي السادس بعد المهدي والقائم والمنصور والمعز والعزيز. وقد اختفى في ظروف غامضة عام 411ه.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1228",
+  "verdict": "fixed",
+  "question": "متى أُعدم سيد قطب؟",
+  "options": [
+   "عام 1954 م",
+   "عام 1960 م",
+   "عام 1966 م",
+   "عام 1970 م"
+  ],
+  "answer": 2,
+  "explanation": "نُفذ حكم الإعدام في سيد قطب في 29 أغسطس 1966م في عهد جمال عبد الناصر. ومن أشهر مؤلفاته تفسير «في ظلال القرآن».",
+  "changes": "Neutral wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1229",
+  "verdict": "fixed",
+  "question": "متى توفي العاهل الأردني الملك حسين؟",
+  "options": [
+   "عام 1995 م",
+   "عام 2005 م",
+   "7 فبراير 1999 م",
+   "7 يناير 1999 م"
+  ],
+  "answer": 2,
+  "explanation": "توفي الملك حسين بن طلال في 7 فبراير 1999م بعد صراع مع مرض السرطان. وتولى العرش بعده ابنه الملك عبد الله الثاني.",
+  "changes": "Marked date (7 Jan 1999) was wrong; corrected to 7 Feb 1999; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1230",
+  "verdict": "fixed",
+  "question": "متى توفي أمير البحرين الشيخ عيسى بن سلمان آل خليفة؟",
+  "options": [
+   "1 يناير 1999 م",
+   "15 مايو 1999 م",
+   "6 مارس 1999 م",
+   "6 مارس 1995 م"
+  ],
+  "answer": 2,
+  "explanation": "توفي الشيخ عيسى بن سلمان آل خليفة في 6 مارس 1999م بعد حكم دام قرابة 38 عاماً. وخلفه ابنه الشيخ حمد بن عيسى الذي صار ملكاً عام 2002م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1231",
+  "verdict": "fixed",
+  "question": "من الملك المغربي الذي توفي في 23 يوليو 1999م؟",
+  "options": [
+   "محمد السادس",
+   "محمد الخامس",
+   "الحسن الثاني",
+   "الحسن الأول"
+  ],
+  "answer": 2,
+  "explanation": "توفي الملك الحسن الثاني في 23 يوليو 1999م بعد حكم دام 38 عاماً. وخلفه ابنه الملك محمد السادس.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1232",
+  "verdict": "fixed",
+  "question": "في أي عام جُدّد للرئيس حسني مبارك لولاية رابعة؟",
+  "options": [
+   "عام 1995 م",
+   "عام 2000 م",
+   "عام 1999 م",
+   "عام 2005 م"
+  ],
+  "answer": 2,
+  "explanation": "جُدّد لحسني مبارك لولاية رابعة باستفتاء شعبي في سبتمبر 1999م. وكان قد تولى الرئاسة لأول مرة عام 1981م بعد اغتيال السادات.",
+  "changes": "Replaced exact day (referendum held 26 Sep 1999, not certain of 27) with year; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1233",
+  "verdict": "fixed",
+  "question": "متى استقلت مدغشقر؟",
+  "options": [
+   "عام 1950 م",
+   "عام 1965 م",
+   "26 يونيو 1960 م",
+   "عام 1975 م"
+  ],
+  "answer": 2,
+  "explanation": "استقلت مدغشقر عن فرنسا في 26 يونيو 1960م. وهي رابع أكبر جزيرة في العالم وتقع في المحيط الهندي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1234",
+  "verdict": "fixed",
+  "question": "متى غادرت الحملة الفرنسية بقيادة نابليون جزيرة مالطة متجهة إلى مصر؟",
+  "options": [
+   "عام 1800 م",
+   "عام 1795 م",
+   "19 يونيو 1798 م",
+   "عام 1802 م"
+  ],
+  "answer": 2,
+  "explanation": "استولى نابليون على مالطة في يونيو 1798م ثم أبحر منها في 19 يونيو متجهاً إلى مصر. ووصلت الحملة إلى الإسكندرية في أول يوليو 1798م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1235",
+  "verdict": "fixed",
+  "question": "ما الحزب الذي أسسه الزعيم المصري مصطفى كامل؟",
+  "options": [
+   "حزب الوفد",
+   "حزب الأمة",
+   "الحزب الوطني",
+   "حزب الأحرار الدستوريين"
+  ],
+  "answer": 2,
+  "explanation": "أسس مصطفى كامل الحزب الوطني عام 1907م للمطالبة بجلاء الاحتلال البريطاني عن مصر. وتولى رئاسته بعد وفاته محمد فريد.",
+  "changes": "His age at death is ambiguous (33 Gregorian / 34 Hijri) and duplicated by ar-history-1264; rewrote to his party; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1236",
+  "verdict": "fixed",
+  "question": "ما موقعة المزرعة؟",
+  "options": [
+   "معركة ضد الصليبيين",
+   "معركة ضد المغول",
+   "معركة عام 1925 م في سوريا بين العرب والفرنسيين",
+   "معركة ضد العثمانيين"
+  ],
+  "answer": 2,
+  "explanation": "وقعت معركة المزرعة في جبل العرب في أغسطس 1925م ضمن الثورة السورية الكبرى. وانتصر فيها الثوار بقيادة سلطان باشا الأطرش على حملة فرنسية كبيرة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1237",
+  "verdict": "fixed",
+  "question": "لماذا أعلن جمال عبد الناصر قطع العلاقات مع ألمانيا الغربية عام 1965م؟",
+  "options": [
+   "بسبب خلافات حدودية",
+   "بسبب الديون",
+   "لإقامتها علاقات دبلوماسية مع إسرائيل",
+   "لدعمها العدوان الثلاثي"
+  ],
+  "answer": 2,
+  "explanation": "قطعت مصر علاقاتها مع ألمانيا الغربية في مايو 1965م بعد إعلان بون إقامة علاقات دبلوماسية كاملة مع إسرائيل. وتبعتها في ذلك دول عربية أخرى.",
+  "changes": "Neutral wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1238",
+  "verdict": "fixed",
+  "question": "ما شعار ثورة 23 يوليو 1952م في مصر؟",
+  "options": [
+   "الحرية والعدالة",
+   "العلم والعمل",
+   "الاتحاد، النظام، العمل",
+   "عيش، حرية، عدالة اجتماعية"
+  ],
+  "answer": 2,
+  "explanation": "رفعت ثورة يوليو شعار «الاتحاد والنظام والعمل» وتبنته هيئة التحرير التي أنشأها مجلس قيادة الثورة عام 1953م. وكان الهدف حشد المصريين حول النظام الجديد.",
+  "changes": "Clarified question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1239",
+  "verdict": "fixed",
+  "question": "ماذا فعلت إسرائيل في تونس في أكتوبر 1985م؟",
+  "options": [
+   "وقعت معاهدة سلام",
+   "أنشأت مستوطنة",
+   "شنّت غارة لقصف مقر منظمة التحرير الفلسطينية",
+   "أغلقت سفارتها"
+  ],
+  "answer": 2,
+  "explanation": "شنت الطائرات الإسرائيلية في 1 أكتوبر 1985م غارة على مقر منظمة التحرير في حمام الشط جنوب العاصمة تونس. وأسفرت الغارة عن سقوط عشرات القتلى من الفلسطينيين والتونسيين.",
+  "changes": "Grammar of correct option; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1240",
+  "verdict": "fixed",
+  "question": "ما المنصب الذي كان يشغله شمس بدران عند حرب يونيو 1967م؟",
+  "options": [
+   "رئيس أركان الجيش",
+   "وزير الداخلية",
+   "وزير الحربية",
+   "مدير المخابرات العامة"
+  ],
+  "answer": 2,
+  "explanation": "كان شمس بدران وزيراً للحربية في مصر عند وقوع حرب يونيو 1967م. وقد حوكم بعد الحرب وصدر بحقه حكم بالسجن.",
+  "changes": "Date of the torture trial could not be verified; rewrote to a verifiable fact about Shams Badran; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1241",
+  "verdict": "fixed",
+  "question": "من القائد الأمريكي الذي كان القائد الأعلى لقوات الحلفاء في أوروبا خلال الحرب العالمية الثانية؟",
+  "options": [
+   "جورج باتون",
+   "دوجلاس ماكارثر",
+   "آيزنهاور",
+   "عمر برادلي"
+  ],
+  "answer": 2,
+  "explanation": "تولى دوايت آيزنهاور القيادة العليا لقوات الحلفاء في أوروبا وأشرف على إنزال نورماندي عام 1944م. وانتُخب لاحقاً رئيساً للولايات المتحدة عام 1952م.",
+  "changes": "Added 'in Europe' (MacArthur was supreme commander in the Pacific); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1242",
+  "verdict": "fixed",
+  "question": "ما الاسم القديم لدولة الإمارات العربية المتحدة؟",
+  "options": [
+   "المحميات الجنوبية",
+   "اتحاد الجنوب العربي",
+   "الإمارات المتصالحة",
+   "الساحل الشمالي"
+  ],
+  "answer": 2,
+  "explanation": "عُرفت المنطقة باسم الإمارات المتصالحة بسبب معاهدات الهدنة التي وقعها شيوخها مع بريطانيا في القرن التاسع عشر. وقد قامت دولة الإمارات العربية المتحدة عام 1971م.",
+  "changes": "Replaced 'ساحل عمان' (Trucial Oman, also a historical name) and vague 'إمارات الخليج' with clearly wrong options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1243",
+  "verdict": "fixed",
+  "question": "من الزعيم الأيرلندي الملقب ب«المحرر» الذي قاد حركة إلغاء الاتحاد مع بريطانيا في القرن التاسع عشر؟",
+  "options": [
+   "مايكل كولينز",
+   "إيمون دي فاليرا",
+   "دانيال أوكونيل",
+   "تشارلز بارنيل"
+  ],
+  "answer": 2,
+  "explanation": "قاد دانيال أوكونيل في أربعينيات القرن التاسع عشر حركة إلغاء الاتحاد بين أيرلندا وبريطانيا ولُقب بالمحرر. وقد نجح قبل ذلك في انتزاع حقوق الكاثوليك عام 1829م.",
+  "changes": "'Founder of Irish separatist movement' is ambiguous; specified Repeal movement and epithet; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1244",
+  "verdict": "fixed",
+  "question": "متى استقل السودان؟",
+  "options": [
+   "أول مارس 1950 م",
+   "23 يوليو 1952 م",
+   "أول يناير 1956 م",
+   "أول يناير 1960 م"
+  ],
+  "answer": 2,
+  "explanation": "أُعلن استقلال السودان في الأول من يناير 1956م بعد انتهاء الحكم الثنائي البريطاني المصري. وكان إسماعيل الأزهري أول رئيس وزراء له.",
+  "changes": "Grammar; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1245",
+  "verdict": "fixed",
+  "question": "متى انضم السودان إلى جامعة الدول العربية؟",
+  "options": [
+   "يناير 1950 م",
+   "يوليو 1958 م",
+   "19 يناير 1956 م",
+   "مارس 1945 م"
+  ],
+  "answer": 2,
+  "explanation": "انضم السودان إلى جامعة الدول العربية في 19 يناير 1956م بعد أيام من استقلاله. وكان تاسع دولة تنضم إلى الجامعة.",
+  "changes": "Made standalone; grammar (masculine); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1246",
+  "verdict": "fixed",
+  "question": "متى وُضع حجر الأساس لبناء السد العالي؟",
+  "options": [
+   "في 23 يوليو 1952 م",
+   "في 15 مايو 1964 م",
+   "في 9 يناير 1960 م",
+   "في 26 يوليو 1956 م"
+  ],
+  "answer": 2,
+  "explanation": "وضع الرئيس جمال عبد الناصر حجر الأساس للسد العالي في أسوان في 9 يناير 1960م. وقد اكتمل بناؤه عام 1970م بمساعدة الاتحاد السوفيتي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1247",
+  "verdict": "fixed",
+  "question": "كم سنة استمر الاستعمار الفرنسي للجزائر؟",
+  "options": [
+   "100 سنة",
+   "150 سنة",
+   "132 سنة",
+   "90 سنة"
+  ],
+  "answer": 2,
+  "explanation": "احتلت فرنسا الجزائر عام 1830م ونالت الجزائر استقلالها عام 1962م بعد 132 عاماً. وقد سبق الاستقلالَ ثورةُ التحرير التي اندلعت عام 1954م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1248",
+  "verdict": "fixed",
+  "question": "متى استقل اتحاد الملايو (ماليزيا حالياً) عن بريطانيا؟",
+  "options": [
+   "1 يناير 1957 م",
+   "15 أغسطس 1960 م",
+   "31 أغسطس 1957 م",
+   "1 يناير 1948 م"
+  ],
+  "answer": 2,
+  "explanation": "استقل اتحاد الملايو عن بريطانيا في 31 أغسطس 1957م وكان تونكو عبد الرحمن أول رئيس وزراء له. ثم تشكلت ماليزيا بصيغتها الحالية في 16 سبتمبر 1963م.",
+  "changes": "Original called Malaysia an 'Islamic Republic' (it is a federal monarchy) and marked 16 Sep 1963 (formation, not independence); rewrote to Malaya's independence 31 Aug 1957; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1249",
+  "verdict": "fixed",
+  "question": "من أول رئيس لمنظمة التحرير الفلسطينية؟",
+  "options": [
+   "ياسر عرفات",
+   "محمود عباس",
+   "أحمد الشقيري",
+   "صلاح خلف"
+  ],
+  "answer": 2,
+  "explanation": "كان أحمد الشقيري أول رئيس لمنظمة التحرير الفلسطينية عند تأسيسها في القدس عام 1964م. وخلفه يحيى حمودة ثم ياسر عرفات عام 1969م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1250",
+  "verdict": "fixed",
+  "question": "ما القمة العربية التي اعترفت عام 1974م بمنظمة التحرير الفلسطينية ممثلاً شرعياً ووحيداً للشعب الفلسطيني؟",
+  "options": [
+   "قمة القاهرة",
+   "قمة الرباط",
+   "قمة الإسكندرية",
+   "قمة الخرطوم"
+  ],
+  "answer": 1,
+  "explanation": "أقرت قمة الرباط في أكتوبر 1974م أن منظمة التحرير هي الممثل الشرعي الوحيد للشعب الفلسطيني. وفي الشهر التالي ألقى ياسر عرفات خطابه الشهير في الأمم المتحدة.",
+  "changes": "Marked answer (Alexandria 1964) was wrong; the recognition was at Rabat 1974; answer index 1; added year; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1251",
+  "verdict": "fixed",
+  "question": "كيف توفي الرئيس العراقي عبد السلام عارف عام 1966م؟",
+  "options": [
+   "اغتيال سياسي",
+   "سكتة قلبية",
+   "تحطم طائرة مروحية كانت تقله",
+   "إعدام بعد انقلاب"
+  ],
+  "answer": 2,
+  "explanation": "لقي عبد السلام عارف مصرعه في أبريل 1966م حين تحطمت مروحيته قرب البصرة في أثناء عاصفة. وخلفه في الرئاسة شقيقه عبد الرحمن عارف.",
+  "changes": "Removed exact date (sources give 13 April); shortened correct option; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1252",
+  "verdict": "fixed",
+  "question": "متى نُفذ حكم الإعدام في سيد قطب ومحمد يوسف هواش وعبد الفتاح إسماعيل؟",
+  "options": [
+   "15 مايو 1971 م",
+   "23 يوليو 1954 م",
+   "29 أغسطس 1966 م",
+   "9 ديسمبر 1965 م"
+  ],
+  "answer": 2,
+  "explanation": "نُفذ حكم الإعدام في سيد قطب ورفيقيه فجر 29 أغسطس 1966م في القضية المعروفة بتنظيم 1965. وكانوا من قيادات جماعة الإخوان المسلمين في مصر.",
+  "changes": "Fixed garbled question wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1253",
+  "verdict": "fixed",
+  "question": "ما اللاءات الثلاث الشهيرة التي طرحتها قمة الخرطوم عام 1967 م؟",
+  "options": [
+   "لا حرب، لا استسلام، لا تفاوض",
+   "لا حدود، لا عوائق، لا تراجع",
+   "لا للصلح، لا للتفاوض، لا للاعتراف بإسرائيل",
+   "لا للهدنة، لا للانسحاب، لا للمساعدات"
+  ],
+  "answer": 2,
+  "explanation": "أعلنت قمة الخرطوم في أغسطس 1967م بعد النكسة لاءاتها الثلاث: لا صلح ولا تفاوض ولا اعتراف بإسرائيل. ولذلك عُرفت بقمة اللاءات الثلاث.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1254",
+  "verdict": "fixed",
+  "question": "متى أُغرقت المدمرة الإسرائيلية إيلات؟",
+  "options": [
+   "5 يونيو 1967 م",
+   "6 أكتوبر 1973 م",
+   "21 أكتوبر 1967 م",
+   "8 مارس 1969 م"
+  ],
+  "answer": 2,
+  "explanation": "أغرقت زوارق صواريخ مصرية المدمرة إيلات قبالة بورسعيد في 21 أكتوبر 1967م. وأصبح هذا اليوم عيداً للبحرية المصرية.",
+  "changes": "Eilat was a destroyer, not battleship; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1255",
+  "verdict": "fixed",
+  "question": "في أي عام انتُخب ياسر عرفات رئيساً للجنة التنفيذية لمنظمة التحرير الفلسطينية؟",
+  "options": [
+   "عام 1965 م",
+   "عام 1967 م",
+   "عام 1969 م",
+   "عام 1974 م"
+  ],
+  "answer": 2,
+  "explanation": "انتُخب ياسر عرفات رئيساً للجنة التنفيذية لمنظمة التحرير في فبراير 1969م خلال دورة المجلس الوطني في القاهرة. وظل في هذا المنصب حتى وفاته عام 2004م.",
+  "changes": "Exact date of his appointment as Fatah spokesman could not be verified; rewrote to a verifiable Arafat fact; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1256",
+  "verdict": "fixed",
+  "question": "ما المدينة السودانية التي تلتقي عندها سكة حديد السودان بالرحلات النهرية القادمة من أسوان؟",
+  "options": [
+   "كوستي",
+   "دنقلا",
+   "وادي حلفا",
+   "عطبرة"
+  ],
+  "answer": 2,
+  "explanation": "تقع وادي حلفا على الحدود المصرية السودانية وتنطلق منها سكة الحديد نحو الخرطوم وتصلها العبارات النيلية من أسوان. وقد غُمرت المدينة القديمة بمياه بحيرة السد العالي.",
+  "changes": "Original date of a first Cairo–Khartoum train is unverifiable (no through rail line exists); rewrote to a verifiable related fact; 4 options.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1257",
+  "verdict": "fixed",
+  "question": "أين عُقد المؤتمر الصهيوني الخامس عام 1901م؟",
+  "options": [
+   "في لندن",
+   "في باريس",
+   "في بازل في سويسرا",
+   "في فيينا"
+  ],
+  "answer": 2,
+  "explanation": "عُقد المؤتمر الصهيوني الخامس في مدينة بازل السويسرية في ديسمبر 1901م وأُقر فيه إنشاء الصندوق القومي اليهودي. وكانت بازل قد احتضنت المؤتمر الأول عام 1897م.",
+  "changes": "Moved year into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1258",
+  "verdict": "fixed",
+  "question": "أين توفي المفكر السوري عبد الرحمن الكواكبي مؤلف كتاب «طبائع الاستبداد»؟",
+  "options": [
+   "في دمشق",
+   "في حلب",
+   "في منفاه بمصر سنة 1902 م",
+   "في إسطنبول"
+  ],
+  "answer": 2,
+  "explanation": "توفي عبد الرحمن الكواكبي في القاهرة عام 1902م بعد أن هاجر إليها من حلب هرباً من التضييق العثماني. ومن أشهر كتبه أيضاً «أم القرى».",
+  "changes": "Quote marks; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1259",
+  "verdict": "fixed",
+  "question": "في أي بلد نُشرت «بروتوكولات حكماء صهيون» المزيفة لأول مرة؟",
+  "options": [
+   "فرنسا",
+   "ألمانيا",
+   "روسيا",
+   "بريطانيا"
+  ],
+  "answer": 2,
+  "explanation": "نُشرت البروتوكولات لأول مرة في روسيا عام 1903م في صحيفة «زناميا»، ثم أعاد سيرجي نيلوس نشرها عام 1905م. وقد ثبت أنها وثيقة مزيفة مقتبسة من كتاب فرنسي ساخر.",
+  "changes": "Original answer (1902, by 'Sergei Nelius') was wrong (first printed 1903 by Krushevan); rewrote to the country of first publication; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1260",
+  "verdict": "fixed",
+  "question": "في أي مدينة عُقد أول مؤتمر صهيوني بعد قيام إسرائيل عام 1951م؟",
+  "options": [
+   "تل أبيب",
+   "حيفا",
+   "القدس",
+   "يافا"
+  ],
+  "answer": 2,
+  "explanation": "عُقد المؤتمر الصهيوني الثالث والعشرون في القدس عام 1951م، وهو أول مؤتمر صهيوني يُعقد بعد قيام إسرائيل. وكانت المؤتمرات السابقة تُعقد في مدن أوروبية مثل بازل.",
+  "changes": "Original (first Zionist congress in Palestine on 23 Aug 1903) is wrong: that was the 6th Congress in Basel; rewrote; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1261",
+  "verdict": "fixed",
+  "question": "ما الدولة الأوروبية التي احتلت موريتانيا عام 1903 م؟",
+  "options": [
+   "بريطانيا",
+   "إسبانيا",
+   "فرنسا",
+   "البرتغال"
+  ],
+  "answer": 2,
+  "explanation": "أعلنت فرنسا حمايتها على موريتانيا عام 1903م ثم ضمتها إلى غرب أفريقيا الفرنسية. ونالت موريتانيا استقلالها عام 1960م.",
+  "changes": "Fixed spelling الأوروبية; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1262",
+  "verdict": "fixed",
+  "question": "متى توفي مؤسس الحركة الصهيونية تيودور هرتزل؟",
+  "options": [
+   "عام 1920 م",
+   "عام 1897 م",
+   "3 يوليو 1904 م",
+   "29 أغسطس 1904 م"
+  ],
+  "answer": 2,
+  "explanation": "توفي تيودور هرتزل في 3 يوليو 1904م في النمسا. وكان قد دعا إلى المؤتمر الصهيوني الأول في بازل عام 1897م.",
+  "changes": "Marked date (29 Aug 1904) was wrong; corrected to 3 July 1904; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1263",
+  "verdict": "fixed",
+  "question": "متى توفي الزعيم الوطني مصطفى كامل؟",
+  "options": [
+   "عام 1919 م",
+   "عام 1900 م",
+   "10 فبراير 1908 م",
+   "10 فبراير 1910 م"
+  ],
+  "answer": 2,
+  "explanation": "توفي مصطفى كامل في 10 فبراير 1908م وهو في ريعان شبابه. وكان من أبرز دعاة الجلاء عن مصر ومؤسس الحزب الوطني.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1264",
+  "verdict": "fixed",
+  "question": "ما الصحيفة التي أسسها مصطفى كامل عام 1900م؟",
+  "options": [
+   "الأهرام",
+   "المقطم",
+   "اللواء",
+   "المؤيد"
+  ],
+  "answer": 2,
+  "explanation": "أسس مصطفى كامل صحيفة اللواء عام 1900م لتكون منبراً للحركة الوطنية ضد الاحتلال البريطاني. أما المؤيد فكانت صحيفة الشيخ علي يوسف.",
+  "changes": "Age at death ambiguous (33 Gregorian / 34 Hijri); rewrote to his newspaper; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1265",
+  "verdict": "fixed",
+  "question": "بأي اسم عُرفت جامعة القاهرة عند إنشائها عام 1908م؟",
+  "options": [
+   "جامعة فؤاد الثاني",
+   "جامعة الملك فاروق",
+   "الجامعة المصرية ثم جامعة فؤاد الأول",
+   "جامعة الأزهر"
+  ],
+  "answer": 2,
+  "explanation": "أُنشئت جامعة القاهرة عام 1908م باسم الجامعة المصرية، ثم سُميت جامعة فؤاد الأول عام 1940م. وتحمل اسمها الحالي منذ عام 1953م.",
+  "changes": "Clarified question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1266",
+  "verdict": "fixed",
+  "question": "من الذي اغتال رئيس الوزراء بطرس غالي في 20 فبراير 1910م؟",
+  "options": [
+   "إبراهيم الورداني",
+   "مصطفى كامل",
+   "أحمد عرابي",
+   "سعد زغلول"
+  ],
+  "answer": 0,
+  "explanation": "أطلق إبراهيم الورداني النار على بطرس غالي في 20 فبراير 1910م لأنه رآه خائناً لرئاسته محكمة دنشواي ومواقف أخرى. وقد حُكم على الورداني بالإعدام ونُفذ فيه الحكم.",
+  "changes": "Shortened question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1267",
+  "verdict": "fixed",
+  "question": "متى بُنيت أول مصفاة لتكرير النفط في مصر؟",
+  "options": [
+   "عام 1952 م",
+   "عام 1925 م",
+   "عام 1913 م",
+   "عام 1938 م"
+  ],
+  "answer": 2,
+  "explanation": "بدأت مصفاة السويس العمل عام 1913م وتُعد أقدم مصفاة نفط في مصر وأفريقيا. وأنشأتها شركة حقول البترول الإنجليزية المصرية.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://portfolio-pplus.com/EntityMains/Details/653"
+  ]
+ },
+ {
+  "id": "ar-history-1268",
+  "verdict": "fixed",
+  "question": "متى احتل الجيش البريطاني القدس؟",
+  "options": [
+   "عام 1948 م",
+   "عام 1920 م",
+   "9 ديسمبر 1917 م",
+   "عام 1914 م"
+  ],
+  "answer": 2,
+  "explanation": "سُلّمت القدس للقوات البريطانية في 9 ديسمبر 1917م خلال الحرب العالمية الأولى. ودخلها الجنرال اللنبي رسمياً بعد ذلك بيومين.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1269",
+  "verdict": "fixed",
+  "question": "من الذي أسس بنك مصر في 7 مايو 1920 م؟",
+  "options": [
+   "سعد زغلول",
+   "مصطفى كامل",
+   "طلعت حرب",
+   "محمد فريد"
+  ],
+  "answer": 2,
+  "explanation": "أسس الاقتصادي طلعت حرب بنك مصر عام 1920م ليكون أول بنك برأس مال مصري خالص. وانبثقت عنه شركات وطنية كثيرة في الصناعة والنقل والسينما.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1270",
+  "verdict": "ok",
+  "question": "ما الحزب الذي أسسه الزعيم المصري سعد زغلول؟",
+  "options": [
+   "حزب الوفد",
+   "حزب الأمة",
+   "الحزب الوطني",
+   "حزب الأحرار الدستوريين"
+  ],
+  "answer": 0,
+  "explanation": "قاد سعد زغلول الوفد المصري منذ عام 1918م للمطالبة باستقلال مصر، ثم صار الوفد أكبر الأحزاب المصرية. أما حزب الأحرار الدستوريين فأسسه خصومه عام 1922م.",
+  "changes": "Explanation rewritten into two sentences; no other change.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1271",
+  "verdict": "fixed",
+  "question": "في أي عام صدر الدستور المصري الذي أعقب تصريح 28 فبراير 1922م؟",
+  "options": [
+   "عام 1952 م",
+   "عام 1930 م",
+   "عام 1923 م",
+   "عام 1936 م"
+  ],
+  "answer": 2,
+  "explanation": "صدر دستور 1923م في أبريل من ذلك العام وأقام في مصر نظاماً ملكياً دستورياً برلمانياً. وجاء بعد التصريح البريطاني الذي اعترف باستقلال مصر عام 1922م.",
+  "changes": "'First modern constitution' is ambiguous (1882 Fundamental Law also considered first); original date 18 April vs 19 April; rewrote; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1272",
+  "verdict": "fixed",
+  "question": "متى ألغى مصطفى كمال أتاتورك الخلافة الإسلامية في تركيا؟",
+  "options": [
+   "عام 1930 م",
+   "عام 1919 م",
+   "3 مارس 1924 م",
+   "3 مارس 1923 م"
+  ],
+  "answer": 2,
+  "explanation": "ألغت الجمعية الوطنية التركية الخلافة في 3 مارس 1924م بدفع من مصطفى كمال أتاتورك. ونُفي آخر الخلفاء عبد المجيد الثاني وأفراد أسرته إلى خارج تركيا.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1273",
+  "verdict": "fixed",
+  "question": "في أي عام دخلت قوات عبد العزيز آل سعود مكة المكرمة؟",
+  "options": [
+   "عام 1900 م",
+   "عام 1950 م",
+   "عام 1924 م",
+   "عام 1932 م"
+  ],
+  "answer": 2,
+  "explanation": "دخلت قوات عبد العزيز آل سعود مكة المكرمة في أكتوبر 1924م، ثم دخلت المدينة المنورة في ديسمبر 1925م. وأُعلن توحيد المملكة العربية السعودية عام 1932م.",
+  "changes": "Medina was entered in 1925, not 1924; question limited to Mecca; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1274",
+  "verdict": "fixed",
+  "question": "ما المرسوم الذي صدر في تركيا في 25 نوفمبر 1925م؟",
+  "options": [
+   "مرسوم تغيير اللغة",
+   "مرسوم إغلاق المدارس",
+   "مرسوم بتحريم لبس الطربوش واستبداله بالقبعة",
+   "مرسوم إلغاء السلطنة"
+  ],
+  "answer": 2,
+  "explanation": "صدر قانون القبعة في تركيا في 25 نوفمبر 1925م فحظر لبس الطربوش وفرض القبعة الأوروبية. وكان ضمن إصلاحات أتاتورك لتغريب المظاهر العامة.",
+  "changes": "Added year to question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1275",
+  "verdict": "fixed",
+  "question": "في أي عام استبدلت تركيا الحروف العربية في الكتابة باللاتينية؟",
+  "options": [
+   "عام 1919 م",
+   "عام 1950 م",
+   "عام 1928 م",
+   "عام 1927 م"
+  ],
+  "answer": 2,
+  "explanation": "أقرت تركيا قانون الأبجدية الجديدة في 1 نوفمبر 1928م فاستُبدلت الحروف اللاتينية بالحروف العربية. وكان ذلك من أبرز إصلاحات أتاتورك.",
+  "changes": "Marked answer (1927) was wrong; corrected to 1928; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1276",
+  "verdict": "fixed",
+  "question": "ما أول بلد عربي انضم إلى عصبة الأمم؟",
+  "options": [
+   "مصر",
+   "الأردن",
+   "العراق",
+   "السعودية"
+  ],
+  "answer": 2,
+  "explanation": "كان العراق أول دولة عربية تنضم إلى عصبة الأمم في 3 أكتوبر 1932م بعد انتهاء الانتداب البريطاني عليه. وانضمت مصر إليها عام 1937م.",
+  "changes": "Marked option said Iraq in 1929 (wrong year; joined 1932); removed year from option; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1277",
+  "verdict": "fixed",
+  "question": "ما الثورة التي اندلعت في فلسطين عام 1929 م؟",
+  "options": [
+   "ثورة 1936",
+   "ثورة القسام",
+   "ثورة البراق",
+   "ثورة يافا"
+  ],
+  "answer": 2,
+  "explanation": "اندلعت ثورة البراق في أغسطس 1929م إثر محاولات يهودية لتغيير الوضع القائم عند حائط البراق في القدس. وقد أعدمت سلطات الانتداب ثلاثة من الثوار عام 1930م.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1278",
+  "verdict": "fixed",
+  "question": "ماذا فرضت الحكومة التركية عام 1932م بشأن الأذان؟",
+  "options": [
+   "منعه نهائياً",
+   "رفعه في المدن الكبرى فقط",
+   "رفعه باللغة التركية بدلاً من العربية",
+   "رفعه مرة واحدة يومياً"
+  ],
+  "answer": 2,
+  "explanation": "فرضت الحكومة التركية عام 1932م رفع الأذان باللغة التركية بدلاً من العربية. وظل ذلك سارياً حتى أعادت حكومة عدنان مندريس الأذان بالعربية عام 1950م.",
+  "changes": "Original claim (Turkey limited the number of mosques in 1930) could not be verified; rewrote to the well-documented Turkish-language call to prayer (1932); 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1279",
+  "verdict": "fixed",
+  "question": "في أي عام انضمت تركيا إلى عصبة الأمم؟",
+  "options": [
+   "عام 1920م",
+   "عام 1945م",
+   "عام 1932م",
+   "عام 1926م"
+  ],
+  "answer": 2,
+  "explanation": "انضمت تركيا إلى عصبة الأمم في 18 يوليو 1932م بدعوة من الجمعية العامة للعصبة. وكانت العصبة قد تأسست عام 1920م بعد الحرب العالمية الأولى.",
+  "changes": "Yes/no format with wrong answer (1930; actual 1932); rewrote as year question; 4 options.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1280",
+  "verdict": "fixed",
+  "question": "قرب أي بلدة أُسر عمر المختار في سبتمبر 1931م؟",
+  "options": [
+   "الكفرة",
+   "طبرق",
+   "سلنطة",
+   "سرت"
+  ],
+  "answer": 2,
+  "explanation": "وقع عمر المختار في الأسر في 11 سبتمبر 1931م بعد اشتباك مع القوات الإيطالية قرب سلنطة في الجبل الأخضر. وأُعدم شنقاً في سلوق في 16 سبتمبر 1931م.",
+  "changes": "Name/duration of 'Bir Mandula' battle unverifiable; rewrote to the documented place of capture (Slonta); 4 options.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Omar_al-Mukhtar"
+  ]
+ },
+ {
+  "id": "ar-history-1281",
+  "verdict": "fixed",
+  "question": "إلى أي دولة ينتمي الزعيم الوطني إبراهيم هنانو؟",
+  "options": [
+   "مصر",
+   "الأردن",
+   "سوريا",
+   "لبنان"
+  ],
+  "answer": 2,
+  "explanation": "إبراهيم هنانو زعيم سوري قاد الثورة ضد الاحتلال الفرنسي في شمال سوريا بين عامي 1919م و1921م. ويُعد من أبرز رموز الحركة الوطنية السورية.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1282",
+  "verdict": "fixed",
+  "question": "متى اندلعت الحرب العالمية الثانية؟",
+  "options": [
+   "عام 1914م",
+   "عام 1945م",
+   "في 1 سبتمبر 1939م",
+   "في 1 سبتمبر 1938م"
+  ],
+  "answer": 2,
+  "explanation": "اندلعت الحرب العالمية الثانية في 1 سبتمبر 1939م حين غزت ألمانيا بولندا. وأعلنت بريطانيا وفرنسا الحرب على ألمانيا بعد يومين.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-history-1283",
+  "verdict": "fixed",
+  "question": "متى وُقّع ميثاق جامعة الدول العربية في القاهرة؟",
+  "options": [
+   "في 15 يناير 1940م",
+   "في 23 يوليو 1952م",
+   "في 22 مارس 1945م",
+   "في 7 أكتوبر 1944م"
+  ],
+  "answer": 2,
+  "explanation": "وُقّع ميثاق جامعة الدول العربية في القاهرة في 22 مارس 1945م من مصر والعراق وسوريا ولبنان والسعودية وشرق الأردن، ثم وقّعته اليمن لاحقاً. وسبقه بروتوكول الإسكندرية في أكتوبر 1944م.",
+  "changes": "Yemen signed later (May 1945), so removed the list of signatories; added 4th option (Alexandria Protocol date, clearly not the charter).",
+  "confidence": "high",
+  "sources": []
+ }
+]
