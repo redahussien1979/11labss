@@ -3,7 +3,7 @@
 Source: app/src/main/assets/questions_ar.json (copy: questions_ar.orig.json). NOT yet changed in the app.
 32 batches of ~147 questions in batches/. Rules for each batch: INSTRUCTIONS.md. Check a batch: python3 check_batch.py NN (script paths say /home/claude/arq; in this repo the files are at the root — run a copy with the path replaced)
 
-Finished (first pass) — results in out/: batches 01–18 (2,646 questions).
+Finished (first pass) — results in out/: batches 01–19 (2,793 questions).
 Fixed by the main check: batch 01 ar-history-0091 answer index (Sargon) corrected.
 Batch 11 (science, 147): ok 29 / fixed 116 / remove 2 (ar-science-0085, -0226); medium: -0152, -0169, -0178, -0211.
 Batch 11 duplicates for owner: -0088/-0096 (adult teeth), -0092/-0100 (smallest bone), -0204/-0221 (Sputnik).
@@ -16,9 +16,11 @@ Batch 17 (sports, 147): ok 30 / fixed 116 / remove 1 (0205); medium: 0171, 0175,
 Batch 17 duplicates for owner: 0197/0281 (Kilius/Bäumler), 0227 & 0271 & 0296 (first WC 1930), 0248 (Fontaine, = b16 0140), 0199 (Milla, = b16 0029), 0174 & 0188 & 0293 (first titles), 0153/0158/0183/0236/0297 (Phelps).
 Batch 18 (sports, 147): ok 33 / fixed 107 / remove 7 (0299, 0310, 0316, 0348, 0373, 0402, 0427); medium: 0308, 0339, 0354, 0355, 0375, 0379, 0417, 0421, 0429; low: (removes 0299, 0310). Wrong answers fixed: 0322 (PL started with 22 clubs), 0326 (WC top scorer now Mbappé 22), 0409 (FIFA Best 2020 = Lewandowski), 0436 (goal difference from 1970), 0418 (Paris 1900).
 Batch 18 duplicates for owner: 0302/0359, 0330/0396, 0399/0405, 0315/0370, 0326/0364/0411 (top scorer, now distinct), 0376 (Phelps), 0340 (Berlin 1936).
+Batch 19 (sports 0445–0500 + general 0001–0091, 147): ok 27 / fixed 116 / remove 4 (general-0042, 0055, 0085, 0088); medium: sports-0453, 0470, 0474, 0482, 0490, 0498; general-0001, 0004, 0009, 0014, 0023, 0035, 0041, 0054, 0057, 0063, 0066, 0070, 0075, 0083; low: (removes 0042, 0085, 0088). Wrong answers fixed: sports-0468 (NBA top scorer LeBron), sports-0494 (Klæbo 11 Winter golds), general-0021 (Cho Oyu 8188 m), 0024 (olives Spain), 0029 (Peripatetics = Aristotle), 0032 (ice cave Austria), 0045 (Filipino), 0053 (Chao Phraya), 0060 (India diaspora), 0063 (Beijing 21.9 M), 0068 (Disney 2012), 0072 (US 1961), 0073 (bananas India), 0087 (Ralph Bunche).
+Batch 19 duplicates for owner: sports-0463/0493 (1896), sports-0447/0472 (Italy 1990), general-0006/0065 (Moon 1969), general-0077/0081 (Everest), general-0074/0080 (K2).
 Note: World Cup 2026 is finished (Spain champions; Mbappé Golden Boot 10, WC all-time top scorer) — date facts that 2026 changed.
 Many duplicates in science (adult teeth, Armstrong, Sputnik, Fleming, diamond, Venus temp...) — noted in each 'changes' field; owner to decide at review.
-Still to do (first pass): batches 19–32.
+Still to do (first pass): batches 20–32.
 After that: second independent check of every changed / medium / low / remove question,
 then a review sheet for the owner to approve, then apply to questions_ar.json.
 Owner decisions: 4 options for every question; 2-sentence MSA explanations; one batch (or two) at a time to save usage;
