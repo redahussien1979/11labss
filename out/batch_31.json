@@ -1,0 +1,2358 @@
+[
+ {
+  "id": "ar-religion-0923",
+  "verdict": "fixed",
+  "question": "من الصحابي الذي كانت تستحي منه الملائكة؟",
+  "options": [
+   "عبد الله بن مسعود رضي الله عنه",
+   "عثمان بن عفان رضي الله عنه",
+   "علي بن أبي طالب رضي الله عنه",
+   "عمر بن الخطاب رضي الله عنه"
+  ],
+  "answer": 1,
+  "explanation": "قال النبي عن عثمان بن عفان ألا أستحي من رجل تستحي منه الملائكة. رواه مسلم.",
+  "changes": "Punctuation; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0924",
+  "verdict": "fixed",
+  "question": "عبد السلام بن سعيد التنوخي عالم وفقيه لُقب باسم طائر، فما هو؟",
+  "options": [
+   "سحنون",
+   "عصفور",
+   "نسيم",
+   "حمام"
+  ],
+  "answer": 0,
+  "explanation": "لُقب الفقيه المالكي عبد السلام بن سعيد التنوخي بسحنون وهو اسم طائر حديد الذهن بالمغرب. وهو صاحب المدونة في فقه مالك.",
+  "changes": "Spelling (باسم); punctuation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0925",
+  "verdict": "ok",
+  "question": "كم عدد الأركان التي قام عليها بناء الإسلام؟",
+  "options": [
+   "5 أركان",
+   "3 أركان",
+   "4 أركان",
+   "6 أركان"
+  ],
+  "answer": 0,
+  "explanation": "بُني الإسلام على خمسة أركان كما في حديث ابن عمر في الصحيحين. وهي الشهادتان والصلاة والزكاة والصوم والحج.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0926",
+  "verdict": "fixed",
+  "question": "ما اسم أول اللبن عند الولادة؟",
+  "options": [
+   "اللباء",
+   "الحليب",
+   "الشيرة",
+   "المخيض"
+  ],
+  "answer": 0,
+  "explanation": "اللبأ أول اللبن عند الولادة قبل أن يرق. أما المخيض فهو اللبن الذي أُخرج زبده.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0927",
+  "verdict": "ok",
+  "question": "كم عدد أحرف اللغة الإنجليزية؟",
+  "options": [
+   "24 حرفاً",
+   "28 حرفاً",
+   "30 حرفاً",
+   "26 حرفاً"
+  ],
+  "answer": 3,
+  "explanation": "تتكون الأبجدية الإنجليزية الحديثة من ستة وعشرين حرفًا. منها خمسة أحرف صوتية هي A وE وI وO وU.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0928",
+  "verdict": "fixed",
+  "question": "من الصحابي الذي أرسله النبي ﷺ إلى هرقل عظيم الروم؟",
+  "options": [
+   "معاذ بن جبل",
+   "عقبة بن أبي معيط",
+   "دحية الكلبي",
+   "عبد الله بن حذافة السهمي"
+  ],
+  "answer": 2,
+  "explanation": "أرسل النبي دحية بن خليفة الكلبي بكتابه إلى هرقل عظيم الروم. أما عبد الله بن حذافة فأرسله إلى كسرى.",
+  "changes": "Fixed salutation; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0929",
+  "verdict": "fixed",
+  "question": "من قائد المسلمين في معركة الجسر ضد الفرس في عهد عمر بن الخطاب؟",
+  "options": [
+   "عمرو بن العاص",
+   "أبو عبيد بن مسعود الثقفي",
+   "خالد بن الوليد",
+   "سعد بن أبي وقاص"
+  ],
+  "answer": 1,
+  "explanation": "قاد أبو عبيد بن مسعود الثقفي المسلمين في معركة الجسر سنة 13 للهجرة واستشهد فيها. ثم تولى القيادة بعده المثنى بن حارثة.",
+  "changes": "Name corrected (أبو عبيد not أبو عبيدة); typo; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_the_Bridge"
+  ]
+ },
+ {
+  "id": "ar-religion-0930",
+  "verdict": "remove",
+  "question": "ما هو اسم أول معجم عصري في اللغة العربيّة؟",
+  "options": [
+   "معجم المُحيط",
+   "معجم القاموس",
+   "معجم الفيروزابادي",
+   "معجم اللغة"
+  ],
+  "answer": 0,
+  "explanation": "يختلف الباحثون في أول معجم عربي عصري بين محيط المحيط للبستاني وغيره، وخيار المحيط قد يُفهم أنه القاموس المحيط. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: ambiguous (المحيط could mean al-Fayruzabadi's القاموس المحيط).",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0931",
+  "verdict": "fixed",
+  "question": "من أول من دخل مكة ملبيًا؟",
+  "options": [
+   "علي بن أبي طالب",
+   "أبو بكر الصديق",
+   "ثمامة بن أثال",
+   "عروة بن مسعود"
+  ],
+  "answer": 2,
+  "explanation": "ثمامة بن أثال سيد بني حنيفة أول من دخل مكة ملبيًا بعد إسلامه. وقد أغاظ ذلك قريشًا فهموا بقتله.",
+  "changes": "Corrected \"Kaaba\" to \"Mecca\" per the report; added 4th option. Duplicate of religion-0895.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0932",
+  "verdict": "fixed",
+  "question": "من آخر من تُوفي من الصحابة؟",
+  "options": [
+   "أبو بكر الصديق",
+   "عمر بن الخطاب",
+   "أنس بن مالك",
+   "أبو الطفيل عامر بن واثلة"
+  ],
+  "answer": 3,
+  "explanation": "آخر الصحابة موتًا على الإطلاق أبو الطفيل عامر بن واثلة الليثي توفي سنة 110 للهجرة تقريبًا. أما أنس بن مالك فهو آخر من مات من الصحابة بالبصرة.",
+  "changes": "Wrong answer: Anas was last only in Basra; the last overall was Abu al-Tufayl.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abu_al-Tufayl_Amir_ibn_Wathila"
+  ]
+ },
+ {
+  "id": "ar-religion-0933",
+  "verdict": "remove",
+  "question": "فيمن نزلت الآية الكريمة (( يا أيها الذين آمنوا لا ترفعوا أصواتكم فوق صوت النبي ))؟",
+  "options": [
+   "علي بن أبي طالب",
+   "أبو بكر الصديق",
+   "ثابت بن قيس",
+   "عمر بن الخطاب"
+  ],
+  "answer": 2,
+  "explanation": "روى البخاري أن الآية نزلت في أبي بكر وعمر لما ارتفعت أصواتهما عند النبي. أما ثابت بن قيس فخشي أن تكون فيه فطمأنه النبي.",
+  "changes": "Remove: answer disputed: Bukhari gives Abu Bakr and Umar. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0934",
+  "verdict": "fixed",
+  "question": "من الصحابي الذي قال عنه النبي ﷺ: خير فرساننا اليوم؟",
+  "options": [
+   "خالد بن الوليد",
+   "عمر بن الخطاب",
+   "أبو قتادة رضي الله عنه",
+   "أبو هريرة"
+  ],
+  "answer": 2,
+  "explanation": "قال النبي يوم ذي قرد خير فرساننا اليوم أبو قتادة. رواه مسلم ولذلك عُرف بفارس رسول الله.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0935",
+  "verdict": "fixed",
+  "question": "من الصحابي الذي قبّل بطن النبي ﷺ يوم بدر بعد أن وخزه النبي لتسوية الصفوف؟",
+  "options": [
+   "عبد الله بن أنيس",
+   "سواد بن غزية الأنصاري",
+   "عثمان بن عفان",
+   "أبو دجانة"
+  ],
+  "answer": 1,
+  "explanation": "سواد بن غزية خرج عن الصف يوم بدر فوخزه النبي بقدح فطلب القصاص. فكشف النبي عن بطنه فاعتنقه سواد وقبّل بطنه.",
+  "changes": "Shortened; punctuation; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0936",
+  "verdict": "fixed",
+  "question": "من الشاعر الذي نظم كتاب كليلة ودمنة شعرًا؟",
+  "options": [
+   "أبان بن عبد الحميد اللاحقي",
+   "رشيد سليم الخوري",
+   "علي محمود طه",
+   "أبو العتاهية"
+  ],
+  "answer": 0,
+  "explanation": "نظم أبان بن عبد الحميد اللاحقي كتاب كليلة ودمنة شعرًا للبرامكة. وهو شاعر عباسي من البصرة.",
+  "changes": "Name corrected (Aban, son of Abd al-Hamid); added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0937",
+  "verdict": "fixed",
+  "question": "من حامل رسالة رسول الله ﷺ إلى المقوقس عظيم القبط؟",
+  "options": [
+   "حذام بن عبد الله",
+   "حبيب بن عمرو",
+   "حاطب بن أبي بلتعة",
+   "دحية الكلبي"
+  ],
+  "answer": 2,
+  "explanation": "حمل حاطب بن أبي بلتعة كتاب النبي إلى المقوقس عظيم القبط بمصر. فأكرمه المقوقس وأهدى إلى النبي مارية القبطية.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0938",
+  "verdict": "fixed",
+  "question": "متى حُولت القبلة من بيت المقدس إلى الكعبة؟",
+  "options": [
+   "السنة الأولى للهجرة",
+   "السنة الرابعة للهجرة",
+   "السنة الثالثة للهجرة",
+   "السنة الثانية للهجرة"
+  ],
+  "answer": 3,
+  "explanation": "حُولت القبلة إلى الكعبة في السنة الثانية للهجرة بعد ستة عشر أو سبعة عشر شهرًا من الهجرة. ونزل في ذلك قوله تعالى فول وجهك شطر المسجد الحرام.",
+  "changes": "Spelling and punctuation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0939",
+  "verdict": "fixed",
+  "question": "ما هي أعظم آية في القرآن؟",
+  "options": [
+   "آية الكرسي",
+   "آية الإخلاص",
+   "آية الرحمن",
+   "آية الدين"
+  ],
+  "answer": 0,
+  "explanation": "ثبت في صحيح مسلم أن آية الكرسي أعظم آية في كتاب الله. أما آية الدين فهي أطول آية في القرآن.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0940",
+  "verdict": "fixed",
+  "question": "متى كانت غزوة بدر الأولى؟",
+  "options": [
+   "4 للهجرة",
+   "2 للهجرة",
+   "3 للهجرة",
+   "5 للهجرة"
+  ],
+  "answer": 1,
+  "explanation": "كانت غزوة بدر الأولى في السنة الثانية للهجرة حين خرج النبي في طلب كرز بن جابر. ولم يدركه فرجع.",
+  "changes": "Kashida removed; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0941",
+  "verdict": "fixed",
+  "question": "من الصحابي الملقب بحمي الدبر الذي حمته الدبابير بعد موته؟",
+  "options": [
+   "عاصم بن ثابت بن أبي الأقلح",
+   "أنس بن مالك",
+   "عاصم بن عمر بن الخطاب",
+   "خبيب بن عدي"
+  ],
+  "answer": 0,
+  "explanation": "عاصم بن ثابت بن أبي الأقلح قُتل يوم الرجيع فأرادت قريش أخذ رأسه فحمته الدبابير. ولذلك لُقب بحمي الدبر.",
+  "changes": "Punctuation; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0942",
+  "verdict": "ok",
+  "question": "ما اسم والدة بلال بن رباح؟",
+  "options": [
+   "أمانة",
+   "خديجة",
+   "زينب",
+   "حمامة"
+  ],
+  "answer": 3,
+  "explanation": "أم بلال بن رباح اسمها حمامة وكانت مولاة لبعض بني جمح. ولذلك كان يُقال له ابن حمامة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0943",
+  "verdict": "fixed",
+  "question": "ما هي المقمقة؟",
+  "options": [
+   "الألم الحاد",
+   "التكلم من أقصى الحلق",
+   "الصوت المرتفع",
+   "الصوت المنخفض"
+  ],
+  "answer": 1,
+  "explanation": "المقمقة في اللغة أن يتكلم المرء من أقصى حلقه. ويقال مقمق الرجل إذا فعل ذلك.",
+  "changes": "Spelling and punctuation.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0944",
+  "verdict": "fixed",
+  "question": "بماذا كان النبي ﷺ يبدأ إذا أفطر؟",
+  "options": [
+   "الحليب",
+   "التمر",
+   "الماء",
+   "العسل"
+  ],
+  "answer": 1,
+  "explanation": "كان النبي يفطر على رطبات فإن لم تكن فتمرات فإن لم تكن حسا حسوات من ماء. رواه أبو داود والترمذي.",
+  "changes": "Rephrased as a question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0945",
+  "verdict": "ok",
+  "question": "كم عدد الصلوات التي فرضها الله سبحانه وتعالى في ليلة الإسراء والمعراج؟",
+  "options": [
+   "45 صلاة",
+   "55 صلاة",
+   "40 صلاة",
+   "50 صلاة"
+  ],
+  "answer": 3,
+  "explanation": "فرض الله خمسين صلاة ليلة المعراج ثم خففها إلى خمس بمراجعة النبي ربه. وهي خمس في العمل وخمسون في الأجر.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0946",
+  "verdict": "fixed",
+  "question": "ما الطائر الذي ذُكر في الآية الحادية والثلاثين من سورة المائدة؟",
+  "options": [
+   "الغراب",
+   "الحمام",
+   "الهدهد",
+   "النسر"
+  ],
+  "answer": 0,
+  "explanation": "ذُكر الغراب في قصة ابني آدم إذ بعثه الله يبحث في الأرض ليري القاتل كيف يواري سوءة أخيه. وذلك في الآية الحادية والثلاثين من سورة المائدة.",
+  "changes": "Spelling; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0947",
+  "verdict": "fixed",
+  "question": "ما تتمة الحديث: من بدأ بالكلام قبل السلام؟",
+  "options": [
+   "فأعطوه السلام",
+   "فلا تجيبوه",
+   "فأذنوا له",
+   "فاعذروه"
+  ],
+  "answer": 1,
+  "explanation": "روى الطبراني حديث من بدأ بالكلام قبل السلام فلا تجيبوه. وحسنه بعض المحدثين كالألباني.",
+  "changes": "Punctuation; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0948",
+  "verdict": "fixed",
+  "question": "من الذي يُعرف بأبي الروم عند النسابين؟",
+  "options": [
+   "أحمد بن حنبل",
+   "حسان بن ثابت",
+   "العيص بن إسحاق بن إبراهيم",
+   "العباس بن فرناس"
+  ],
+  "answer": 2,
+  "explanation": "يذكر النسابون أن الروم من ولد العيص بن إسحاق بن إبراهيم. وهو أخو يعقوب عليه السلام.",
+  "changes": "Genealogy corrected (Isaac son of Abraham, not of Jacob).",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0949",
+  "verdict": "fixed",
+  "question": "ما النظام العسكري الذي استخدمه خالد بن الوليد في معركة اليرموك؟",
+  "options": [
+   "نظام الكراديس لتنظيم القوات",
+   "استراتيجية التحصينات للمدينة",
+   "استخدام الكرات الملتهبة",
+   "نظام الخنادق"
+  ],
+  "answer": 0,
+  "explanation": "قسم خالد بن الوليد الجيش يوم اليرموك إلى كراديس أي كتائب صغيرة. فكان ذلك من أسباب النصر على الروم.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0950",
+  "verdict": "fixed",
+  "question": "ما اسم مؤخرة الجيش؟",
+  "options": [
+   "الساقة",
+   "السكنى",
+   "القافية",
+   "الطليعة"
+  ],
+  "answer": 0,
+  "explanation": "الساقة في اللغة مؤخرة الجيش التي تحميه من الخلف. أما الطليعة فهي مقدمة الجيش.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0951",
+  "verdict": "fixed",
+  "question": "ما الكلمة التي تأتي في اللغة بمعنى الحمقاء؟",
+  "options": [
+   "الثأطاء",
+   "الجهلاء",
+   "التسرع",
+   "الحصيفة"
+  ],
+  "answer": 0,
+  "explanation": "الثأطاء في اللغة المرأة الحمقاء القليلة العقل. أما الحصيفة فهي العاقلة الجيدة الرأي.",
+  "changes": "Kashida removed; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0952",
+  "verdict": "fixed",
+  "question": "ما هو العام الذي تنازل فيه الحسن بن علي عن الخلافة لمعاوية بن أبي سفيان؟",
+  "options": [
+   "40 للهجرة",
+   "41 للهجرة",
+   "35 للهجرة",
+   "44 للهجرة"
+  ],
+  "answer": 1,
+  "explanation": "تنازل الحسن بن علي عن الخلافة لمعاوية سنة 41 للهجرة حقنًا للدماء. وسُمي ذلك العام عام الجماعة.",
+  "changes": "Kashida removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0953",
+  "verdict": "fixed",
+  "question": "ما سبب تسمية عام 41 للهجرة بعام الجماعة؟",
+  "options": [
+   "لأن الفتوحات الإسلامية توقفت",
+   "لأن المسلمين اتفقوا على خليفة واحد بعد خلاف طويل",
+   "لأن الخلافة انتقلت إلى بني أمية",
+   "لأن الحج أقيم فيه جماعة"
+  ],
+  "answer": 1,
+  "explanation": "سُمي عام 41 للهجرة عام الجماعة لاجتماع المسلمين على خليفة واحد بعد تنازل الحسن. وبذلك انتهت الفتنة بين المسلمين.",
+  "changes": "Kashida removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0954",
+  "verdict": "fixed",
+  "question": "من هو أخ الحسن بن علي الذي تمت مراسلته من أهل الكوفة لمبايعته على الخلافة؟",
+  "options": [
+   "الحسين بن علي",
+   "عبد الله بن عباس",
+   "عبد الله بن الزبير",
+   "عبد الله بن جعفر"
+  ],
+  "answer": 0,
+  "explanation": "راسل أهل الكوفة الحسين بن علي يدعونه إلى المجيء لمبايعته بعد موت معاوية. فخرج إليهم واستشهد في كربلاء سنة 61 للهجرة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0955",
+  "verdict": "fixed",
+  "question": "بماذا اشتهر عهد عمر بن عبد العزيز في الدولة الأموية؟",
+  "options": [
+   "عهد الفتوحات",
+   "عهد الرخاء والاستقرار",
+   "عهد الحروب",
+   "عهد الفتن"
+  ],
+  "answer": 1,
+  "explanation": "اشتهر عهد عمر بن عبد العزيز بالعدل والرخاء حتى قيل إن الزكاة لم تجد من يأخذها. ودامت خلافته نحو سنتين ونصف.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0956",
+  "verdict": "remove",
+  "question": "ماذا قرر عمر بن عبد العزيز عندما بويع بالخلافة؟",
+  "options": [
+   "زيادة الفتوحات",
+   "توطيد الحكم وإصلاحه",
+   "الإفراج عن السجناء",
+   "عزل جميع الولاة"
+  ],
+  "answer": 1,
+  "explanation": "الخيارات عامة لا تميز إجراءً بعينه اتخذه عمر بن عبد العزيز عند بيعته. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: vague options. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0957",
+  "verdict": "fixed",
+  "question": "ماذا فعل عمر بن عبد العزيز بالأموال التي أخذها بنو أمية ظلمًا؟",
+  "options": [
+   "أعاده إلى بيت مال المسلمين",
+   "أعطاه للفقراء",
+   "احتفظ به لنفسه",
+   "وزعه على الجند"
+  ],
+  "answer": 0,
+  "explanation": "رد عمر بن عبد العزيز المظالم التي في أيدي بني أمية إلى أصحابها أو إلى بيت المال. وبدأ بنفسه وأهل بيته.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0958",
+  "verdict": "remove",
+  "question": "كيف كان يُلقب عمر بن عبد العزيز؟",
+  "options": [
+   "الخليفة الراشد",
+   "الخليفة الزاهد",
+   "الخليفة الفاتح",
+   "الخليفة المنصور"
+  ],
+  "answer": 1,
+  "explanation": "يُلقب عمر بن عبد العزيز بخامس الخلفاء الراشدين وبالخليفة الزاهد والعادل. ولذلك يصح أكثر من خيار.",
+  "changes": "Remove: two options defensible. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0959",
+  "verdict": "remove",
+  "question": "ما هو مقدار ما كان يُنفقه عمر بن عبد العزيز على نفسه يوميًا؟",
+  "options": [
+   "درهم واحد",
+   "درهمين اثنين",
+   "خمسة دراهم",
+   "عشرة دراهم"
+  ],
+  "answer": 1,
+  "explanation": "لم أجد مصدرًا موثوقًا يحدد مقدار نفقة عمر بن عبد العزيز اليومية. ولذلك لا يمكن التحقق من الإجابة.",
+  "changes": "Remove: unverifiable. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0960",
+  "verdict": "remove",
+  "question": "ماذا فعل عمر بن عبد العزيز للإصلاح الزراعي؟",
+  "options": [
+   "فتح الأراضي الجديدة",
+   "أصلح الأراضي الزراعية وحفر الآبار",
+   "اعتمد على الفلاحين فقط",
+   "ألغى الزراعة"
+  ],
+  "answer": 1,
+  "explanation": "الخيارات عامة ولا تستند إلى خبر محدد عن إصلاح زراعي لعمر بن عبد العزيز. ولذلك لا يمكن التحقق من الإجابة.",
+  "changes": "Remove: vague, unverifiable. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0961",
+  "verdict": "fixed",
+  "question": "ما أبرز إصلاحات عمر بن عبد العزيز؟",
+  "options": [
+   "رد المظالم إلى أهلها",
+   "إنشاء جيش جديد",
+   "توسيع الحدود",
+   "زيادة الضرائب"
+  ],
+  "answer": 0,
+  "explanation": "من أبرز إصلاحات عمر بن عبد العزيز رد المظالم إلى أهلها ورفع الجزية عمن أسلم. كما أمر بتدوين الحديث النبوي.",
+  "changes": "Rewrote vague options; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0962",
+  "verdict": "fixed",
+  "question": "بماذا وصف سفيان الثوري عمر بن عبد العزيز؟",
+  "options": [
+   "الخليفة الخامس",
+   "الخليفة الأعظم",
+   "الخليفة الفاتح",
+   "الخليفة المنصور"
+  ],
+  "answer": 0,
+  "explanation": "قال سفيان الثوري الخلفاء خمسة أبو بكر وعمر وعثمان وعلي وعمر بن عبد العزيز. ولذلك عُرف بخامس الخلفاء الراشدين.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0963",
+  "verdict": "fixed",
+  "question": "ما الذي أسهمت فيه إصلاحات عمر بن عبد العزيز؟",
+  "options": [
+   "زيادة الضرائب",
+   "القضاء على الفقر",
+   "توسيع الفتوحات",
+   "إهمال الزراعة"
+  ],
+  "answer": 1,
+  "explanation": "يُروى أن الناس في عهد عمر بن عبد العزيز كانوا يخرجون الزكاة فلا يجدون من يأخذها. وذلك لأثر عدله وإصلاحاته في القضاء على الفقر.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0964",
+  "verdict": "remove",
+  "question": "ما السبب الذي دفع عمر بن عبد العزيز إلى وقف الفتوحات عندما تولى الخلافة، وكيف أثر ذلك على الدولة الأموية؟",
+  "options": [
+   "للحد من التوسع",
+   "لتعزيز الحكم والإصلاح",
+   "لزيادة الفتوحات",
+   "لقلة المال"
+  ],
+  "answer": 1,
+  "explanation": "تتعدد أسباب توقف الفتوحات في عهد عمر بن عبد العزيز وأكثر من خيار محتمل. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: ambiguous. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0965",
+  "verdict": "fixed",
+  "question": "كيف عدّ عمر بن عبد العزيز ما في أيدي أقاربه من بني أمية من أموال؟",
+  "options": [
+   "باعتبارها إرثًا",
+   "مظالم أعادها إلى بيت المال",
+   "دعم مالي للدولة",
+   "أموالًا مشروعة"
+  ],
+  "answer": 1,
+  "explanation": "عدّ عمر بن عبد العزيز كثيرًا مما في أيدي بني أمية مظالم أُخذت بغير حق. فردها إلى أصحابها أو إلى بيت المال.",
+  "changes": "Shortened double question; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0966",
+  "verdict": "remove",
+  "question": "كيف تعامل عمر بن عبد العزيز مع الخوارج الذين بدأوا في التحرك من جديد خلال عهده، وما هي نتيجة تلك التحركات؟",
+  "options": [
+   "أرسل جيشًا لقتالهم، وهُزموا",
+   "أرسل لهم دعوة للتوقف، ونجح في إقناعهم",
+   "تجاهلهم تمامًا",
+   "حاربهم حتى أبادهم"
+  ],
+  "answer": 1,
+  "explanation": "راسل عمر بن عبد العزيز الخوارج وناظرهم ومات قبل أن يتبين أثر ذلك كاملًا. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: outcome unclear. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0967",
+  "verdict": "fixed",
+  "question": "ما اللقب الذي أُطلق على عمر بن عبد العزيز لعدله وسيرته في الحكم؟",
+  "options": [
+   "صقر قريش",
+   "خامس الخلفاء الراشدين",
+   "الخليفة الفاتح",
+   "أسد بني أمية"
+  ],
+  "answer": 1,
+  "explanation": "لُقب عمر بن عبد العزيز بخامس الخلفاء الراشدين لسيرته على نهجهم في العدل. أما صقر قريش فهو عبد الرحمن الداخل.",
+  "changes": "Original options included two defensible titles; replaced; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0968",
+  "verdict": "fixed",
+  "question": "من مؤلف الشاهنامه المعروفة بكتاب الملوك؟",
+  "options": [
+   "الفردوسي",
+   "نظامي",
+   "عمر الخيام",
+   "حافظ الشيرازي"
+  ],
+  "answer": 0,
+  "explanation": "الشاهنامه ملحمة فارسية نظمها أبو القاسم الفردوسي في نحو ستين ألف بيت. ومعناها كتاب الملوك.",
+  "changes": "Title corrected (كتاب الملوك); replaced garbled option; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0969",
+  "verdict": "fixed",
+  "question": "ما الكتاب الذي ترجمه ابن المقفع إلى العربية ويُعد من أوائل كتب النثر العربي؟",
+  "options": [
+   "البيان والتبيين",
+   "كليلة ودمنة",
+   "الحيوان",
+   "المقامات"
+  ],
+  "answer": 1,
+  "explanation": "ترجم ابن المقفع كتاب كليلة ودمنة من الفارسية إلى العربية. وهو من أوائل كتب النثر الفني في العربية.",
+  "changes": "Option \"الأدب الكبير\" is also by Ibn al-Muqaffa: replaced; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0970",
+  "verdict": "fixed",
+  "question": "من كتب رسالة الغفران التي تصور رحلة في الآخرة؟",
+  "options": [
+   "أبو العلاء المعري",
+   "ابن قتيبة",
+   "الفرزدق",
+   "الجاحظ"
+  ],
+  "answer": 0,
+  "explanation": "رسالة الغفران لأبي العلاء المعري كتبها ردًا على رسالة ابن القارح. ويصور فيها رحلة خيالية إلى الجنة والنار.",
+  "changes": "Quote marks removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0971",
+  "verdict": "fixed",
+  "question": "من الشاعر الذي جمع ديوان الحماسة؟",
+  "options": [
+   "أبو تمام",
+   "المتنبي",
+   "البحتري",
+   "أبو فراس الحمداني"
+  ],
+  "answer": 0,
+  "explanation": "جمع أبو تمام ديوان الحماسة من مختارات الشعر العربي. وأول أبوابه باب الحماسة فسُمي به.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0972",
+  "verdict": "fixed",
+  "question": "ما الملحمة الشعرية التي نظمها الفردوسي وتُعد من أهم أعمال الأدب الفارسي؟",
+  "options": [
+   "الشاهنامة",
+   "الكامل في التاريخ",
+   "مثنوي معنوي",
+   "رباعيات الخيام"
+  ],
+  "answer": 0,
+  "explanation": "الشاهنامه ملحمة الفردوسي وهي من أهم أعمال الأدب الفارسي. وتروي تاريخ ملوك فارس وأساطيرهم.",
+  "changes": "It is Persian, not \"Arabic-Persian\" literature; added 4th option. Overlaps religion-0968.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0973",
+  "verdict": "fixed",
+  "question": "من مؤلف مقامات الحريري؟",
+  "options": [
+   "الجاحظ",
+   "بديع الزمان الهمذاني",
+   "الحريري",
+   "ابن دريد"
+  ],
+  "answer": 2,
+  "explanation": "ألف أبو محمد القاسم الحريري مقاماته الخمسين على نهج بديع الزمان الهمذاني. وراويها الحارث بن همام وبطلها أبو زيد السروجي.",
+  "changes": "Quote marks removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0974",
+  "verdict": "remove",
+  "question": "ما اسم المجموعة الشعرية التي تتضمن قصائد الشاعر عمر بن أبي ربيعة المعروفة بغزله العذري؟",
+  "options": [
+   "الديوان",
+   "معلقة عمر بن أبي ربيعة",
+   "غزليات",
+   "الأغاني"
+  ],
+  "answer": 0,
+  "explanation": "اشتهر عمر بن أبي ربيعة بالغزل الصريح لا العذري. ولذلك فمقدمة السؤال غير صحيحة.",
+  "changes": "Remove: premise wrong. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0975",
+  "verdict": "fixed",
+  "question": "من مؤلف كتاب البخلاء الذي يتناول حكايات البخلاء بأسلوب فكاهي؟",
+  "options": [
+   "الجاحظ",
+   "المسعودي",
+   "ابن الجوزي",
+   "ابن المقفع"
+  ],
+  "answer": 0,
+  "explanation": "كتاب البخلاء للجاحظ يروي فيه نوادر البخلاء بأسلوب ساخر. وهو من أشهر كتب الأدب العربي.",
+  "changes": "Quote marks removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0976",
+  "verdict": "fixed",
+  "question": "من مؤلف ألف ليلة وليلة؟",
+  "options": [
+   "مجهول",
+   "الجاحظ",
+   "المتنبي",
+   "ابن المقفع"
+  ],
+  "answer": 0,
+  "explanation": "ألف ليلة وليلة مجموعة حكايات شعبية مجهولة المؤلف. وقد تراكمت عبر قرون من أصول فارسية وهندية وعربية.",
+  "changes": "Quote marks removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0977",
+  "verdict": "fixed",
+  "question": "بم تُسمى سورة طه أيضًا؟",
+  "options": [
+   "سورة الكليم",
+   "سورة المائدة",
+   "سورة الفرقان",
+   "سورة النور"
+  ],
+  "answer": 0,
+  "explanation": "ذكر السخاوي أن سورة طه تُسمى سورة الكليم لما فيها من قصة موسى كليم الله. وهي سورة مكية.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0978",
+  "verdict": "remove",
+  "question": "ما السورة التي شيعها ثلاثون ألف ملك؟",
+  "options": [
+   "سورة البقرة",
+   "سورة الفاتحة ويونس",
+   "سورة الكهف",
+   "سورة الأنعام"
+  ],
+  "answer": 1,
+  "explanation": "ورد في أحاديث ضعيفة أن سورة الأنعام شيعها سبعون ألف ملك وليس في الخيارات ما يوافق ذلك. ولذلك لا يصح السؤال.",
+  "changes": "Remove: no valid answer among options. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0979",
+  "verdict": "fixed",
+  "question": "فيمن نزل قوله تعالى: \"ومن الناس من يعجبك قوله في الحياة الدنيا\"؟",
+  "options": [
+   "أبو جهل",
+   "الأخنس بن شريق",
+   "الوليد بن المغيرة",
+   "أمية بن خلف"
+  ],
+  "answer": 1,
+  "explanation": "ذكر السدي وغيره أن الآية نزلت في الأخنس بن شريق الثقفي. وكان يظهر الإسلام ويبطن الكفر.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0980",
+  "verdict": "fixed",
+  "question": "ما أول ما نزل من سورة آل عمران؟",
+  "options": [
+   "الآيات الأولى من السورة",
+   "قوله تعالى: \"شهد الله\"",
+   "قوله تعالى: \"هذا بيان للناس\"",
+   "آية المباهلة"
+  ],
+  "answer": 2,
+  "explanation": "ذكر السيوطي في الإتقان عن سعيد بن جبير أن أول ما نزل من آل عمران قوله تعالى هذا بيان للناس. وهذا قول تابعي لا حديث مرفوع.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0981",
+  "verdict": "remove",
+  "question": "ما السورة التي تعدل قراءتها ألف آية؟",
+  "options": [
+   "سورة الإخلاص",
+   "سورة التكاثر",
+   "سورة الملك",
+   "سورة العصر"
+  ],
+  "answer": 1,
+  "explanation": "الحديث في أن التكاثر تعدل ألف آية رواه الحاكم وضعفه أهل العلم. ولذلك لا يصح الجزم به.",
+  "changes": "Remove: based on a weak hadith. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0982",
+  "verdict": "fixed",
+  "question": "كم سورة من سور القرآن تبدأ بالاستفهام؟",
+  "options": [
+   "أربع سور",
+   "خمس سور",
+   "ست سور",
+   "ثماني سور"
+  ],
+  "answer": 2,
+  "explanation": "تبدأ بالاستفهام ست سور هي الإنسان والنبأ والغاشية والشرح والفيل والماعون. وكلها في الجزء التاسع والعشرين والثلاثين.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0983",
+  "verdict": "fixed",
+  "question": "من المشار إليه بقوله تعالى: \"أفمن كان على بينة من ربه\"؟",
+  "options": [
+   "النبي ﷺ",
+   "أبو بكر الصديق",
+   "عمر بن الخطاب",
+   "علي بن أبي طالب"
+  ],
+  "answer": 0,
+  "explanation": "قال جمهور المفسرين إن المراد بمن كان على بينة من ربه النبي محمد. والآية في سورة هود.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0984",
+  "verdict": "fixed",
+  "question": "من الصحابة السبعة الذين اشتهروا بإقراء القرآن؟",
+  "options": [
+   "الخلفاء الأربعة فقط",
+   "أبي، عثمان، علي، ابن مسعود، زيد، أبو موسى، أبو الدرداء",
+   "العشرة المبشرون بالجنة",
+   "أصحاب الصفة"
+  ],
+  "answer": 1,
+  "explanation": "ذكر الذهبي أن الذين عرضوا القرآن على النبي واشتهروا بإقرائه سبعة هم أبي وعثمان وعلي وابن مسعود وزيد وأبو موسى وأبو الدرداء. وعنهم أُخذت القراءات.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0985",
+  "verdict": "remove",
+  "question": "بماذا تسمى سورة الكهف؟",
+  "options": [
+   "سورة الحائلة",
+   "سورة المنجية",
+   "سورة الواقية",
+   "سورة المانعة"
+  ],
+  "answer": 0,
+  "explanation": "تسمية سورة الكهف بالحائلة وردت في حديث ضعيف. ولذلك لا يصح الجزم بها.",
+  "changes": "Remove: based on a weak hadith. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0986",
+  "verdict": "fixed",
+  "question": "من المشار إليه بقوله تعالى: \"فقد سرق أخ له من قبل\"؟",
+  "options": [
+   "بنيامين",
+   "يوسف عليه السلام",
+   "روبيل",
+   "يهوذا"
+  ],
+  "answer": 1,
+  "explanation": "قال إخوة يوسف إن يسرق فقد سرق أخ له من قبل يقصدون يوسف عليه السلام. وقالوا ذلك بعد أن وُجد الصواع في رحل بنيامين.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0987",
+  "verdict": "fixed",
+  "question": "بماذا تُسمى سورة السجدة أيضًا؟",
+  "options": [
+   "سورة السجود",
+   "سورة المضاجع",
+   "سورة الركوع",
+   "سورة الصلاة"
+  ],
+  "answer": 1,
+  "explanation": "من أسماء سورة السجدة سورة المضاجع لقوله تعالى فيها تتجافى جنوبهم عن المضاجع. وتسمى أيضًا الم تنزيل.",
+  "changes": "Option \"سورة التنزيل\" is also a name of the surah: replaced; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0988",
+  "verdict": "fixed",
+  "question": "من المقصود بقوله تعالى: \"ووصى بها إبراهيم بنيه\"؟",
+  "options": [
+   "إسماعيل وإسحاق عليهما السلام",
+   "يعقوب ويوسف",
+   "جميع العرب",
+   "أهل مكة"
+  ],
+  "answer": 0,
+  "explanation": "وصى إبراهيم عليه السلام بنيه ومنهم إسماعيل وإسحاق بالإسلام. ووصى بها يعقوب بنيه كذلك.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0989",
+  "verdict": "fixed",
+  "question": "لماذا سميت سورة النساء بهذا الاسم؟",
+  "options": [
+   "لأنها نزلت في امرأة",
+   "لاشتمالها على الكثير من الأحكام الخاصة بالنساء",
+   "لأنها أطول سورة مدنية",
+   "لأنها نزلت بعد سورة البقرة"
+  ],
+  "answer": 1,
+  "explanation": "سُميت سورة النساء بهذا الاسم لكثرة ما فيها من أحكام النساء. ومن ذلك المواريث وأحكام النكاح.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0990",
+  "verdict": "fixed",
+  "question": "بماذا انفرد القرآن في نزوله عن سائر الكتب السماوية؟",
+  "options": [
+   "أنه نزل باللغة العربية",
+   "أنه نزل في شهر رمضان",
+   "أنه نزل منجماً أي مفرقاً",
+   "أنه نزل على نبي"
+  ],
+  "answer": 2,
+  "explanation": "انفرد القرآن بنزوله منجمًا مفرقًا على ثلاث وعشرين سنة. أما الكتب السابقة فقد نزلت جملة واحدة في قول الجمهور.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0991",
+  "verdict": "fixed",
+  "question": "من المرأة المشار إليها بقوله تعالى: \"إني وجدت امرأة تملكهم\"؟",
+  "options": [
+   "آسية امرأة فرعون",
+   "مريم ابنة عمران",
+   "بلقيس ملكة سبأ",
+   "امرأة العزيز"
+  ],
+  "answer": 2,
+  "explanation": "قال الهدهد لسليمان إني وجدت امرأة تملكهم يعني بلقيس ملكة سبأ. وذلك في سورة النمل.",
+  "changes": "Kashida removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0992",
+  "verdict": "fixed",
+  "question": "من المقصود بقوله تعالى: \"أكرمي مثواه\"؟",
+  "options": [
+   "يوسف عليه السلام",
+   "موسى عليه السلام",
+   "عيسى عليه السلام",
+   "إبراهيم عليه السلام"
+  ],
+  "answer": 0,
+  "explanation": "قال العزيز لامرأته أكرمي مثواه يعني يوسف عليه السلام. وكان قد اشتراه من مصر.",
+  "changes": "Kashida removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0993",
+  "verdict": "fixed",
+  "question": "من الداعي في قوله تعالى: \"يوم يدع الداع إلى شيء نكر\"؟",
+  "options": [
+   "جبريل عليه السلام",
+   "إسرافيل عليه السلام",
+   "مالك خازن النار",
+   "ميكائيل عليه السلام"
+  ],
+  "answer": 1,
+  "explanation": "قال كثير من المفسرين إن الداعي إسرافيل حين ينفخ في الصور. والآية في سورة القمر.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0994",
+  "verdict": "fixed",
+  "question": "ما الاسم الذي عُرفت به سورة النصر أيضًا؟",
+  "options": [
+   "سورة الفتح",
+   "سورة التوديع",
+   "سورة الأجل",
+   "سورة الحمد"
+  ],
+  "answer": 1,
+  "explanation": "تسمى سورة النصر سورة التوديع لأن فيها إشارة إلى قرب أجل النبي. وقد فهم ذلك ابن عباس وعمر.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0995",
+  "verdict": "fixed",
+  "question": "من أول من سمى القرآن مصحفًا؟",
+  "options": [
+   "عمر بن الخطاب",
+   "عثمان بن عفان",
+   "أبو بكر الصديق رضي الله عنه",
+   "علي بن أبي طالب"
+  ],
+  "answer": 2,
+  "explanation": "روي أن أبا بكر الصديق لما جُمع القرآن قال التمسوا له اسمًا فسماه المصحف. ذكره السيوطي في الإتقان.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0996",
+  "verdict": "fixed",
+  "question": "بماذا تُعرف سورة المسد أيضًا؟",
+  "options": [
+   "سورة تبت",
+   "سورة النار",
+   "سورة الحطب",
+   "سورة النساء"
+  ],
+  "answer": 0,
+  "explanation": "تسمى سورة المسد سورة تبت لافتتاحها بقوله تعالى تبت يدا أبي لهب. وتسمى أيضًا سورة أبي لهب.",
+  "changes": "Replaced a possibly valid option; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0997",
+  "verdict": "fixed",
+  "question": "ما السورتان اللتان تظلان صاحبهما يوم القيامة؟",
+  "options": [
+   "السجدة والملك",
+   "البقرة وآل عمران",
+   "يس والرحمن",
+   "الفلق والناس"
+  ],
+  "answer": 1,
+  "explanation": "ثبت في صحيح مسلم أن البقرة وآل عمران تأتيان يوم القيامة كأنهما غمامتان تحاجان عن صاحبهما. وتسميان الزهراوين.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0998",
+  "verdict": "fixed",
+  "question": "ما السورة التي تعرف بسورة الشريعة؟",
+  "options": [
+   "سورة الجاثية",
+   "سورة الإنسان",
+   "سورة الأحقاف",
+   "سورة الحجرات"
+  ],
+  "answer": 0,
+  "explanation": "تسمى سورة الجاثية سورة الشريعة لقوله تعالى فيها ثم جعلناك على شريعة من الأمر. وهي سورة مكية.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0999",
+  "verdict": "remove",
+  "question": "ما حكم قراءة القرآن بأحكام التجويد؟",
+  "options": [
+   "مستحبة",
+   "واجبة",
+   "مباحة",
+   "محرمة"
+  ],
+  "answer": 0,
+  "explanation": "اختلف العلماء في حكم التجويد فأوجبه ابن الجزري وجماعة واستحب آخرون ما زاد على إقامة الحروف. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: genuine scholarly disagreement. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1000",
+  "verdict": "fixed",
+  "question": "ما عدد السكتات في رواية حفص من طريق الشاطبية؟",
+  "options": [
+   "سكتتان",
+   "ثلاث سكتات",
+   "أربع سكتات",
+   "خمس سكتات"
+  ],
+  "answer": 2,
+  "explanation": "لحفص من طريق الشاطبية أربع سكتات في عوجا ومرقدنا ومن راق وبل ران. وتجوز في بعضها أوجه أخرى من طريق الطيبة.",
+  "changes": "Clarified the transmission path; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1001",
+  "verdict": "fixed",
+  "question": "ما السورة التي تُسمى الفاضحة لأنها فضحت المنافقين؟",
+  "options": [
+   "سورة التوبة",
+   "سورة الأحزاب",
+   "سورة المنافقون",
+   "سورة النور"
+  ],
+  "answer": 0,
+  "explanation": "تسمى سورة التوبة الفاضحة لكثرة ما فيها من كشف المنافقين. وقد قال ابن عباس إنها الفاضحة.",
+  "changes": "The name \"great Munafiqun surah\" is unattested; rephrased to the attested name; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1002",
+  "verdict": "remove",
+  "question": "ما السورة التي سميت بالدافعة والقاضية؟",
+  "options": [
+   "سورة الملك",
+   "سورة يس",
+   "سورة الواقعة",
+   "سورة الرحمن"
+  ],
+  "answer": 1,
+  "explanation": "تسمية سورة يس بالمدافعة القاضية وردت في حديث ضعيف. ولذلك لا يصح الجزم بها.",
+  "changes": "Remove: based on a weak hadith. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1003",
+  "verdict": "fixed",
+  "question": "ما السورة التي تبدأ بالقسم باسم جبل؟",
+  "options": [
+   "سورة التين",
+   "سورة الطور",
+   "سورة قاف",
+   "سورة البلد"
+  ],
+  "answer": 1,
+  "explanation": "تبدأ سورة الطور بقوله تعالى والطور وهو الجبل الذي كلم الله عليه موسى. أما سورة التين فتبدأ بالقسم بالتين.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1004",
+  "verdict": "remove",
+  "question": "ما السورة التي عرفت باسم سورة عيسى؟",
+  "options": [
+   "سورة مريم",
+   "سورة الصف",
+   "سورة الزخرف",
+   "سورة آل عمران"
+  ],
+  "answer": 1,
+  "explanation": "لم أجد مصدرًا معتمدًا يذكر سورة تسمى سورة عيسى. ولذلك لا يمكن التحقق من الإجابة.",
+  "changes": "Remove: unverifiable name. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1005",
+  "verdict": "fixed",
+  "question": "ما السورة التي عُرفت باسم سورة العبادة؟",
+  "options": [
+   "سورة الإخلاص",
+   "سورة الكافرون",
+   "سورة الفاتحة",
+   "سورة العصر"
+  ],
+  "answer": 1,
+  "explanation": "ذكر السيوطي في الإتقان أن سورة الكافرون تسمى سورة العبادة. وتسمى أيضًا المقشقشة لأنها تبرئ من الشرك.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1006",
+  "verdict": "remove",
+  "question": "ما السورة التي سماها الإمام الغزالي (سورة التقوى)؟",
+  "options": [
+   "سورة البقرة",
+   "سورة آل عمران",
+   "سورة المائدة",
+   "سورة النساء"
+  ],
+  "answer": 0,
+  "explanation": "لم أجد مصدرًا موثوقًا ينسب إلى الغزالي تسمية سورة البقرة بسورة التقوى. ولذلك لا يمكن التحقق من الإجابة.",
+  "changes": "Remove: unverifiable. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1007",
+  "verdict": "remove",
+  "question": "لماذا سمى الإمام الغزالي سورة البقرة ب (سورة التقوى)؟",
+  "options": [
+   "لأنها بدأت بذكر المتقين",
+   "لأنها أطول سورة في القرآن",
+   "لأن لفظ التقوى ورد فيها أكثر من عشرين مرة",
+   "لأنها نزلت أولًا"
+  ],
+  "answer": 2,
+  "explanation": "لم أجد مصدرًا موثوقًا ينسب هذه التسمية إلى الغزالي ولا يثبت التعليل المذكور. ولذلك لا يمكن التحقق من الإجابة.",
+  "changes": "Remove: unverifiable. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1008",
+  "verdict": "fixed",
+  "question": "كم مرة ذُكر الحلقوم في القرآن الكريم؟",
+  "options": [
+   "مرة واحدة فقط",
+   "مرتين",
+   "ثلاث مرات",
+   "أربع مرات"
+  ],
+  "answer": 0,
+  "explanation": "ذُكر الحلقوم مرة واحدة في قوله تعالى فلولا إذا بلغت الحلقوم. وذلك في سورة الواقعة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1009",
+  "verdict": "fixed",
+  "question": "من أول من جمع القرآن في مصحف؟",
+  "options": [
+   "عمر بن الخطاب",
+   "أبو بكر الصديق",
+   "عثمان بن عفان",
+   "علي بن أبي طالب"
+  ],
+  "answer": 1,
+  "explanation": "جمع أبو بكر الصديق القرآن في مصحف واحد بعد معركة اليمامة بإشارة عمر. وتولى الجمع زيد بن ثابت.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1010",
+  "verdict": "fixed",
+  "question": "من الخليفة الذي أمر بنسخ القرآن في عدة مصاحف؟",
+  "options": [
+   "زيد بن ثابت",
+   "علي بن أبي طالب",
+   "عثمان بن عفان",
+   "عمر بن الخطاب"
+  ],
+  "answer": 2,
+  "explanation": "أمر عثمان بن عفان بنسخ القرآن في عدة مصاحف وأرسلها إلى الأمصار. وتولى النسخ زيد بن ثابت ومعه نفر من قريش.",
+  "changes": "Clarified (Zayd did the copying on Uthman's order); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1011",
+  "verdict": "fixed",
+  "question": "في أي سورتين نزلت آيات حجاب نساء المسلمين؟",
+  "options": [
+   "سورتي الأحزاب والنور",
+   "سورتي النساء والمائدة",
+   "سورتي البقرة وآل عمران",
+   "سورتي الكهف ومريم"
+  ],
+  "answer": 0,
+  "explanation": "نزلت آيات الحجاب في سورة الأحزاب وسورة النور. ومنها قوله تعالى وليضربن بخمرهن على جيوبهن.",
+  "changes": "Grammar; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1012",
+  "verdict": "fixed",
+  "question": "في أي سورة ذكر حد الرجم؟",
+  "options": [
+   "سورة النور",
+   "لم يذكر في القرآن",
+   "سورة النساء",
+   "سورة المائدة"
+  ],
+  "answer": 1,
+  "explanation": "لم يُذكر حد الرجم في القرآن المتلو وإنما ثبت بالسنة. وروي أن آية الرجم نُسخت تلاوتها وبقي حكمها.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1013",
+  "verdict": "fixed",
+  "question": "ما السورة التي أخذها بركة وتركها حسرة؟",
+  "options": [
+   "سورة الكهف",
+   "سورة البقرة",
+   "سورة يس",
+   "سورة الملك"
+  ],
+  "answer": 1,
+  "explanation": "قال النبي في سورة البقرة إن أخذها بركة وتركها حسرة ولا تستطيعها البطلة. رواه مسلم.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1014",
+  "verdict": "fixed",
+  "question": "ما الأمر الذي أباحته الآية الثالثة في سورة النساء؟",
+  "options": [
+   "الميراث",
+   "تعدد الزوجات",
+   "الطلاق",
+   "الربا"
+  ],
+  "answer": 1,
+  "explanation": "أباحت الآية الثالثة من سورة النساء تعدد الزوجات إلى أربع. بشرط العدل بينهن.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1015",
+  "verdict": "fixed",
+  "question": "ما الحد الذي ورد في الآية الرابعة من سورة النور؟",
+  "options": [
+   "حد الزنا",
+   "حد السرقة",
+   "حد القذف",
+   "حد الحرابة"
+  ],
+  "answer": 2,
+  "explanation": "ذكرت الآية الرابعة من سورة النور حد القذف وهو ثمانون جلدة. وذلك لمن رمى المحصنات ولم يأت بأربعة شهداء.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1016",
+  "verdict": "fixed",
+  "question": "ما السورتان اللتان ورد فيهما معظم أحكام الطلاق؟",
+  "options": [
+   "سورتا البقرة والطلاق",
+   "سورتا النساء والمائدة",
+   "سورتا الأحزاب والنور",
+   "سورتا يس والملك"
+  ],
+  "answer": 0,
+  "explanation": "وردت معظم أحكام الطلاق في سورة البقرة وسورة الطلاق. ومنها العدة والرجعة والخلع.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1017",
+  "verdict": "fixed",
+  "question": "في أي سورة ذُكر الطلح المنضود الذي فسره بعض المفسرين بالموز؟",
+  "options": [
+   "سورة الرحمن",
+   "سورة الواقعة",
+   "سورة ق",
+   "سورة الملك"
+  ],
+  "answer": 1,
+  "explanation": "ذُكر الطلح المنضود في سورة الواقعة في وصف أصحاب اليمين. وفسره بعض السلف بالموز وفسره آخرون بشجر عظيم كثير الظل.",
+  "changes": "Qualified as one interpretation; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1018",
+  "verdict": "fixed",
+  "question": "ما الذي وصفه القرآن بأنه يتنفس؟",
+  "options": [
+   "البحر",
+   "الصبح",
+   "الليل",
+   "الريح"
+  ],
+  "answer": 1,
+  "explanation": "قال تعالى والصبح إذا تنفس أي إذا أضاء وأقبل. وذلك في سورة التكوير.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1019",
+  "verdict": "fixed",
+  "question": "أي الآيات الآتية نزلت أولًا في مراحل تحريم الخمر؟",
+  "options": [
+   "قوله تعالى: (يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ)",
+   "قوله تعالى: (لا تقربوا الصلاة وأنتم سكارى)",
+   "قوله تعالى: (إنما الخمر والميسر والأنصاب)",
+   "قوله تعالى: \"حرمت عليكم الميتة\""
+  ],
+  "answer": 0,
+  "explanation": "من مراحل تحريم الخمر نزول آية يسألونك عن الخمر والميسر في سورة البقرة قبل آية النساء ثم آية المائدة. ويرى بعض العلماء أن آية النحل سبقتها.",
+  "changes": "Wording (Nahl 67 is sometimes counted first); added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1020",
+  "verdict": "fixed",
+  "question": "من النبي القائل: \"وعجلت إليك رب لترضى\"؟",
+  "options": [
+   "إبراهيم عليه السلام",
+   "موسى عليه السلام",
+   "محمد ﷺ",
+   "عيسى عليه السلام"
+  ],
+  "answer": 1,
+  "explanation": "قال موسى عليه السلام وعجلت إليك رب لترضى حين سبق قومه إلى الميقات. وذلك في سورة طه.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1021",
+  "verdict": "fixed",
+  "question": "من النبي القائل: \"رب إني أعوذ بك أن أسألك ما ليس لي به علم\"؟",
+  "options": [
+   "نوح عليه السلام",
+   "هود عليه السلام",
+   "لوط عليه السلام",
+   "إبراهيم عليه السلام"
+  ],
+  "answer": 0,
+  "explanation": "قالها نوح عليه السلام بعد أن سأل ربه في ابنه الغريق. وذلك في سورة هود.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1022",
+  "verdict": "fixed",
+  "question": "من النبي القائل: \"يا قوم ألم يعدكم ربكم وعدًا حسنًا\"؟",
+  "options": [
+   "شعيب عليه السلام",
+   "صالح عليه السلام",
+   "موسى عليه السلام",
+   "هود عليه السلام"
+  ],
+  "answer": 2,
+  "explanation": "قالها موسى عليه السلام لما رجع إلى قومه فوجدهم قد عبدوا العجل. وذلك في سورة طه.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1023",
+  "verdict": "fixed",
+  "question": "عمن يتحدث قوله تعالى: \"ليبعثن عليهم إلى يوم القيامة من يسومهم سوء العذاب\"؟",
+  "options": [
+   "بنو إسرائيل",
+   "قوم عاد",
+   "قوم تبع",
+   "قوم ثمود"
+  ],
+  "answer": 0,
+  "explanation": "الآية في سورة الأعراف عن بني إسرائيل الذين عصوا ربهم. فتأذن الله أن يسلط عليهم من يسومهم سوء العذاب.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1024",
+  "verdict": "fixed",
+  "question": "كم مرة ذُكرت كلمة الهزل في القرآن الكريم؟",
+  "options": [
+   "مرة واحدة",
+   "مرتين",
+   "ثلاث مرات",
+   "أربع مرات"
+  ],
+  "answer": 0,
+  "explanation": "وردت كلمة الهزل مرة واحدة في قوله تعالى وما هو بالهزل. وذلك في وصف القرآن في سورة الطارق.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1025",
+  "verdict": "fixed",
+  "question": "في أي سورة وردت كلمة الهزل؟",
+  "options": [
+   "سورة النبأ",
+   "سورة الطارق",
+   "سورة العلق",
+   "سورة الشمس"
+  ],
+  "answer": 1,
+  "explanation": "وردت كلمة الهزل في سورة الطارق في قوله تعالى إنه لقول فصل وما هو بالهزل. والمعنى أن القرآن جد لا لعب فيه.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1026",
+  "verdict": "fixed",
+  "question": "أي السور الآتية تنتهي باسم سورة أخرى؟",
+  "options": [
+   "سورة القدر (تنتهي بكلمة الفجر)",
+   "سورة الضحى (تنتهي بكلمة الليل)",
+   "سورة العصر (تنتهي بكلمة الصبر)",
+   "سورة الكوثر (تنتهي بكلمة الماء)"
+  ],
+  "answer": 0,
+  "explanation": "تنتهي سورة القدر بقوله تعالى حتى مطلع الفجر والفجر اسم سورة. أما الضحى فتنتهي بقوله وأما بنعمة ربك فحدث.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1027",
+  "verdict": "remove",
+  "question": "ما الذي يطلق عليه 'تيجان السور القرآنية'؟",
+  "options": [
+   "البسملة",
+   "الاستعاذة",
+   "آية الكرسي",
+   "الحروف المقطعة"
+  ],
+  "answer": 0,
+  "explanation": "لم أجد مصدرًا معتمدًا يحدد ما يُسمى تيجان السور. ولذلك لا يمكن التحقق من الإجابة.",
+  "changes": "Remove: unverifiable term. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1028",
+  "verdict": "fixed",
+  "question": "من القوم الذين ذكرهم القرآن صدقوا في قولهم ودخلوا النار؟",
+  "options": [
+   "اليهود والنصارى في قولهم عن بعضهم البعض (ليست على شيء)",
+   "قوم فرعون",
+   "أصحاب السبت",
+   "قوم لوط"
+  ],
+  "answer": 0,
+  "explanation": "قالت اليهود ليست النصارى على شيء وقالت النصارى ليست اليهود على شيء فصدقوا في ذلك. وهذا من الألغاز المشهورة المبنية على الآية في سورة البقرة.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1029",
+  "verdict": "fixed",
+  "question": "من القوم الذين ذكرهم القرآن كذبوا في قولهم ودخلوا الجنة؟",
+  "options": [
+   "قوم عاد",
+   "إخوة يوسف عليه السلام",
+   "أصحاب الكهف",
+   "قوم صالح"
+  ],
+  "answer": 1,
+  "explanation": "كذب إخوة يوسف على أبيهم حين قالوا أكله الذئب ثم تابوا فاستغفر لهم أبوهم. وهذا من الألغاز المشهورة على رجاء المغفرة لهم.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1030",
+  "verdict": "fixed",
+  "question": "بماذا شبه الله تعالى قلوب بني إسرائيل في القرآن؟",
+  "options": [
+   "بالخشب المسندة",
+   "بالحجارة",
+   "بالهشيم",
+   "بالرماد"
+  ],
+  "answer": 1,
+  "explanation": "شبه الله قلوب بني إسرائيل بالحجارة أو أشد قسوة. وذلك في الآية الرابعة والسبعين من سورة البقرة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1031",
+  "verdict": "fixed",
+  "question": "كل السور التي ذُكر فيها المنافقون مدنية إلا سورة واحدة مكية، فما هي؟",
+  "options": [
+   "سورة العنكبوت",
+   "سورة الأعراف",
+   "سورة الأنعام",
+   "سورة يونس"
+  ],
+  "answer": 0,
+  "explanation": "ذُكر المنافقون في سورة العنكبوت المكية في قوله تعالى وليعلمن المنافقين. وقيل إن أولها نزل بالمدينة.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1032",
+  "verdict": "fixed",
+  "question": "ما الآية التي استوفت جميع هيئات ذكر الله تعالى؟",
+  "options": [
+   "قوله تعالى: \"واذكروا الله في أيام معدودات\"",
+   "قوله تعالى: \"الذين يذكرون الله قيامًا وقعودًا وعلى جنوبهم\"",
+   "قوله تعالى: \"واذكر ربك في نفسك\"",
+   "قوله تعالى: \"فاذكروني أذكركم\""
+  ],
+  "answer": 1,
+  "explanation": "قوله تعالى الذين يذكرون الله قيامًا وقعودًا وعلى جنوبهم يجمع هيئات الذاكر. وهو في أواخر سورة آل عمران.",
+  "changes": "Option 1 (النساء 103) continues with the same three postures: replaced; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1033",
+  "verdict": "fixed",
+  "question": "ما نصف الآية الذي قيل إنه جمع الطب كله؟",
+  "options": [
+   "(فلا تسرفوا في القتل)",
+   "(وكلوا واشربوا ولا تسرفوا)",
+   "(وجعلنا من الماء كل شيء حي)",
+   "\"وننزل من القرآن ما هو شفاء\""
+  ],
+  "answer": 1,
+  "explanation": "يُروى عن بعض السلف أن الله جمع الطب كله في نصف آية هي وكلوا واشربوا ولا تسرفوا. وهي في سورة الأعراف.",
+  "changes": "Qualified as a saying; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1034",
+  "verdict": "fixed",
+  "question": "ما السورة التي يُروى أن عمر بن الخطاب تعلمها في اثنتي عشرة سنة؟",
+  "options": [
+   "سورة المائدة",
+   "سورة البقرة",
+   "سورة الأنعام",
+   "سورة النساء"
+  ],
+  "answer": 1,
+  "explanation": "روى البيهقي أن عمر تعلم سورة البقرة في اثنتي عشرة سنة فلما ختمها نحر جزورًا. وكان ذلك لتعلم أحكامها والعمل بها.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1035",
+  "verdict": "fixed",
+  "question": "من النبي الذي ذكر القرآن أطول مدة دعا فيها قومه؟",
+  "options": [
+   "نوح عليه السلام (ألف سنة إلا خمسين عاماً)",
+   "إبراهيم عليه السلام (مائة عام)",
+   "هود عليه السلام (أربعمائة عام)",
+   "صالح عليه السلام (ثلاثمائة عام)"
+  ],
+  "answer": 0,
+  "explanation": "لبث نوح عليه السلام في قومه ألف سنة إلا خمسين عامًا كما في سورة العنكبوت. وهي أطول مدة ذكرها القرآن.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1036",
+  "verdict": "fixed",
+  "question": "ما السورتان اللتان سميت كل منهما بحرف واحد؟",
+  "options": [
+   "طه ويس",
+   "ص وق",
+   "ن وحم",
+   "طس وطسم"
+  ],
+  "answer": 1,
+  "explanation": "سورتا ص وق سميت كل منهما بحرف واحد. أما سورة ن فتسمى أيضًا سورة القلم.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1037",
+  "verdict": "fixed",
+  "question": "كم مرة ورد اسم الله اللطيف في القرآن الكريم؟",
+  "options": [
+   "5 مرات",
+   "7 مرات",
+   "10 مرات",
+   "3 مرات"
+  ],
+  "answer": 1,
+  "explanation": "ورد اسم اللطيف في القرآن سبع مرات منها لا تدركه الأبصار وهو يدرك الأبصار وهو اللطيف الخبير. ومعناه العالم بدقائق الأمور الرفيق بعباده.",
+  "changes": "Quote marks removed; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1038",
+  "verdict": "fixed",
+  "question": "ما آية الله في فرعون التي جعلها عبرة لمن خلفه؟",
+  "options": [
+   "تحول عصاه لحية",
+   "بقاء جسده بعد الغرق",
+   "شق البحر له",
+   "ولادة موسى في قصره"
+  ],
+  "answer": 1,
+  "explanation": "قال تعالى فاليوم ننجيك ببدنك لتكون لمن خلفك آية. فأُخرج جسده بعد الغرق ليراه الناس.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1039",
+  "verdict": "fixed",
+  "question": "ما آخر سورة في ترتيب المصحف بدأت بالاستفهام؟",
+  "options": [
+   "سورة الفيل",
+   "سورة الشرح",
+   "سورة الماعون",
+   "سورة الكوثر"
+  ],
+  "answer": 2,
+  "explanation": "آخر سورة في ترتيب المصحف تبدأ بالاستفهام سورة الماعون بقوله أرأيت الذي يكذب بالدين. وقبلها الفيل والشرح.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1040",
+  "verdict": "fixed",
+  "question": "كم مرة ذُكر اسم الله الرزاق بهذه الصيغة في القرآن؟",
+  "options": [
+   "مرة واحدة",
+   "ثلاث مرات",
+   "خمس مرات",
+   "سبع مرات"
+  ],
+  "answer": 0,
+  "explanation": "ورد اسم الرزاق مرة واحدة في قوله تعالى إن الله هو الرزاق ذو القوة المتين. وذلك في سورة الذاريات.",
+  "changes": "Quote marks removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1041",
+  "verdict": "fixed",
+  "question": "ما معنى كلمة مسفرة في قوله تعالى: \"وجوه يومئذ مسفرة\"؟",
+  "options": [
+   "حزينة",
+   "مضيئة متهللة",
+   "مسافرة",
+   "عابسة"
+  ],
+  "answer": 1,
+  "explanation": "مسفرة أي مضيئة مشرقة من السرور. وذلك وصف وجوه المؤمنين يوم القيامة في سورة عبس.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1042",
+  "verdict": "fixed",
+  "question": "ما المقصود بالنجدين في سورة البلد؟",
+  "options": [
+   "الجبلين العاليين",
+   "طريقا الخير والشر",
+   "العينين والأذنين",
+   "السماء والأرض"
+  ],
+  "answer": 1,
+  "explanation": "النجدان في قوله تعالى وهديناه النجدين طريقا الخير والشر. وهو قول ابن مسعود وابن عباس.",
+  "changes": "Kashida removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1043",
+  "verdict": "fixed",
+  "question": "ما الآية التي يُستدل بها على تحريم الانتحار؟",
+  "options": [
+   "قوله تعالى: (ولا تقتلوا النفس التي حرم الله إلا بالحق)",
+   "قوله تعالى: (ولا تقتلوا أنفسكم إن الله كان بكم رحيماً)",
+   "قوله تعالى: (ولا تلقوا بأيديكم إلى التهلكة)",
+   "قوله تعالى: \"ولا تقربوا الزنا\""
+  ],
+  "answer": 1,
+  "explanation": "يُستدل بقوله تعالى ولا تقتلوا أنفسكم إن الله كان بكم رحيمًا على تحريم الانتحار. وفسرها بعضهم بنهي المؤمنين عن قتل بعضهم بعضًا.",
+  "changes": "Softened \"explicitly\"; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1044",
+  "verdict": "fixed",
+  "question": "ما السورة التي نزلت بأكملها في شأن غزوة بني النضير؟",
+  "options": [
+   "سورة الأحزاب",
+   "سورة الحشر",
+   "سورة الأنفال",
+   "سورة التوبة"
+  ],
+  "answer": 1,
+  "explanation": "نزلت سورة الحشر في إجلاء بني النضير. وكان ابن عباس يسميها سورة بني النضير.",
+  "changes": "Added 4th option. Duplicate of religion-0800.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1045",
+  "verdict": "remove",
+  "question": "ما السورة التي بدأت بأهوال القيامة وختمت بجزاء الأعمال؟",
+  "options": [
+   "سورة القارعة",
+   "سورة الزلزلة",
+   "سورة التكوير",
+   "سورة العاديات"
+  ],
+  "answer": 1,
+  "explanation": "تبدأ سورتا الزلزلة والقارعة بأهوال القيامة وتختمان بجزاء الأعمال. ولذلك يصح أكثر من خيار.",
+  "changes": "Remove: two options correct. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1046",
+  "verdict": "fixed",
+  "question": "ما السورة التي خُتمت بالأمر بالعبادة حتى الموت؟",
+  "options": [
+   "سورة الحجر",
+   "سورة النحل",
+   "سورة الكهف",
+   "سورة مريم"
+  ],
+  "answer": 0,
+  "explanation": "خُتمت سورة الحجر بقوله تعالى واعبد ربك حتى يأتيك اليقين. والمراد باليقين الموت.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1047",
+  "verdict": "fixed",
+  "question": "ما السورة التي قال عنها النبي ﷺ إنها أفضل القرآن؟",
+  "options": [
+   "سورة الإخلاص",
+   "سورة الفاتحة",
+   "سورة يس",
+   "سورة البقرة"
+  ],
+  "answer": 1,
+  "explanation": "روى النسائي وابن حبان أن النبي قال ألا أخبرك بأفضل القرآن ثم تلا الحمد لله رب العالمين. وفي البخاري أنها أعظم سورة في القرآن.",
+  "changes": "Quote marks removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1048",
+  "verdict": "fixed",
+  "question": "ما السورة التي إذا قرأتها عند نومك كانت براءة لك من الشرك؟",
+  "options": [
+   "سورة الكافرون",
+   "سورة الإخلاص",
+   "سورة الملك",
+   "سورة الفلق"
+  ],
+  "answer": 0,
+  "explanation": "أمر النبي بقراءة سورة الكافرون عند النوم وقال فإنها براءة من الشرك. رواه أبو داود والترمذي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1049",
+  "verdict": "fixed",
+  "question": "هناك أربع سور في القرآن تتكون كل منها من خمس آيات، فما هي؟",
+  "options": [
+   "القدر، الفيل، المسد، الفلق",
+   "الكوثر، الإخلاص، النصر، العصر",
+   "الضحى، الشرح، التين، العلق",
+   "الناس، قريش، الهمزة، التكاثر"
+  ],
+  "answer": 0,
+  "explanation": "السور المكونة من خمس آيات هي القدر والفيل والمسد والفلق. أما الكوثر والنصر والعصر فثلاث آيات والإخلاص أربع.",
+  "changes": "Grammar; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1050",
+  "verdict": "fixed",
+  "question": "ما السورة التي إذا قرأها المسلم عشر مرات بنى الله له بيتًا في الجنة؟",
+  "options": [
+   "سورة الفاتحة",
+   "سورة الإخلاص",
+   "سورة يس",
+   "سورة الملك"
+  ],
+  "answer": 1,
+  "explanation": "روى أحمد حديث من قرأ قل هو الله أحد عشر مرات بنى الله له بيتًا في الجنة. وحسنه بعض المحدثين.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1051",
+  "verdict": "fixed",
+  "question": "ما الآية التي تدل على تفضيل الله ليلة القدر على غيرها من الليالي؟",
+  "options": [
+   "قوله تعالى: (إنا أنزلناه في ليلة مباركة)",
+   "قوله تعالى: (ليلة القدر خير من ألف شهر)",
+   "قوله تعالى: (سلام هي حتى مطلع الفجر)",
+   "قوله تعالى: \"تنزل الملائكة والروح فيها\""
+  ],
+  "answer": 1,
+  "explanation": "قوله تعالى ليلة القدر خير من ألف شهر نص في تفضيلها. أي أن العبادة فيها خير من عبادة ألف شهر ليس فيها ليلة القدر.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1052",
+  "verdict": "fixed",
+  "question": "ما الآية التي تدل على أن أمة النبي محمد ﷺ خير الأمم؟",
+  "options": [
+   "قوله تعالى: (وكذلك جعلناكم أمة وسطاً)",
+   "قوله تعالى: (كنتم خير أمة أخرجت للناس)",
+   "قوله تعالى: (يا أيها الذين آمنوا اركعوا واسجدوا)",
+   "قوله تعالى: \"إن الدين عند الله الإسلام\""
+  ],
+  "answer": 1,
+  "explanation": "قوله تعالى كنتم خير أمة أخرجت للناس نص في خيرية هذه الأمة. وذلك في سورة آل عمران.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1053",
+  "verdict": "fixed",
+  "question": "كم مرة ذُكر مصطلح العروة الوثقى في القرآن الكريم؟",
+  "options": [
+   "مرة واحدة",
+   "مرتان",
+   "ثلاث مرات",
+   "أربع مرات"
+  ],
+  "answer": 1,
+  "explanation": "ذُكرت العروة الوثقى مرتين في سورة البقرة وسورة لقمان. والمراد بها الإيمان والإسلام.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1054",
+  "verdict": "fixed",
+  "question": "في أي سور القرآن ورد اسم نبي الله إدريس عليه السلام؟",
+  "options": [
+   "الأعراف وهود",
+   "مريم والأنبياء",
+   "الأنعام والقصص",
+   "الكهف وطه"
+  ],
+  "answer": 1,
+  "explanation": "ورد اسم إدريس عليه السلام في سورة مريم وسورة الأنبياء. ووصفه الله بأنه كان صديقًا نبيًا.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1055",
+  "verdict": "fixed",
+  "question": "ما الآية التي تذكر أن الجبال تمنع الأرض من أن تميد؟",
+  "options": [
+   "قوله تعالى: (والجبال أوتاداً)",
+   "قوله تعالى: (وألقى في الأرض رواسي أن تميد بكم)",
+   "قوله تعالى: (وترى الجبال تحسبها جامدة)",
+   "قوله تعالى: \"ويسألونك عن الجبال\""
+  ],
+  "answer": 1,
+  "explanation": "قال تعالى وألقى في الأرض رواسي أن تميد بكم أي لئلا تضطرب بكم. وجاء في آية أخرى والجبال أوتادًا بمعنى قريب.",
+  "changes": "Wording narrowed; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1056",
+  "verdict": "fixed",
+  "question": "في أي شهر كان جبريل عليه السلام يدارس النبي ﷺ القرآن؟",
+  "options": [
+   "شهر رجب",
+   "شهر شعبان",
+   "شهر رمضان",
+   "شهر ذي الحجة"
+  ],
+  "answer": 2,
+  "explanation": "كان جبريل يلقى النبي في كل ليلة من رمضان فيدارسه القرآن. رواه البخاري عن ابن عباس.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1057",
+  "verdict": "remove",
+  "question": "ما الآية التي سماها النبي ﷺ 'آية العز'؟",
+  "options": [
+   "آية الكرسي",
+   "قوله تعالى: (وقل الحمد لله الذي لم يتخذ ولداً...)",
+   "آخر آية في سورة الفتح",
+   "آية النور"
+  ],
+  "answer": 1,
+  "explanation": "تسمية هذه الآية آية العز وردت في حديث ضعيف. ولذلك لا يصح الجزم بها.",
+  "changes": "Remove: based on a weak hadith. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1058",
+  "verdict": "remove",
+  "question": "ما هي الآيات العشر التي من أقامها دخل الجنة؟",
+  "options": [
+   "أول عشر آيات من سورة البقرة",
+   "أول عشر آيات من سورة المؤمنون",
+   "آخر عشر آيات من سورة آل عمران",
+   "أول عشر آيات من سورة الكهف"
+  ],
+  "answer": 1,
+  "explanation": "الحديث في أن عشر آيات من أقامهن دخل الجنة رواه الترمذي وضعفه أهل العلم. ولذلك لا يصح الجزم به.",
+  "changes": "Remove: based on a weak hadith. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1059",
+  "verdict": "fixed",
+  "question": "ما المقصود باليوم الموعود في سورة البروج؟",
+  "options": [
+   "يوم الجمعة",
+   "يوم عرفة",
+   "يوم القيامة",
+   "يوم بدر"
+  ],
+  "answer": 2,
+  "explanation": "اليوم الموعود يوم القيامة كما في حديث رواه الترمذي. وهو الذي وعد الله به الخلائق.",
+  "changes": "Kashida removed; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1060",
+  "verdict": "fixed",
+  "question": "ما المقصود بالشاهد والمشهود في قوله تعالى: \"وشاهد ومشهود\" بحسب الحديث المرفوع؟",
+  "options": [
+   "الشاهد: يوم الجمعة، والمشهود: يوم عرفة",
+   "الشاهد: الله، والمشهود: الخلق",
+   "الشاهد: النبي، والمشهود: الأمة",
+   "الشاهد: القمر، والمشهود: الشمس"
+  ],
+  "answer": 0,
+  "explanation": "روى الترمذي أن الشاهد يوم الجمعة والمشهود يوم عرفة. وللمفسرين أقوال أخرى كثيرة في الآية.",
+  "changes": "Qualified (many tafsir views); added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1061",
+  "verdict": "fixed",
+  "question": "ما الآيات التي أرسل النبي ﷺ علي بن أبي طالب ليقرأها على المشركين في موسم الحج؟",
+  "options": [
+   "صدر سورة التوبة (براءة)",
+   "سورة الإخلاص والمعوذتين",
+   "آيات الحج من سورة الحج",
+   "سورة الكافرون"
+  ],
+  "answer": 0,
+  "explanation": "أرسل النبي علي بن أبي طالب في حج سنة 9 للهجرة ليقرأ صدر سورة براءة على الناس. وكان أبو بكر أمير الحج.",
+  "changes": "Accounts differ on the exact number of verses: changed to \"opening of al-Tawba\"; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1062",
+  "verdict": "fixed",
+  "question": "ما السورة الوحيدة التي تبدأ بآيتين كلتاهما حروف مقطعة؟",
+  "options": [
+   "سورة البقرة",
+   "سورة الشورى",
+   "سورة غافر",
+   "سورة مريم"
+  ],
+  "answer": 1,
+  "explanation": "تبدأ سورة الشورى بآيتين كلتاهما حروف مقطعة هما حم وعسق. ولا يوجد ذلك في غيرها.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1063",
+  "verdict": "fixed",
+  "question": "ما ثلاث من صفات المتقين كما وردت في أول سورة البقرة؟",
+  "options": [
+   "الصدق، والأمانة، والعفة",
+   "الإيمان بالغيب، إقامة الصلاة، الإنفاق مما رزقهم الله",
+   "الصوم، والحج، والجهاد",
+   "الكرم، والشجاعة، والحلم"
+  ],
+  "answer": 1,
+  "explanation": "وصف الله المتقين في أول البقرة بأنهم يؤمنون بالغيب ويقيمون الصلاة ومما رزقناهم ينفقون. ثم وصفهم بالإيمان بالكتب واليقين بالآخرة.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1064",
+  "verdict": "fixed",
+  "question": "كم مرة ذُكر نبي الله يعقوب باسم إسرائيل في القرآن الكريم؟",
+  "options": [
+   "مرة واحدة",
+   "مرتان",
+   "خمس مرات",
+   "ثلاث مرات"
+  ],
+  "answer": 1,
+  "explanation": "ذُكر يعقوب باسم إسرائيل مرتين في سورة آل عمران وسورة مريم. أما بنو إسرائيل فذُكروا كثيرًا.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1065",
+  "verdict": "fixed",
+  "question": "ما الآية التي تدل على أن الرسل سيُسألون يوم القيامة عن تبليغهم؟",
+  "options": [
+   "قوله تعالى: \"فلنسألن الذين أرسل إليهم ولنسألن المرسلين\"",
+   "قوله تعالى: \"يوم يجمع الله الرسل فيقول ماذا أجبتم\"",
+   "كلتا الآيتين",
+   "لا توجد آية في ذلك"
+  ],
+  "answer": 2,
+  "explanation": "تدل آية الأعراف وآية المائدة كلتاهما على سؤال الرسل يوم القيامة عن تبليغهم وما أجيبوا به. ولذلك فالصحيح كلتا الآيتين.",
+  "changes": "Wrong answer: both verses indicate it, and \"both\" was an option; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1066",
+  "verdict": "fixed",
+  "question": "كم مرة ذُكر وصف عالم الغيب والشهادة في القرآن الكريم؟",
+  "options": [
+   "خمس مرات",
+   "عشر مرات",
+   "اثنتا عشرة مرة",
+   "خمس عشرة مرة"
+  ],
+  "answer": 1,
+  "explanation": "ورد وصف عالم الغيب والشهادة عشر مرات في القرآن. منها في سورة الأنعام والرعد والحشر والتغابن.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1067",
+  "verdict": "fixed",
+  "question": "ما الحيوان البحري الذي ذكر في سورة الصافات في قصة يونس عليه السلام؟",
+  "options": [
+   "الحوت",
+   "القرش",
+   "الدلفين",
+   "السلحفاة"
+  ],
+  "answer": 0,
+  "explanation": "ذُكر الحوت في قصة يونس في سورة الصافات بقوله تعالى فالتقمه الحوت وهو مليم. ولُقب يونس بذي النون أي صاحب الحوت.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1068",
+  "verdict": "fixed",
+  "question": "ما الفرق بين الثقلين والأنام في القرآن الكريم؟",
+  "options": [
+   "الثقلان هما الملائكة والجن، والأنام هم البشر",
+   "الثقلان هما الجن والإنس، والأنام هم جميع الخلق",
+   "لا فرق بينهما في المعنى",
+   "الثقلان هما السماء والأرض، والأنام هم الجن"
+  ],
+  "answer": 1,
+  "explanation": "الثقلان الإنس والجن والأنام في قول ابن عباس جميع الخلق. وقال بعض المفسرين الأنام الإنس والجن.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-1069",
+  "verdict": "fixed",
+  "question": "من المتحدث في قوله تعالى: \"قال بل فعله كبيرهم هذا فاسألوهم إن كانوا ينطقون\"؟",
+  "options": [
+   "يوسف عليه السلام",
+   "إبراهيم عليه السلام",
+   "موسى عليه السلام",
+   "نوح عليه السلام"
+  ],
+  "answer": 1,
+  "explanation": "قالها إبراهيم عليه السلام بعد أن حطم أصنام قومه. وذلك في سورة الأنبياء.",
+  "changes": "Quote formatting; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ }
+]
