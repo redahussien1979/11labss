@@ -1,0 +1,2404 @@
+[
+ {
+  "id": "ar-religion-0335",
+  "verdict": "fixed",
+  "question": "ورد في القرآن الكريم لفظ الزمهرير، فما معناه؟",
+  "options": [
+   "الحرارة المفرطة",
+   "الهواء البارد",
+   "البرد الشديد",
+   "الريح العاتية"
+  ],
+  "answer": 2,
+  "explanation": "الزمهرير البرد الشديد، وقد قال تعالى في وصف الجنة لا يرون فيها شمسًا ولا زمهريرًا. فلا حر فيها ولا برد.",
+  "changes": "Spacing; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://quran.com/76/13"
+  ]
+ },
+ {
+  "id": "ar-religion-0336",
+  "verdict": "fixed",
+  "question": "ما معنى كلمة عين في قول الشاعر: فنوال الأمير بدرة عين، ونوال الغمام قطرة ماء؟",
+  "options": [
+   "ذات الشيء",
+   "نبع الماء",
+   "حاسة البصر",
+   "النقود"
+  ],
+  "answer": 3,
+  "explanation": "العين هنا المال النقد من الذهب والفضة، والبدرة كيس فيه مال كثير. ولكلمة العين معان كثيرة يحددها السياق.",
+  "changes": "Turned into question; fixed typo شي.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0337",
+  "verdict": "fixed",
+  "question": "من القائل: «لقد ظلمك بسؤال نعجتك إلى نعاجه»؟",
+  "options": [
+   "امرأة عمران",
+   "صاحب الجنتين",
+   "داوود",
+   "سليمان"
+  ],
+  "answer": 2,
+  "explanation": "قالها داود عليه السلام للخصمين اللذين تسورا عليه المحراب. والقصة في سورة ص.",
+  "changes": "Spelling; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://quran.com/38/24"
+  ]
+ },
+ {
+  "id": "ar-religion-0338",
+  "verdict": "fixed",
+  "question": "ما الكلمة التي تُطلق في اللغة على الجماعة من الناس؟",
+  "options": [
+   "فوقة",
+   "ثلة",
+   "نفحة",
+   "قبضة"
+  ],
+  "answer": 1,
+  "explanation": "الثلة الجماعة من الناس، ومنه قوله تعالى ثلة من الأولين وقليل من الآخرين. وأصلها الجماعة من الغنم.",
+  "changes": "Removed مجموعة which also means group.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0339",
+  "verdict": "fixed",
+  "question": "ما اسم سواد الليل وظلمته؟",
+  "options": [
+   "الدجى",
+   "الضحى",
+   "الأصيل",
+   "الشفق"
+  ],
+  "answer": 0,
+  "explanation": "الدجى سواد الليل وظلمته، يقال ليلة داجية أي مظلمة. ومنه قوله تعالى والليل إذا سجى أي سكن.",
+  "changes": "Removed generic synonyms السواد and الظلمة that also fit.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0340",
+  "verdict": "fixed",
+  "question": "ما المقصود بقولهم: ضرب أخماسًا في أسداس؟",
+  "options": [
+   "اختلف مع أحد",
+   "ناضل في شيء ما",
+   "احتار في الأمر",
+   "أراد الأمر كله"
+  ],
+  "answer": 2,
+  "explanation": "يُضرب المثل لمن احتار في أمره ودبّر الأمور يقلبها على وجوهها. وأصله من مواعيد سقي الإبل.",
+  "changes": "Spelling of شيء; turned into question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0341",
+  "verdict": "fixed",
+  "question": "من أول من سمى القرآن الكريم مصحفًا؟",
+  "options": [
+   "عثمان بن عفان",
+   "علي بن أبي طالب",
+   "أبو بكر الصديق",
+   "عمر بن الخطاب"
+  ],
+  "answer": 2,
+  "explanation": "ذكر السيوطي في الإتقان أن أبا بكر الصديق أول من سمى القرآن مصحفًا بعد جمعه. وكان ذلك بعد معركة اليمامة.",
+  "changes": "Spacing; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0342",
+  "verdict": "fixed",
+  "question": "من الصحابي الذي دعا له النبي: «اللهم فقهه في الدين وعلمه التأويل»؟",
+  "options": [
+   "عبد الله بن عمر",
+   "عبد الله بن عباس",
+   "عبد الله بن أبي بكر",
+   "عبد الله بن عمرو"
+  ],
+  "answer": 1,
+  "explanation": "دعا النبي لابن عباس بالفقه في الدين وعلم التأويل فصار حبر الأمة وترجمان القرآن. والحديث في الصحيحين ومسند أحمد.",
+  "changes": "Shortened; removed backslashes; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://sunnah.com/bukhari:143"
+  ]
+ },
+ {
+  "id": "ar-religion-0343",
+  "verdict": "fixed",
+  "question": "ما المقصود بذي الرحم الكاشح؟",
+  "options": [
+   "الذي يكون وديعاً مع الناس",
+   "الذي يحمل على الرحمة والعطف",
+   "الذي يضمر العداوة من ذوي القرابة",
+   "الفقير من ذوي القرابة"
+  ],
+  "answer": 2,
+  "explanation": "الكاشح الذي يضمر العداوة ويطوي عليها كشحه أي باطنه. وفي الحديث أفضل الصدقة على ذي الرحم الكاشح.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0344",
+  "verdict": "fixed",
+  "question": "من هو آخر من توفّي من الصحابة العشرة المبشرين بالجنة من رسول الله صلَّى الله عليه وسلَّم؟",
+  "options": [
+   "أبو بكر الصديق رضي الله عنه",
+   "عمر بن الخطاب رضي الله عنه",
+   "سعد بن أبي وقاص رضي الله عنه",
+   "الزبير بن العوام رضي الله عنه"
+  ],
+  "answer": 2,
+  "explanation": "كان سعد بن أبي وقاص آخر العشرة المبشرين بالجنة وفاة، إذ توفي سنة 55 للهجرة. وهو آخر المهاجرين وفاة.",
+  "changes": "Added 4th option. Duplicate of religion-0109.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0345",
+  "verdict": "fixed",
+  "question": "ما كنية النعمان بن المنذر؟",
+  "options": [
+   "أبو سفيان",
+   "أبو طالب",
+   "أبو جهل",
+   "أبو قابوس"
+  ],
+  "answer": 3,
+  "explanation": "كان النعمان بن المنذر ملك الحيرة يكنى أبا قابوس. وفيه قال النابغة الذبياني اعتذارياته المشهورة.",
+  "changes": "Spacing.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0346",
+  "verdict": "fixed",
+  "question": "ما هي السورة التي يطلق عليها سورة القتال؟",
+  "options": [
+   "سورة محمد",
+   "سورة (ص)",
+   "سورة (ق)",
+   "سورة الحديد"
+  ],
+  "answer": 0,
+  "explanation": "تُسمى سورة محمد سورة القتال لكثرة أحكام القتال فيها. وفيها قوله تعالى فإذا لقيتم الذين كفروا فضرب الرقاب.",
+  "changes": "Added 4th option. Duplicate of religion-0201.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0347",
+  "verdict": "fixed",
+  "question": "ما السورة المنتهية بقول الله تعالى: {وَاعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ الْيَقِينُ (99)}؟",
+  "options": [
+   "سورة الإسراء",
+   "سورة الحجر",
+   "سورة الرحمن",
+   "سورة النحل"
+  ],
+  "answer": 1,
+  "explanation": "تختم سورة الحجر بقوله تعالى واعبد ربك حتى يأتيك اليقين. واليقين هنا الموت.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0348",
+  "verdict": "ok",
+  "question": "من أول من رمى بسهم في الإسلام؟",
+  "options": [
+   "زيد بن حارثة",
+   "سعد بن أبي وقاص",
+   "علي بن أبي طالب",
+   "خالد بن الوليد"
+  ],
+  "answer": 1,
+  "explanation": "كان سعد بن أبي وقاص أول من رمى بسهم في سبيل الله في سرية عبيدة بن الحارث. وهو أحد العشرة المبشرين بالجنة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0349",
+  "verdict": "fixed",
+  "question": "من أول من دوّن علم أصول الفقه؟",
+  "options": [
+   "الإمام مالك",
+   "الإمام أحمد بن حنبل",
+   "الإمام الشافعي",
+   "الإمام أبو حنيفة"
+  ],
+  "answer": 2,
+  "explanation": "يُعد الإمام الشافعي أول من دوّن علم أصول الفقه في كتابه الرسالة. وقد كتبه بطلب من عبد الرحمن بن مهدي.",
+  "changes": "Typo (دول); added 4th option. Duplicate of religion-0034.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0350",
+  "verdict": "fixed",
+  "question": "من النبي الملقب بذي النون؟",
+  "options": [
+   "نبي الله يونس",
+   "نبي الله عيسى",
+   "نبي الله لوط",
+   "نبي الله إلياس"
+  ],
+  "answer": 0,
+  "explanation": "ذو النون لقب يونس عليه السلام، والنون الحوت الذي التقمه. قال تعالى وذا النون إذ ذهب مغاضبًا.",
+  "changes": "Removed kashida and backslashes; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://quran.com/21/87"
+  ]
+ },
+ {
+  "id": "ar-religion-0351",
+  "verdict": "fixed",
+  "question": "ما اسم ظلمة أول الليل؟",
+  "options": [
+   "السحر",
+   "الفجر",
+   "الغسق",
+   "الضحى"
+  ],
+  "answer": 2,
+  "explanation": "الغسق ظلمة أول الليل، ومنه قوله تعالى أقم الصلاة لدلوك الشمس إلى غسق الليل. أما السحر فآخر الليل.",
+  "changes": "Removed العتمة and الشفق, which also relate to early night.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0352",
+  "verdict": "remove",
+  "question": "من هو خطيب الأنصار وكان يحمل اسم الخطيب النقيب الشهيد؟",
+  "options": [
+   "خباب بن الأرت",
+   "سعيد بن زيد",
+   "عتبة بن غزوان",
+   "سعد بن الربيع"
+  ],
+  "answer": 3,
+  "explanation": "المشهور بلقب خطيب الأنصار ثابت بن قيس بن شماس وليس بين الخيارات. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: the known \"خطيب الأنصار\" (Thabit ibn Qays) is not among the options.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0353",
+  "verdict": "fixed",
+  "question": "من أكثر الأنبياء ذكرًا في القرآن، إذ ذُكر 136 مرة؟",
+  "options": [
+   "موسى عليه السلام",
+   "نوح عليه السلام",
+   "إبراهيم عليه السلام",
+   "عيسى عليه السلام"
+  ],
+  "answer": 0,
+  "explanation": "موسى عليه السلام أكثر الأنبياء ذكرًا في القرآن الكريم. وتكررت قصته مع فرعون وبني إسرائيل في سور كثيرة.",
+  "changes": "Grammar; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0354",
+  "verdict": "fixed",
+  "question": "من قاتل علي بن أبي طالب رضي الله عنه؟",
+  "options": [
+   "الأشتر النخعي",
+   "عبد الرحمن بن ملجم",
+   "عمرو بن ود",
+   "أبو لؤلؤة المجوسي"
+  ],
+  "answer": 1,
+  "explanation": "قتل الخارجي عبد الرحمن بن ملجم علي بن أبي طالب في الكوفة سنة 40 للهجرة. وضربه بسيف مسموم وهو خارج لصلاة الفجر.",
+  "changes": "Spelling; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0355",
+  "verdict": "remove",
+  "question": "من القائد الأموي الذي رفض أن يحارب الإمام علي بن أبي طالب -رضي الله عنه وأرضاه- في يوم معركة صفين؟",
+  "options": [
+   "يزيد بن معاوية",
+   "خالد بن الوليد",
+   "موسى بن نصير",
+   "معاوية بن أبي سفيان"
+  ],
+  "answer": 2,
+  "explanation": "لا يُعرف قائد أموي بهذا الوصف بين الخيارات، وموسى بن نصير لم يشهد صفين. ولذلك فالسؤال مبني على معلومة غير صحيحة.",
+  "changes": "Remove: premise wrong.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0356",
+  "verdict": "fixed",
+  "question": "ما هي السورة التي تسمى قلب القرآن؟",
+  "options": [
+   "سورة البقرة",
+   "سورة يس",
+   "سورة الرحمن",
+   "سورة الكهف"
+  ],
+  "answer": 1,
+  "explanation": "اشتهر أن سورة يس قلب القرآن لحديث رواه الترمذي وفي إسناده ضعف. أما سورة الرحمن فتُعرف بعروس القرآن.",
+  "changes": "WRONG ANSWER fixed: الرحمن -> يس; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0357",
+  "verdict": "fixed",
+  "question": "من صاحب قصيدة بانت سعاد المعروفة بالبردة التي ألقاها بين يدي النبي؟",
+  "options": [
+   "جرير",
+   "الفرزدق",
+   "كعب بن زهير",
+   "حسان بن ثابت"
+  ],
+  "answer": 2,
+  "explanation": "ألقى كعب بن زهير قصيدة بانت سعاد بين يدي النبي معتذرًا فخلع عليه بردته. وهناك بردة أخرى أشهر للبوصيري.",
+  "changes": "Clarified (al-Busiri also has a Burda); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0358",
+  "verdict": "fixed",
+  "question": "ماذا يُطلق على صوت المحتضر؟",
+  "options": [
+   "حشرجة",
+   "حشيشة",
+   "حشيرة",
+   "حشحشة"
+  ],
+  "answer": 0,
+  "explanation": "الحشرجة صوت تردد النفس في صدر المحتضر عند الموت. ويقال حشرج الرجل إذا غرغر عند الموت.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0359",
+  "verdict": "fixed",
+  "question": "ما الكتاب الشهير في الفقه الذي ألفه الشيخ سيد سابق؟",
+  "options": [
+   "مفسدات الأعمال",
+   "فقه السنة",
+   "العلوم الشرعية",
+   "زاد المعاد"
+  ],
+  "answer": 1,
+  "explanation": "ألف الشيخ المصري سيد سابق كتاب فقه السنة وحاز به جائزة الملك فيصل. وقد عرض فيه الأحكام بأدلتها بأسلوب ميسر.",
+  "changes": "Turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0360",
+  "verdict": "fixed",
+  "question": "ما اسم الجرة ذات العروة؟",
+  "options": [
+   "دوالي",
+   "دورق",
+   "دنبوس",
+   "إبريق"
+  ],
+  "answer": 1,
+  "explanation": "الدورق الجرة ذات العروة أي المقبض. وهو من أواني الشرب المعروفة، وجمعه دوارق.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0361",
+  "verdict": "ok",
+  "question": "من أول من ضيف الضيوف؟",
+  "options": [
+   "سيدنا إسماعيل عليه السلام",
+   "سيدنا نوح عليه السلام",
+   "سيدنا إبراهيم عليه السلام",
+   "سيدنا موسى عليه السلام"
+  ],
+  "answer": 2,
+  "explanation": "إبراهيم عليه السلام أول من ضيّف الضيف كما في موطأ مالك. وقد قدم لضيوفه من الملائكة عجلًا حنيذًا.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0362",
+  "verdict": "remove",
+  "question": "من صاحب لقب (حليم العرب)؟",
+  "options": [
+   "عمرو بن العاص",
+   "خالد بن الوليد",
+   "قيس بن عاصم",
+   "معاوية بن أبي سفيان"
+  ],
+  "answer": 2,
+  "explanation": "يُضرب المثل في الحلم بالأحنف بن قيس ويوصف به معاوية وقيس بن عاصم أيضًا. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: more than one person known for this title.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0363",
+  "verdict": "fixed",
+  "question": "كم عدد السور التي بدأت بالحروف «الم»؟",
+  "options": [
+   "8",
+   "6",
+   "7",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "السور التي تبدأ بالم ست هي البقرة وآل عمران والعنكبوت والروم ولقمان والسجدة. أما الرعد فتبدأ بالمر والأعراف بالمص.",
+  "changes": "Removed kashida; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0364",
+  "verdict": "fixed",
+  "question": "ما اسم عروق الفؤاد والقلب؟",
+  "options": [
+   "نياط",
+   "حشا",
+   "نسيج",
+   "أوتار"
+  ],
+  "answer": 0,
+  "explanation": "النياط عرق غليظ علق به القلب، ويقال قطع نياط قلبه. وجمعه أنوطة.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0365",
+  "verdict": "ok",
+  "question": "يقال إن حلف الفضول ينسب إلى كل من فضال وفضيل وفضل، فمن أي قبيلة كانوا؟",
+  "options": [
+   "بكر",
+   "قريش",
+   "هاشم",
+   "جرهم"
+  ],
+  "answer": 3,
+  "explanation": "ذكر بعض المؤرخين أن حلف الفضول سُمي بذلك نسبة إلى حلف قديم لرجال من جرهم أسماؤهم مشتقة من الفضل. ثم تجدد الحلف في قريش بدار عبد الله بن جدعان.",
+  "changes": "",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0366",
+  "verdict": "fixed",
+  "question": "ما هي الآية التي نزلت في جوف الكعبة المشرفة؟",
+  "options": [
+   "مُحَمَّدٌ رَّسُولُ اللَّهِ وَالَّذِينَ مَعَهُ أَشِدَّاءُ عَلَى الكُفَّارِ رُحَمَاءُ بَيْنَهُمْ",
+   "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا",
+   "فَقُلْتُ اسْتَغْفِرُوا رَبَّكُمْ إِنَّهُ كَانَ غَفَّارًا",
+   "لا يكلف الله نفسًا إلا وسعها"
+  ],
+  "answer": 1,
+  "explanation": "ذكر المفسرون أن آية إن الله يأمركم أن تؤدوا الأمانات إلى أهلها نزلت يوم الفتح في شأن مفتاح الكعبة. فرد النبي المفتاح إلى عثمان بن طلحة.",
+  "changes": "Added 4th option. Duplicate of religion-0190.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0367",
+  "verdict": "fixed",
+  "question": "من الشاعر الملقب بشاعر الفرس الأكبر؟",
+  "options": [
+   "ابن الرومي",
+   "الفردوسي",
+   "أبو نواس",
+   "المتنبي"
+  ],
+  "answer": 1,
+  "explanation": "نظم الفردوسي ملحمة الشاهنامه في نحو ستين ألف بيت. ولذلك يُعد شاعر الفرس الأكبر.",
+  "changes": "Replaced unknown option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0368",
+  "verdict": "fixed",
+  "question": "من هو أول مولود للأنصار بعد الهجرة؟",
+  "options": [
+   "النعمان بن بشير",
+   "بشير بن النعمان",
+   "عمرو بن سعد بن عبادة",
+   "عبد الله بن الزبير"
+  ],
+  "answer": 0,
+  "explanation": "النعمان بن بشير أول مولود للأنصار بعد الهجرة. أما عبد الله بن الزبير فأول مولود للمهاجرين في المدينة.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0369",
+  "verdict": "fixed",
+  "question": "من هو الصحابي الذي اهتز لوفاته عرش الرحمن؟",
+  "options": [
+   "أبو بكر الصديق",
+   "سعيد بن زيد",
+   "سعد بن معاذ",
+   "حمزة بن عبد المطلب"
+  ],
+  "answer": 2,
+  "explanation": "في الصحيحين اهتز عرش الرحمن لموت سعد بن معاذ سيد الأوس. وقد توفي متأثرًا بجرح أصابه في غزوة الخندق.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://sunnah.com/bukhari:3803"
+  ]
+ },
+ {
+  "id": "ar-religion-0370",
+  "verdict": "fixed",
+  "question": "ما اسم المنفذ للسيل بين الجبال أو الآكام؟",
+  "options": [
+   "وادٍ",
+   "فسطاط",
+   "موطن",
+   "سهل"
+  ],
+  "answer": 0,
+  "explanation": "الوادي منفرج بين الجبال أو الآكام يكون منفذًا للسيل. وجمعه أودية، ومنه قوله تعالى فسالت أودية بقدرها.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0371",
+  "verdict": "fixed",
+  "question": "من القائل: فلا نامت أعين الجبناء؟",
+  "options": [
+   "أبو بكر الصديق",
+   "عمر بن الخطاب",
+   "خالد بن الوليد",
+   "علي بن أبي طالب"
+  ],
+  "answer": 2,
+  "explanation": "قال خالد بن الوليد هذه العبارة وهو على فراش الموت متحسرًا على أنه لم يستشهد. وقد شهد مئة زحف أو زهاءها.",
+  "changes": "Spacing; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0372",
+  "verdict": "fixed",
+  "question": "من آخر المخلوقات موتًا كما في بعض الآثار؟",
+  "options": [
+   "اسرافيل",
+   "ملك الموت",
+   "جبريل",
+   "ميكائيل"
+  ],
+  "answer": 1,
+  "explanation": "وردت آثار بأن آخر من يموت من الخلائق ملك الموت. وفي أسانيدها كلام عند المحدثين.",
+  "changes": "Added qualifier; reports are weak.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0373",
+  "verdict": "ok",
+  "question": "من هو الصّحابي الذي تُحسب له أوّل رميّة في سبيل الله سبحانه وتعالى؟",
+  "options": [
+   "خالد بن الوليد",
+   "سعد بن أبي وقّاص",
+   "عمر بن الخطاب",
+   "علي بن أبي طالب"
+  ],
+  "answer": 1,
+  "explanation": "في الحديث أن سعد بن أبي وقاص أول من رمى بسهم في سبيل الله. وكان ذلك في سرية عبيدة بن الحارث في السنة الأولى للهجرة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0374",
+  "verdict": "fixed",
+  "question": "ما هي السّورة القرآنية التي شيَّبت رسول الله -صلّى الله عليه وسلّم-؟",
+  "options": [
+   "هود",
+   "الأعراف",
+   "يوسف",
+   "البقرة"
+  ],
+  "answer": 0,
+  "explanation": "قال النبي شيبتني هود وأخواتها لما فيها من أهوال يوم القيامة وأخبار الأمم الهالكة. والحديث رواه الترمذي.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0375",
+  "verdict": "remove",
+  "question": "من القائل: البخل جلباب المسكنة، وربما دخل السخي بسخائه الجنة؟",
+  "options": [
+   "عمر المختار",
+   "أبو الطيب المتنبي",
+   "علي بن أبي طالب",
+   "الحسن البصري"
+  ],
+  "answer": 2,
+  "explanation": "لم نتحقق من نسبة هذا القول إلى قائل بعينه بإسناد موثوق. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: attribution unverifiable. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0376",
+  "verdict": "fixed",
+  "question": "ما هو الحجا في اللغة؟",
+  "options": [
+   "الحل",
+   "التأثر",
+   "العقل الراسخ",
+   "الجهل"
+  ],
+  "answer": 2,
+  "explanation": "الحجا العقل والفطنة، وجمعه أحجاء. ويقال فلان ذو حجا أي ذو عقل.",
+  "changes": "Removed dots; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0377",
+  "verdict": "fixed",
+  "question": "ما اسم تفريق المال على وجه الإسراف؟",
+  "options": [
+   "ترتيب",
+   "تبذير",
+   "تقدير",
+   "تقتير"
+  ],
+  "answer": 1,
+  "explanation": "التبذير تفريق المال وإنفاقه في غير حقه. قال تعالى إن المبذرين كانوا إخوان الشياطين.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://quran.com/17/27"
+  ]
+ },
+ {
+  "id": "ar-religion-0378",
+  "verdict": "remove",
+  "question": "غزوة عقد رسول الله لواءها لعلي بن أبي طالب رضي الله عنه؟",
+  "options": [
+   "الخندق",
+   "خيبر",
+   "حمراء الأسد",
+   "بدر"
+  ],
+  "answer": 2,
+  "explanation": "أعطى النبي الراية لعلي في خيبر كما في الصحيحين وعقد له لواء في غزوات أخرى. ولذلك يصح أكثر من خيار.",
+  "changes": "Remove: more than one option fits (Khaybar banner is famous). 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0379",
+  "verdict": "fixed",
+  "question": "ما اسم الجلسة التي يلصق فيها الجالس فخذيه ببطنه ويحتبي بيديه على ساقيه؟",
+  "options": [
+   "القرفصاء",
+   "الاحتفاز",
+   "الخلوس",
+   "التربع"
+  ],
+  "answer": 0,
+  "explanation": "القرفصاء أن يجلس الرجل على أليتيه ويلصق فخذيه ببطنه ويحتبي بيديه. وقد ورد أن النبي جلس القرفصاء.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0380",
+  "verdict": "remove",
+  "question": "ما اسم السماء الدنيا الثانية؟",
+  "options": [
+   "قيدوم",
+   "السماء البيضاء",
+   "السماء الحمراء",
+   "السماء الزرقاء"
+  ],
+  "answer": 0,
+  "explanation": "لا يوجد نص صحيح في تسمية السماء الثانية، والأسماء المذكورة من أخبار غير موثقة. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: unverifiable.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0381",
+  "verdict": "fixed",
+  "question": "ما اسم الباب الذي يدخل منه الصائمون الجنة؟",
+  "options": [
+   "عدنان",
+   "رضوان",
+   "الريان",
+   "باب الضحى"
+  ],
+  "answer": 2,
+  "explanation": "في الصحيحين إن في الجنة بابًا يقال له الريان يدخل منه الصائمون. فإذا دخلوا أُغلق فلم يدخل منه أحد.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://sunnah.com/bukhari:1896"
+  ]
+ },
+ {
+  "id": "ar-religion-0382",
+  "verdict": "fixed",
+  "question": "ما معنى الوشل ؟",
+  "options": [
+   "القرحة",
+   "الكدر",
+   "الماء القليل",
+   "الحمى"
+  ],
+  "answer": 2,
+  "explanation": "الوشل الماء القليل يتحلب من جبل أو صخرة. وجمعه أوشال، ويُضرب به المثل في القلة.",
+  "changes": "Answer text corrected (no العكر in dictionaries).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0383",
+  "verdict": "remove",
+  "question": "ماذا يطلق على سرعة القطع؟",
+  "options": [
+   "الحزم",
+   "الصارع",
+   "السرعة",
+   "القطع"
+  ],
+  "answer": 0,
+  "explanation": "تذكر المعاجم أن سرعة القطع الحذم بالذال لا الحزم. ولذلك فالإجابة المعتمدة فيها خطأ.",
+  "changes": "Remove: answer appears to be a misspelling (الحذم). 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0384",
+  "verdict": "fixed",
+  "question": "كم مرة تكررت آية «فبأي آلاء ربكما تكذبان» في سورة الرحمن؟",
+  "options": [
+   "31 مرة",
+   "21 مرة",
+   "51 مرة",
+   "41 مرة"
+  ],
+  "answer": 0,
+  "explanation": "تكررت هذه الآية في سورة الرحمن إحدى وثلاثين مرة. والخطاب فيها للإنس والجن.",
+  "changes": "Removed dots. Duplicate of religion-0325.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0385",
+  "verdict": "fixed",
+  "question": "من قائد المسلمين في معركة البويب ضد الفرس بقيادة مهران؟",
+  "options": [
+   "علي بن أبي طالب",
+   "المثنى بن حارثة",
+   "خالد بن الوليد",
+   "أبو عبيدة بن الجراح"
+  ],
+  "answer": 1,
+  "explanation": "قاد المثنى بن حارثة الشيباني المسلمين في معركة البويب سنة 13 للهجرة. وقُتل فيها القائد الفارسي مهران.",
+  "changes": "Shortened; Latin comma.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0386",
+  "verdict": "fixed",
+  "question": "كم عدد بنات النبي، وما أسماؤهن؟",
+  "options": [
+   "خمس: زينب، وأم كلثوم، وفاطمة، وعائشة، ورقية",
+   "أربع: زينب، ورقية، وأم كلثوم، وفاطمة",
+   "ثلاث: زينب، وفاطمة، ورقية",
+   "اثنتان: زينب وفاطمة"
+  ],
+  "answer": 1,
+  "explanation": "بنات النبي أربع هن زينب ورقية وأم كلثوم وفاطمة، وكلهن من خديجة رضي الله عنها. ولم يبق منهن بعد وفاته إلا فاطمة.",
+  "changes": "Grammar (أسماؤهن, number gender); added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0387",
+  "verdict": "ok",
+  "question": "كيف تقول كلمة تفاحة باللغة الإسبانية؟",
+  "options": [
+   "أبيو",
+   "مانزانا",
+   "أوفا",
+   "أرروز"
+  ],
+  "answer": 1,
+  "explanation": "كلمة تفاحة بالإسبانية مانزانا. أما أوفا فتعني العنب وأرروز تعني الأرز وأبيو تعني الكرفس.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0388",
+  "verdict": "fixed",
+  "question": "ما المعركة التي انتصر فيها المسلمون في الأندلس سنة 92 للهجرة وعُرفت أيضًا بشذونة؟",
+  "options": [
+   "معركة بلاط الشهداء",
+   "معركة ذات السلاسل",
+   "معركة القادسية",
+   "وادي لكة"
+  ],
+  "answer": 3,
+  "explanation": "انتصر طارق بن زياد على القوط بقيادة لذريق في معركة وادي لكة سنة 92 للهجرة. وفتحت هذه المعركة الأندلس أمام المسلمين.",
+  "changes": "Shortened; Latin comma; removed backslashes.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Guadalete"
+  ]
+ },
+ {
+  "id": "ar-religion-0389",
+  "verdict": "fixed",
+  "question": "ما معنى اسم جعفر؟",
+  "options": [
+   "النهر الصغير",
+   "النهر الكبير",
+   "النهر الواسع",
+   "الصخرة"
+  ],
+  "answer": 0,
+  "explanation": "جعفر في اللغة النهر الصغير أو الجدول. وبه سُمي جعفر بن أبي طالب وغيره.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0390",
+  "verdict": "remove",
+  "question": "كلمة تنس مشتقة من تينيز الفرنسية فماذا تعني؟",
+  "options": [
+   "الشبكة",
+   "الكرة",
+   "الخد",
+   "المضرب"
+  ],
+  "answer": 2,
+  "explanation": "أصل كلمة تنس من الفعل الفرنسي تينيه بمعنى خذ أو استقبل. ولذلك لا يوجد خيار صحيح.",
+  "changes": "Remove: answer wrong: \"tenez\" means \"take/receive\", not \"cheek\".",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0391",
+  "verdict": "fixed",
+  "question": "من أول من سل سيفًا في سبيل الله؟",
+  "options": [
+   "الزبير بن العوام",
+   "عبد الله بن عمر",
+   "خالد بن الوليد",
+   "حمزة بن عبد المطلب"
+  ],
+  "answer": 0,
+  "explanation": "الزبير بن العوام أول من سل سيفًا في سبيل الله حين سمع إشاعة بمقتل النبي في مكة. فدعا له النبي بالخير.",
+  "changes": "Grammar; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0392",
+  "verdict": "fixed",
+  "question": "ما كتاب الشيخ مناع القطان في علوم القرآن الكريم؟",
+  "options": [
+   "نزهة الفضلاء",
+   "فقه السنة",
+   "مباحث في علوم القرآن",
+   "الإتقان"
+  ],
+  "answer": 2,
+  "explanation": "ألف الشيخ مناع القطان كتاب مباحث في علوم القرآن وهو من أشهر الكتب الجامعية في بابه. أما الإتقان فللسيوطي.",
+  "changes": "Turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0393",
+  "verdict": "fixed",
+  "question": "قالت العرب سبق السيف العذل، فما العذل؟",
+  "options": [
+   "الحسرة",
+   "الشرط",
+   "اللوم",
+   "الوعد"
+  ],
+  "answer": 2,
+  "explanation": "العذل اللوم، والمثل يُضرب لمن فات أوان لومه بعد وقوع الأمر. وأصله أن رجلًا قتل قاتل أبيه فلاموه فقال سبق السيف العذل.",
+  "changes": "Removed repetition; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0394",
+  "verdict": "fixed",
+  "question": "من هو صاحب نعلي الرسول وسواكه ووسادته؟",
+  "options": [
+   "أبو هريرة",
+   "عبدالله بن مسعود",
+   "عبدالله بن عباس",
+   "أنس بن مالك"
+  ],
+  "answer": 1,
+  "explanation": "كان عبد الله بن مسعود يحمل نعلي النبي وسواكه ووسادته ويلقب بصاحب السواد. والخبر في صحيح البخاري.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0395",
+  "verdict": "ok",
+  "question": "من هو النبي الذي أتاه الله مُلكًا لم يُؤته لأحد من قبله، ولن يؤته لأحد من بعده؟",
+  "options": [
+   "نبيّ الله سليمان عليه السّلام",
+   "النبي إبراهيم عليه السّلام",
+   "نبيّ الله داود عليه السّلام",
+   "النبي محمد صلى الله عليه وسلم"
+  ],
+  "answer": 0,
+  "explanation": "دعا سليمان عليه السلام ربه أن يهب له ملكًا لا ينبغي لأحد من بعده فاستجاب له. فسخر له الريح والجن والطير.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0396",
+  "verdict": "fixed",
+  "question": "ماذا يعني لقب الجاشنكير في الدولة المملوكية؟",
+  "options": [
+   "متذوق طعام السلطان",
+   "الخباز",
+   "حامل السلاح",
+   "حامل الدواة"
+  ],
+  "answer": 0,
+  "explanation": "الجاشنكير هو الذي يتذوق طعام السلطان وشرابه قبله خشية السم. ومنه لقب السلطان المملوكي بيبرس الجاشنكير.",
+  "changes": "WRONG ANSWER fixed: it means the food taster, not the baker; options rebuilt.",
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baybars_II"
+  ]
+ },
+ {
+  "id": "ar-religion-0397",
+  "verdict": "remove",
+  "question": "من هي الصحابية التي لقبت ب 'مسلمة الطائف' ناصرت رسول الله محمد ﷺ في حين دعوته ومجيئه للطائف؟",
+  "options": [
+   "زينب بنت جحش",
+   "رقيقة الثقفية",
+   "أم سلمة",
+   "أم الفضل"
+  ],
+  "answer": 1,
+  "explanation": "لم نجد مصدرًا موثوقًا يثبت لقب مسلمة الطائف لصحابية بعينها. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: unverifiable. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0398",
+  "verdict": "fixed",
+  "question": "ما اسم عزيز مصر في عهد يوسف عليه السلام في كتب التفسير؟",
+  "options": [
+   "سليمان بن داود",
+   "محمد بن أبي بكر",
+   "منصور بن حسن",
+   "قطفير"
+  ],
+  "answer": 3,
+  "explanation": "ذكر المفسرون أن عزيز مصر الذي اشترى يوسف اسمه قطفير أو أطفير. وكان وزيرًا على خزائن مصر.",
+  "changes": "WRONG premise: the Aziz was in the time of Yusuf, not Musa.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0399",
+  "verdict": "fixed",
+  "question": "ما اسم من يُرسل سرًا ليأتي بالأخبار؟",
+  "options": [
+   "دسيس",
+   "التجسس",
+   "التنصت",
+   "رسول"
+  ],
+  "answer": 0,
+  "explanation": "الدسيس من يُدس سرًا ليأتي بالأخبار. ويقال دسّ فلان إليه رجلًا أي أرسله خفية.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0400",
+  "verdict": "remove",
+  "question": "ما أول حي عربي قام بإداء الصدقة طائعين؟",
+  "options": [
+   "بنو قينقاع",
+   "بني هاشم",
+   "بنو عذرة بن سعد",
+   "بنو النضير"
+  ],
+  "answer": 2,
+  "explanation": "لم نجد مصدرًا موثوقًا يحدد أول حي أدى الصدقة طائعًا. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: unverifiable.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0401",
+  "verdict": "ok",
+  "question": "رجل مشى من الأندلس إلى بغداد لسماع الحديث من الإمام أحمد بن حنبل؟",
+  "options": [
+   "بقي بن مخلد",
+   "الشافعي",
+   "أبو حنيفة",
+   "مالك بن أنس"
+  ],
+  "answer": 0,
+  "explanation": "رحل بقي بن مخلد القرطبي ماشيًا من الأندلس إلى بغداد ليسمع من الإمام أحمد. وهو صاحب مسند كبير في الحديث.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0402",
+  "verdict": "fixed",
+  "question": "كم كان عدد الصحابة الذين شاركوا في معركة اليرموك تقريبًا؟",
+  "options": [
+   "1,500 صحابي",
+   "1,000 صحابي",
+   "500 صحابي",
+   "100 صحابي"
+  ],
+  "answer": 1,
+  "explanation": "شارك في معركة اليرموك نحو ألف من الصحابة منهم نحو مئة من أهل بدر. وكان وجودهم سببًا في ثبات الجيش وحماسته.",
+  "changes": "Removed second question; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0403",
+  "verdict": "fixed",
+  "question": "من تلاميذ الإمام الشافعي، يُلقب بالشيباني وله مسند باسمه، واشتهر مذهبه بأي مذهب؟",
+  "options": [
+   "الشافعي",
+   "الحنبلي",
+   "الحنفي",
+   "المالكي"
+  ],
+  "answer": 1,
+  "explanation": "الإمام أحمد بن حنبل الشيباني تتلمذ على الشافعي وصاحب المسند المشهور. وينسب إليه المذهب الحنبلي.",
+  "changes": "Latin commas; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0404",
+  "verdict": "fixed",
+  "question": "كلمة الكازار إسبانية الأصل فماذا تعني؟",
+  "options": [
+   "القصر",
+   "الحديقة",
+   "الساحة",
+   "المتحف"
+  ],
+  "answer": 0,
+  "explanation": "الكازار كلمة إسبانية مأخوذة من العربية القصر. ومن أشهرها قصر إشبيلية الذي بُني على أنقاض قصر أندلسي.",
+  "changes": "Hamza; wording.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0405",
+  "verdict": "ok",
+  "question": "ماهي كنية خالد بن الوليد ؟",
+  "options": [
+   "أبو جعفر",
+   "أبو سليمان",
+   "أبو هريرة",
+   "أبو العتاهية"
+  ],
+  "answer": 1,
+  "explanation": "كان خالد بن الوليد يكنى أبا سليمان. ولقبه النبي بسيف الله المسلول.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0406",
+  "verdict": "fixed",
+  "question": "من القائل: إن الحكمة هي ضالة المؤمن، فخذوا الحكمة ولو من أهل النفاق؟",
+  "options": [
+   "نابليون بونابرت",
+   "جبران خليل جبران",
+   "علي بن أبي طالب",
+   "الحسن البصري"
+  ],
+  "answer": 2,
+  "explanation": "يُنسب هذا القول إلى علي بن أبي طالب في نهج البلاغة. وروي حديث الحكمة ضالة المؤمن مرفوعًا بإسناد ضعيف.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0407",
+  "verdict": "fixed",
+  "question": "من هو الذي استأجره الرسول صلى الله عليه وسلم وأبو بكر الصديق أثناء هجرتهما إلى المدينة ليدلهما على الطرق الخفية إليها؟",
+  "options": [
+   "عبد الله بن أريقط",
+   "عبد الرحمن بن عوف",
+   "خالد بن الوليد",
+   "سراقة بن مالك"
+  ],
+  "answer": 0,
+  "explanation": "استأجر النبي وأبو بكر عبد الله بن أريقط الليثي دليلًا في الهجرة وكان على دين قومه. فسلك بهما طريق الساحل.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0408",
+  "verdict": "fixed",
+  "question": "من الصحابي الملقب بالباحث عن الحقيقة؟",
+  "options": [
+   "عثمان بن عفان رضي الله عنه",
+   "علي بن أبي طالب رضي الله عنه",
+   "سلمان الفارسي رضي الله عنه",
+   "أبو ذر الغفاري"
+  ],
+  "answer": 2,
+  "explanation": "لُقب سلمان الفارسي بالباحث عن الحقيقة لأنه تنقل بين الأديان والبلدان بحثًا عن الحق. حتى لقي النبي في المدينة فأسلم.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0409",
+  "verdict": "fixed",
+  "question": "من أول من يكسى من الخلائق يوم القيامة؟",
+  "options": [
+   "موسى عليه السلام",
+   "نوح عليه السلام",
+   "إبراهيم عليه السلام",
+   "محمد صلى الله عليه وسلم"
+  ],
+  "answer": 2,
+  "explanation": "في الصحيحين أول الخلائق يُكسى يوم القيامة إبراهيم عليه السلام. ويحشر الناس حفاة عراة غرلًا.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://sunnah.com/bukhari:3349"
+  ]
+ },
+ {
+  "id": "ar-religion-0410",
+  "verdict": "fixed",
+  "question": "على من يُطلق المصدود؟",
+  "options": [
+   "الطبيب",
+   "الذي يُمنع من الحج",
+   "المسافر",
+   "المريض"
+  ],
+  "answer": 1,
+  "explanation": "المصدود من منعه عدو أو مانع عن إتمام الحج أو العمرة. وحكمه أن يذبح هديًا ويتحلل.",
+  "changes": "Removed dot; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0411",
+  "verdict": "fixed",
+  "question": "ما هي السورة التي ذكر فيها تقسيم الغنائم؟",
+  "options": [
+   "سورة الأنفال",
+   "سورة الكهف",
+   "سورة الفجر",
+   "سورة النساء"
+  ],
+  "answer": 0,
+  "explanation": "ذُكر تقسيم الغنائم في سورة الأنفال في قوله تعالى واعلموا أنما غنمتم من شيء فأن لله خمسه. ونزلت بعد غزوة بدر.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://quran.com/8/41"
+  ]
+ },
+ {
+  "id": "ar-religion-0412",
+  "verdict": "remove",
+  "question": "ما هي السورة التي ورد لفظ الجلالة فيها 73 مرة؟",
+  "options": [
+   "سورة الأنفال",
+   "سورة المجادلة",
+   "سورة البقرة",
+   "سورة آل عمران"
+  ],
+  "answer": 0,
+  "explanation": "لم نتحقق من عدد مرات ورود لفظ الجلالة في السور بدقة. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: unverifiable count. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0413",
+  "verdict": "fixed",
+  "question": "في أي سورة ورد قوله تعالى: «وإن يسلبهم الذباب شيئًا لا يستنقذوه منه»؟",
+  "options": [
+   "النحل",
+   "الحج",
+   "البقرة",
+   "العنكبوت"
+  ],
+  "answer": 1,
+  "explanation": "وردت هذه الآية في سورة الحج في المثل المضروب لعجز الأصنام. وقد تحدى الله بها أن يخلقوا ذبابًا.",
+  "changes": "Punctuation; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://quran.com/22/73"
+  ]
+ },
+ {
+  "id": "ar-religion-0414",
+  "verdict": "fixed",
+  "question": "ما معنى قولهم: ما ترك له مضرب عسلة؟",
+  "options": [
+   "لا يعرف مكانه",
+   "شتمه حتى هدم نسبه",
+   "لا يعرف أصله ولا فصله",
+   "أكل ماله كله"
+  ],
+  "answer": 1,
+  "explanation": "يُقال ما ترك له مضرب عسلة إذا شتمه شتمًا قبيحًا لم يدع له فيه نسبًا ولا شرفًا. والعسلة القطعة من العسل.",
+  "changes": "Removed doubled tanween and dots; added 4th option.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0415",
+  "verdict": "fixed",
+  "question": "على أي جبل صعد النبي حين جهر بالدعوة فنادى بطون قريش؟",
+  "options": [
+   "جبل المروة",
+   "جبل أحد",
+   "جبل الصفا",
+   "جبل النور"
+  ],
+  "answer": 2,
+  "explanation": "لما نزل قوله تعالى وأنذر عشيرتك الأقربين صعد النبي على الصفا فنادى بطون قريش. والقصة في صحيح البخاري.",
+  "changes": "Shortened; removed kashida; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://sunnah.com/bukhari:4770"
+  ]
+ },
+ {
+  "id": "ar-religion-0416",
+  "verdict": "fixed",
+  "question": "ما المقصود بالرادفة في قوله تعالى: «تتبعها الرادفة»؟",
+  "options": [
+   "النفخة الثانية",
+   "القيامة",
+   "النفخة الأولى",
+   "الصيحة الأولى"
+  ],
+  "answer": 0,
+  "explanation": "الرادفة النفخة الثانية في الصور التي يُبعث بها الخلائق. وتسبقها الراجفة وهي النفخة الأولى.",
+  "changes": "Removed dots; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://quran.com/79/7"
+  ]
+ },
+ {
+  "id": "ar-religion-0417",
+  "verdict": "fixed",
+  "question": "ما ثاني مسجد أقيمت فيه صلاة الجمعة بعد مسجد النبي، وقد بناه بنو عبد القيس في الأحساء؟",
+  "options": [
+   "مسجد جواثا",
+   "مسجد القباء",
+   "مسجد الطائف",
+   "مسجد قباء"
+  ],
+  "answer": 0,
+  "explanation": "في صحيح البخاري أن أول جمعة جُمعت بعد جمعة في مسجد النبي كانت في جواثا بالبحرين. وجواثا قرية لعبد القيس في الأحساء.",
+  "changes": "Shortened; removed backslashes and Latin comma; option spelling.",
+  "confidence": "high",
+  "sources": [
+   "https://sunnah.com/bukhari:892"
+  ]
+ },
+ {
+  "id": "ar-religion-0418",
+  "verdict": "ok",
+  "question": "من أول من أسلم من أهل عمان؟",
+  "options": [
+   "سعد بن أبي وقاص",
+   "جعفر بن أبي طالب",
+   "معاوية بن أبي سفيان",
+   "مازن بن غضوبة"
+  ],
+  "answer": 3,
+  "explanation": "يُعد مازن بن غضوبة أول من أسلم من أهل عمان. وقد وفد على النبي فأسلم ودعا لأهل عمان.",
+  "changes": "",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0419",
+  "verdict": "fixed",
+  "question": "ما اسم العبد الذي أهداه المقوقس للرسول ؟",
+  "options": [
+   "مأبور",
+   "ميسرة",
+   "زيد بن حارثة",
+   "بلال"
+  ],
+  "answer": 0,
+  "explanation": "أهدى المقوقس للنبي مارية وأختها سيرين ومعهما خصي يقال له مأبور. وكان خادمًا لمارية.",
+  "changes": "Spelling.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0420",
+  "verdict": "fixed",
+  "question": "يُغفر للشهيد كل ذنب إلا شيئًا واحدًا، فما هو؟",
+  "options": [
+   "الجريمة",
+   "الذنب",
+   "الدين",
+   "الكذب"
+  ],
+  "answer": 2,
+  "explanation": "في صحيح مسلم يُغفر للشهيد كل ذنب إلا الدين. وفيه التحذير من التهاون في حقوق الناس.",
+  "changes": "Grammar; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://sunnah.com/muslim:1886"
+  ]
+ },
+ {
+  "id": "ar-religion-0421",
+  "verdict": "fixed",
+  "question": "ما الماء الذي لم يخرج من الأرض ولم ينزل من السماء؟",
+  "options": [
+   "الدموع",
+   "المطر",
+   "ماء البحر",
+   "ماء البئر"
+  ],
+  "answer": 0,
+  "explanation": "هذا لغز جوابه الدموع لأنها تخرج من العين. فهي ليست من ماء الأرض ولا من ماء السماء.",
+  "changes": "Options rebuilt.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0422",
+  "verdict": "fixed",
+  "question": "كم مرة ذُكر اسم محمد في القرآن الكريم؟",
+  "options": [
+   "7",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "ذُكر اسم محمد في القرآن أربع مرات في آل عمران والأحزاب ومحمد والفتح. وذُكر باسم أحمد مرة في سورة الصف.",
+  "changes": "Grammar; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0423",
+  "verdict": "fixed",
+  "question": "ما الفرق بين العشيرة والمعشر؟",
+  "options": [
+   "العشيرة القبيلة، والمعشر الجماعة",
+   "العشيرة الأسرة، والمعشر الجماعة",
+   "العشيرة القبيلة، والمعشر الحكم",
+   "العشيرة الجيران، والمعشر الأصدقاء"
+  ],
+  "answer": 0,
+  "explanation": "العشيرة القبيلة أو بنو أب الرجل الأدنون. أما المعشر فالجماعة أمرهم واحد كقوله تعالى يا معشر الجن والإنس.",
+  "changes": "Cleaned punctuation; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0424",
+  "verdict": "fixed",
+  "question": "من صاحب لامية العجم؟",
+  "options": [
+   "ابن الرومي",
+   "الفردوسي",
+   "علي الطنطاوي",
+   "مؤيد الدين الطغرائي"
+  ],
+  "answer": 3,
+  "explanation": "نظم مؤيد الدين الطغرائي قصيدة لامية العجم في القرن السادس الهجري. وسميت بذلك معارضة للامية العرب للشنفرى.",
+  "changes": "Replaced garbled option.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Tughrai"
+  ]
+ },
+ {
+  "id": "ar-religion-0425",
+  "verdict": "fixed",
+  "question": "ما السورة التي افتتحت بالتسبيح وختمت بها؟",
+  "options": [
+   "الحج",
+   "الحشر",
+   "الإسراء",
+   "الحديد"
+  ],
+  "answer": 1,
+  "explanation": "تبدأ سورة الحشر بقوله سبح لله ما في السماوات وما في الأرض وتختم بقوله يسبح له ما في السماوات والأرض. فهي مفتتحة بالتسبيح ومختتمة به.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0426",
+  "verdict": "fixed",
+  "question": "ما اسم الإمام الشافعي؟",
+  "options": [
+   "محمد بن إدريس",
+   "ثابت بن الضحاك",
+   "أحمد بن إدريس",
+   "محمد بن الحسن"
+  ],
+  "answer": 0,
+  "explanation": "اسم الإمام الشافعي محمد بن إدريس بن العباس بن عثمان بن شافع القرشي. ووُلد في غزة سنة 150 للهجرة.",
+  "changes": "Spacing; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0427",
+  "verdict": "ok",
+  "question": "ماهي السورة التي أبكت النجاشي ؟",
+  "options": [
+   "مريم",
+   "الرحمن",
+   "الفاتحة",
+   "المائدة"
+  ],
+  "answer": 0,
+  "explanation": "قرأ جعفر بن أبي طالب على النجاشي صدرًا من سورة مريم فبكى حتى اخضلت لحيته. ثم أمن المهاجرين في الحبشة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0428",
+  "verdict": "fixed",
+  "question": "أين وُلد إبراهيم عليه السلام على المشهور؟",
+  "options": [
+   "في اليمن",
+   "في مصر",
+   "في بابل، العراق",
+   "في الشام"
+  ],
+  "answer": 2,
+  "explanation": "المشهور أن إبراهيم عليه السلام وُلد في أرض بابل بالعراق، وقيل في أور. ثم هاجر إلى الشام.",
+  "changes": "Added qualifier; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0429",
+  "verdict": "fixed",
+  "question": "ما اسم قرية قوم لوط؟",
+  "options": [
+   "عاد",
+   "طور",
+   "سدوم",
+   "الحجر"
+  ],
+  "answer": 2,
+  "explanation": "سدوم أشهر قرى قوم لوط التي قلبها الله عليهم. وتقع قرب البحر الميت.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0430",
+  "verdict": "fixed",
+  "question": "من كان زوج أم كلثوم بنت النبي قبل عثمان؟",
+  "options": [
+   "عتيبة بن أبي لهب",
+   "زيد بن حارثة",
+   "أبو بكر الصديق",
+   "علي بن أبي طالب"
+  ],
+  "answer": 0,
+  "explanation": "عُقد لأم كلثوم على عتيبة بن أبي لهب ولم يدخل بها فطلقها بأمر أبيه بعد البعثة. أما رقية فكانت لأخيه عتبة.",
+  "changes": "Name corrected: Utayba (Umm Kulthum) vs Utba (Ruqayya).",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0431",
+  "verdict": "remove",
+  "question": "ما هو الفرق بين كلمتي الراية واللواء في الحرب؟",
+  "options": [
+   "الراية للقائد واللواء للأمير",
+   "الراية للأمير واللواء للقائد",
+   "الراية للقائد واللواء للجند",
+   "لا فرق بينهما"
+  ],
+  "answer": 0,
+  "explanation": "اختلف أهل اللغة والسير في الفرق بين الراية واللواء. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: disputed. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0432",
+  "verdict": "ok",
+  "question": "ماهي السنابك؟",
+  "options": [
+   "عظام الجسم البشري",
+   "عروق الأشجار",
+   "أطراف الأصابع",
+   "حوافر الخيل"
+  ],
+  "answer": 3,
+  "explanation": "السنابك أطراف حوافر الخيل، ومفردها سنبك. ويقال أثارت سنابك الخيل الغبار في ساحة المعركة.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0433",
+  "verdict": "fixed",
+  "question": "ماذا يسمى المطر الضعيف الخفيف ؟",
+  "options": [
+   "الهطل",
+   "الرذاذ",
+   "الندى",
+   "النقا"
+  ],
+  "answer": 1,
+  "explanation": "الرذاذ المطر الضعيف الخفيف الصغير القطر. أما الهطل فهو المطر المتتابع الغزير.",
+  "changes": "WRONG ANSWER fixed: الهطل -> الرذاذ.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0434",
+  "verdict": "fixed",
+  "question": "اختلف الفقهاء في حكم سؤر الهرة. فما معنى كلمة سؤر؟",
+  "options": [
+   "المرض",
+   "الفضلة",
+   "البيت",
+   "الجرعة"
+  ],
+  "answer": 1,
+  "explanation": "السؤر الفضلة والبقية مما يُشرب أو يُؤكل. وسؤر الهرة طاهر عند الجمهور لحديث إنها ليست بنجس.",
+  "changes": "Punctuation; spelling.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0435",
+  "verdict": "remove",
+  "question": "من هو طاليس العرب؟",
+  "options": [
+   "أبو إسحاق الثقفي",
+   "الحسن البصري",
+   "أبو بكر الرازي",
+   "الحسن البنا"
+  ],
+  "answer": 2,
+  "explanation": "لم نجد مصدرًا موثوقًا يثبت لقب طاليس العرب لأحد الخيارات. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: unverifiable.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0436",
+  "verdict": "fixed",
+  "question": "من أول من أسلم من النساء؟",
+  "options": [
+   "فاطمة بنت الخطاب",
+   "أم المؤمنين خديجة رضي الله عنها",
+   "أم المؤمنين عائشة بنت أبي بكر",
+   "أم أيمن"
+  ],
+  "answer": 1,
+  "explanation": "خديجة بنت خويلد أول من آمن بالنبي من الناس جميعًا. وقد واسته بمالها وثبتته عند نزول الوحي.",
+  "changes": "Spacing; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0437",
+  "verdict": "fixed",
+  "question": "في أي سنة هجرية وقعت غزوة مؤتة؟",
+  "options": [
+   "السنة الثامنة",
+   "السنة العاشرة",
+   "السنة السادسة",
+   "السنة الرابعة"
+  ],
+  "answer": 0,
+  "explanation": "وقعت غزوة مؤتة في جمادى الأولى من السنة الثامنة للهجرة. واستشهد فيها زيد بن حارثة وجعفر بن أبي طالب وعبد الله بن رواحة.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0438",
+  "verdict": "fixed",
+  "question": "من الشاعر الأموي الذي كان أخًا للحسين بن علي من الرضاعة؟",
+  "options": [
+   "عمر بن أبي ربيعة",
+   "قيس بن ذريح",
+   "أبو تمام",
+   "جميل بثينة"
+  ],
+  "answer": 1,
+  "explanation": "ذكر أبو الفرج الأصفهاني أن قيس بن ذريح صاحب لبنى كان رضيع الحسين بن علي. أرضعته أم قيس.",
+  "changes": "Spelling; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0439",
+  "verdict": "fixed",
+  "question": "متى حُوّلت القبلة إلى الكعبة؟",
+  "options": [
+   "سنة 4 للهجرة",
+   "سنة 2 للهجرة قبل غزوة بدر",
+   "سنة 3 للهجرة",
+   "سنة 1 للهجرة"
+  ],
+  "answer": 1,
+  "explanation": "حُوّلت القبلة من بيت المقدس إلى الكعبة في السنة الثانية للهجرة قبل غزوة بدر بنحو شهرين. وكان ذلك بعد ستة عشر أو سبعة عشر شهرًا من الهجرة.",
+  "changes": "Replaced هـ abbreviation; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://sunnah.com/bukhari:399"
+  ]
+ },
+ {
+  "id": "ar-religion-0440",
+  "verdict": "fixed",
+  "question": "ما الكلمة التي تعني حسن الخلق ولين الجانب؟",
+  "options": [
+   "تقشف",
+   "دماثة",
+   "ورع",
+   "غلظة"
+  ],
+  "answer": 1,
+  "explanation": "الدماثة سهولة الخلق ولينه، يقال رجل دمث الأخلاق. وأصلها من الأرض الدمثة أي اللينة.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0441",
+  "verdict": "fixed",
+  "question": "من الشاعر السوري الملقب ببدوي الجبل؟",
+  "options": [
+   "عبد الحميد اللآحقي",
+   "محمد سليمان الأحمد",
+   "رشيد سليم الخوري",
+   "عمر أبو ريشة"
+  ],
+  "answer": 1,
+  "explanation": "بدوي الجبل لقب الشاعر السوري محمد سليمان الأحمد المولود في قرية ديفة باللاذقية. وهو من أعلام الشعر العربي الحديث.",
+  "changes": "Shortened; Latin comma; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0442",
+  "verdict": "fixed",
+  "question": "من هو اللغوي العربي صاحب مجلتي البيان والضياء؟",
+  "options": [
+   "محمد علي الصابوني",
+   "جورج حداد",
+   "إبراهيم ناصيف اليازجي",
+   "جرجي زيدان"
+  ],
+  "answer": 2,
+  "explanation": "أصدر إبراهيم اليازجي مجلتي البيان ثم الضياء في القاهرة. وكان لغويًا بارعًا وشاعرًا.",
+  "changes": "Removed dots; added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ibrahim_al-Yaziji"
+  ]
+ },
+ {
+  "id": "ar-religion-0443",
+  "verdict": "ok",
+  "question": "ما اسم الكتاب الذي هذّب فيه مؤلفه كتاب «سير أعلام النبلاء» للذهبي؟",
+  "options": [
+   "وفيات الأعيان",
+   "تذكرة الحفاظ",
+   "نزهة الفضلاء",
+   "طبقات الحفاظ"
+  ],
+  "answer": 2,
+  "explanation": "نزهة الفضلاء تهذيب لكتاب سير أعلام النبلاء للذهبي. وقد هذبه محمد بن موسى الشريف.",
+  "changes": "",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0444",
+  "verdict": "fixed",
+  "question": "من الصحابي الذي أجهز على أبي جهل يوم بدر؟",
+  "options": [
+   "عبد الله بن مسعود",
+   "الزبير بن العوام",
+   "طلحة بن عبيد الله",
+   "بلال بن رباح"
+  ],
+  "answer": 0,
+  "explanation": "ضرب معاذ بن عمرو بن الجموح ومعاذ بن عفراء أبا جهل يوم بدر ثم أجهز عليه عبد الله بن مسعود. والقصة في الصحيحين.",
+  "changes": "Clarified (two youths struck him first); added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://sunnah.com/bukhari:3141"
+  ]
+ },
+ {
+  "id": "ar-religion-0445",
+  "verdict": "ok",
+  "question": "من هو الشاعر الذي تعلم منه امرؤ القيس الشعر ؟",
+  "options": [
+   "عنترة بن شداد",
+   "الأخطل الصغير",
+   "زهير بن أبي سلمى",
+   "خاله المهلهل بن ربيعة"
+  ],
+  "answer": 3,
+  "explanation": "تذكر كتب الأدب أن امرأ القيس أخذ الشعر عن خاله المهلهل بن ربيعة. ويُعد امرؤ القيس رأس شعراء الجاهلية.",
+  "changes": "",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0446",
+  "verdict": "fixed",
+  "question": "طبقات الجنة درجات، وطبقات النار...",
+  "options": [
+   "درجات",
+   "دركات",
+   "مدركات",
+   "طوابق"
+  ],
+  "answer": 1,
+  "explanation": "طبقات الجنة درجات تعلو بعضها وطبقات النار دركات تنزل بعضها تحت بعض. ومنه قوله تعالى إن المنافقين في الدرك الأسفل من النار.",
+  "changes": "Punctuation; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0447",
+  "verdict": "ok",
+  "question": "ما هو تاريخ اليوم العالمي للغة العربيّة؟",
+  "options": [
+   "الثاني من فبراير",
+   "العاشر من ديسمبر",
+   "الثامن عشر من ديسمبر",
+   "العشرين من مارس"
+  ],
+  "answer": 2,
+  "explanation": "تحتفل الأمم المتحدة باليوم العالمي للغة العربية في 18 ديسمبر من كل عام. وهو يوم اعتماد العربية لغة رسمية فيها عام 1973.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0448",
+  "verdict": "fixed",
+  "question": "ما السورة التي ورد الحث على تعليمها للنساء؟",
+  "options": [
+   "سورة الفاتحة",
+   "سورة النور",
+   "سورة النساء",
+   "سورة مريم"
+  ],
+  "answer": 1,
+  "explanation": "روي حديث علموا نساءكم سورة النور وفي إسناده ضعف، وكتب عمر بذلك إلى أهل الكوفة. وفيها أحكام الحجاب والاستئذان.",
+  "changes": "Wording; hadith weak; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0449",
+  "verdict": "fixed",
+  "question": "ما النبات العطري الذي غُطيت به قدما مصعب بن عمير حين استشهد؟",
+  "options": [
+   "المر",
+   "العنبر",
+   "الأذخر",
+   "الكافور"
+  ],
+  "answer": 2,
+  "explanation": "استشهد مصعب بن عمير يوم أحد ولم يجدوا ما يكفنونه به إلا بردة قصيرة. فأمر النبي أن يغطوا رأسه ويجعلوا على رجليه الإذخر.",
+  "changes": "Removed ص abbreviation and unverified details.",
+  "confidence": "high",
+  "sources": [
+   "https://sunnah.com/bukhari:1276"
+  ]
+ },
+ {
+  "id": "ar-religion-0450",
+  "verdict": "ok",
+  "question": "كتب نجيب الكيلاني روايات عديدة ولكنه ألف مسرحية واحدة فقط ماهي ؟",
+  "options": [
+   "العرائس",
+   "الملك لير",
+   "روميو وجولييت",
+   "على أسوار دمشق"
+  ],
+  "answer": 3,
+  "explanation": "ألف نجيب الكيلاني روايات كثيرة ومسرحية واحدة هي على أسوار دمشق. وهو من رواد الأدب الإسلامي.",
+  "changes": "",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0451",
+  "verdict": "remove",
+  "question": "من هو الشاعر صاحب لقب الأعور؟",
+  "options": [
+   "نفاثة بن مر",
+   "الأعشى التغلبي",
+   "المطلب بن عبد الله",
+   "كعب بن زهير"
+  ],
+  "answer": 0,
+  "explanation": "لم نجد مصدرًا موثوقًا يحدد الشاعر الملقب بالأعور بين الخيارات. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: unverifiable.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0452",
+  "verdict": "fixed",
+  "question": "ما هي السورة التي تسببت في إسلام عمر بن الخطاب؟",
+  "options": [
+   "سورة الحاقة",
+   "سورة العنكبوت",
+   "سورة طه",
+   "سورة يس"
+  ],
+  "answer": 2,
+  "explanation": "أسلم عمر بن الخطاب بعد أن قرأ صحيفة فيها صدر سورة طه في بيت أخته فاطمة. وكان ذلك في السنة السادسة من البعثة.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0453",
+  "verdict": "fixed",
+  "question": "من هو أول من أطلق عليه أمير المؤمنين؟",
+  "options": [
+   "أبو بكر الصديق",
+   "عثمان بن عفان",
+   "عمر بن الخطاب",
+   "علي بن أبي طالب"
+  ],
+  "answer": 2,
+  "explanation": "عمر بن الخطاب أول من لُقب بأمير المؤمنين. وقد كان أبو بكر يُلقب بخليفة رسول الله.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0454",
+  "verdict": "ok",
+  "question": "من هو عدو اليهود من الملائكة ؟",
+  "options": [
+   "جبريل",
+   "رافائيل",
+   "ميكائيل",
+   "عزرائيل"
+  ],
+  "answer": 0,
+  "explanation": "زعم اليهود أن جبريل عدوهم لأنه ينزل بالعذاب. فنزل قوله تعالى قل من كان عدوًا لجبريل.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0455",
+  "verdict": "remove",
+  "question": "من القائل: الخير بالخير والبادي أكرم والشر بالشر والبادي أظلم؟",
+  "options": [
+   "الإمام علي بن أبي طالب",
+   "الإمام الشافعي",
+   "عمرو بن معد يكرب",
+   "المتنبي"
+  ],
+  "answer": 0,
+  "explanation": "لم نتحقق من نسبة هذا البيت إلى قائل بعينه. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: attribution unverifiable. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0456",
+  "verdict": "fixed",
+  "question": "ما مرادف كلمة بسالة؟",
+  "options": [
+   "جبن",
+   "شجاعة",
+   "تسلية",
+   "ضعف"
+  ],
+  "answer": 1,
+  "explanation": "البسالة الشجاعة والإقدام في مواجهة الخطر، والباسل الشجاع. وضدها الجبن والخوف والضعف.",
+  "changes": "Turned into question.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0457",
+  "verdict": "fixed",
+  "question": "ما الفرق بين السندس والإستبرق؟",
+  "options": [
+   "السندس ما رق من الحرير، والإستبرق ما غلظ منه",
+   "السندس ما غلظ من الحرير، والإستبرق ما رق منه",
+   "السندس الحرير، والإستبرق القطن",
+   "السندس الصوف، والإستبرق الكتان"
+  ],
+  "answer": 0,
+  "explanation": "السندس رقيق الحرير والإستبرق غليظه، وهما من لباس أهل الجنة. وقد ورد ذكرهما في سورة الكهف والإنسان.",
+  "changes": "Shortened; Latin comma; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0458",
+  "verdict": "fixed",
+  "question": "من المرأة التي أخبرت حمزة بن عبد المطلب أن أبا جهل سب النبي فذهب إليه وشج رأسه؟",
+  "options": [
+   "حميدة بنت حمزة",
+   "رملة بنت أبي سفيان",
+   "سلمى زوجة أبي رافع",
+   "سمية بنت خياط"
+  ],
+  "answer": 2,
+  "explanation": "تذكر بعض روايات السيرة أن مولاة لعبد الله بن جدعان أخبرت حمزة بما فعل أبو جهل، وسماها بعضهم سلمى. فأسلم حمزة يومئذ.",
+  "changes": "Grammar (أبا جهل); spacing.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0459",
+  "verdict": "fixed",
+  "question": "من أول من أفشى السلام؟",
+  "options": [
+   "آدم عليه الصلاة والسلام",
+   "إبراهيم عليه السلام",
+   "نوح عليه السلام",
+   "شيث عليه السلام"
+  ],
+  "answer": 0,
+  "explanation": "في صحيح البخاري أن الله أمر آدم أن يسلم على نفر من الملائكة فقال السلام عليكم. فكانت تحيته وتحية ذريته.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": [
+   "https://sunnah.com/bukhari:6227"
+  ]
+ },
+ {
+  "id": "ar-religion-0460",
+  "verdict": "fixed",
+  "question": "من الملك الصالح الذي مكّن الله له في الأرض وورد ذكره في القرآن؟",
+  "options": [
+   "الخضر",
+   "ذو القرنين",
+   "ذو الحكمة",
+   "النمرود"
+  ],
+  "answer": 1,
+  "explanation": "ذو القرنين ملك صالح مكّن الله له في الأرض فبلغ مغرب الشمس ومطلعها. وقصته في سورة الكهف.",
+  "changes": "Wording; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0461",
+  "verdict": "fixed",
+  "question": "إذا كان فيه فص فهو؟",
+  "options": [
+   "خاتم",
+   "كميٌ",
+   "حَلْقَة",
+   "سوار"
+  ],
+  "answer": 0,
+  "explanation": "لا يُسمى الخاتم خاتمًا عند بعض اللغويين إلا إذا كان فيه فص، وإلا فهو فتخة. والفص ما يُركب في الخاتم من حجر.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0462",
+  "verdict": "fixed",
+  "question": "من القائل: نقل فؤادك حيث شئت من الهوى، ما الحب إلا للحبيب الأول؟",
+  "options": [
+   "أبو القاسم الشابي",
+   "أبو تمام",
+   "أحمد شوقي",
+   "المتنبي"
+  ],
+  "answer": 1,
+  "explanation": "هذا البيت لأبي تمام حبيب بن أوس الطائي. ويليه قوله كم منزل في الأرض يألفه الفتى وحنينه أبدًا لأول منزل.",
+  "changes": "Punctuation; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0463",
+  "verdict": "fixed",
+  "question": "ما اسم أول الجيش؟",
+  "options": [
+   "الطليعة",
+   "المؤخرة",
+   "التحتية",
+   "الساقة"
+  ],
+  "answer": 0,
+  "explanation": "طليعة الجيش أوله ومن يتقدمه لاستطلاع العدو. أما ساقة الجيش فمؤخرته التي تحمي ظهره.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0464",
+  "verdict": "fixed",
+  "question": "من الصحابي الذي بايع النبي على ألا يسأل الناس شيئًا؟",
+  "options": [
+   "ثوبان مولى رسول الله",
+   "عثمان بن عفان",
+   "أبو بكر الصديق",
+   "أنس بن مالك"
+  ],
+  "answer": 0,
+  "explanation": "بايع ثوبان مولى النبي على ألا يسأل الناس شيئًا، فكان يسقط سوطه فلا يسأل أحدًا أن يناوله. والحديث رواه أبو داود.",
+  "changes": "Name corrected; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0465",
+  "verdict": "remove",
+  "question": "من هو أشعر الشعراء؟",
+  "options": [
+   "أبو فراس الحمداني",
+   "امرؤ القيس",
+   "المتنبي",
+   "عنترة بن شداد"
+  ],
+  "answer": 1,
+  "explanation": "اختلف النقاد في أشعر الشعراء ولكل منهم رأي. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: opinion-based. 4th option is a placeholder.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0466",
+  "verdict": "remove",
+  "question": "ما اسم الضرب على الذقن؟",
+  "options": [
+   "القرص",
+   "النطح",
+   "وهز",
+   "الكر"
+  ],
+  "answer": 2,
+  "explanation": "لم نتحقق من أن الوهز هو الضرب على الذقن في المعاجم. ولذلك لا يمكن الجزم بالإجابة.",
+  "changes": "Remove: unverifiable.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0467",
+  "verdict": "fixed",
+  "question": "من كان أول شهيد من الأنصار في غزوة بدر؟",
+  "options": [
+   "عمير بن الحمام",
+   "عمير بن سعد",
+   "عمير بن وهب",
+   "سعد بن معاذ"
+  ],
+  "answer": 0,
+  "explanation": "ألقى عمير بن الحمام تمرات كن في يده يوم بدر وقال إنها لحياة طويلة ثم قاتل حتى استشهد. والقصة في صحيح مسلم.",
+  "changes": "Added 4th option.",
+  "confidence": "high",
+  "sources": [
+   "https://sunnah.com/muslim:1901"
+  ]
+ },
+ {
+  "id": "ar-religion-0468",
+  "verdict": "fixed",
+  "question": "ما أقدم النصوص المقدسة في الديانة الهندوسية؟",
+  "options": [
+   "الفيدا",
+   "التلمود",
+   "الأفستا",
+   "التريبيتاكا"
+  ],
+  "answer": 0,
+  "explanation": "الفيدا أقدم النصوص المقدسة في الهندوسية وكُتبت بالسنسكريتية. أما التلمود فلليهود والأفستا للزرادشتيين والتريبيتاكا للبوذيين.",
+  "changes": "Options rebuilt (Mahabharata is an epic, other options invented).",
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vedas"
+  ]
+ },
+ {
+  "id": "ar-religion-0469",
+  "verdict": "fixed",
+  "question": "من الصحابي الذي قال عنه النبي: «ربح البيع أبا يحيى»؟",
+  "options": [
+   "صهيب بن سنان",
+   "سلمان الفارسي",
+   "أبو هريرة",
+   "بلال بن رباح"
+  ],
+  "answer": 0,
+  "explanation": "ترك صهيب الرومي ماله لقريش ليتركوه يهاجر فقال النبي ربح البيع أبا يحيى. ونزل فيه قوله تعالى ومن الناس من يشري نفسه.",
+  "changes": "Grammar; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0470",
+  "verdict": "ok",
+  "question": "ما هي السورة الأقصر في القرآن الكريم؟",
+  "options": [
+   "سورة الناس",
+   "سورة الكوثر",
+   "سورة الفيل",
+   "سورة الإخلاص"
+  ],
+  "answer": 1,
+  "explanation": "سورة الكوثر أقصر سورة في القرآن الكريم وآياتها ثلاث. والكوثر نهر في الجنة أعطاه الله للنبي.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0471",
+  "verdict": "fixed",
+  "question": "ما البقلة التي تُسمى حب الرشاد؟",
+  "options": [
+   "الجمان",
+   "الخمان",
+   "الرشاد",
+   "الحراز"
+  ],
+  "answer": 2,
+  "explanation": "الرشاد بقلة تُسمى الحرف وحب الرشاد، وسماها العرب الرشاد تفاؤلًا. وتُعرف اليوم بالحرف أو الكرس.",
+  "changes": "Wording.",
+  "confidence": "low",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0472",
+  "verdict": "ok",
+  "question": "من هو الشاعر المصري الذي ترجم رواية البؤساء لفيكتور هوجو ؟",
+  "options": [
+   "حافظ إبراهيم",
+   "أحمد شوقي",
+   "نجيب محفوظ",
+   "مصطفى إبراهيم"
+  ],
+  "answer": 0,
+  "explanation": "ترجم الشاعر حافظ إبراهيم رواية البؤساء لفيكتور هوغو إلى العربية. ولُقب حافظ بشاعر النيل.",
+  "changes": "",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0473",
+  "verdict": "fixed",
+  "question": "في أي سنة من البعثة هاجر النبي من مكة إلى المدينة؟",
+  "options": [
+   "السنة الحادية عشرة",
+   "السنة الثانية عشرة",
+   "السنة الثالثة عشرة",
+   "السنة الخامسة عشرة"
+  ],
+  "answer": 2,
+  "explanation": "هاجر النبي في السنة الثالثة عشرة من البعثة الموافقة لعام 622 للميلاد. وبها بدأ التقويم الهجري.",
+  "changes": "Simplified options; Latin commas.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0474",
+  "verdict": "fixed",
+  "question": "ما الاسم القديم لبائع الأقمشة؟",
+  "options": [
+   "الحريري",
+   "بزاز",
+   "الخياط",
+   "الصباغ"
+  ],
+  "answer": 1,
+  "explanation": "البزاز بائع البز وهو الثياب والأقمشة. ومنه لقب كثير من العلماء بالبزاز.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0475",
+  "verdict": "fixed",
+  "question": "ما معنى حاتم؟",
+  "options": [
+   "الذئب السريع",
+   "الغراب الأسود",
+   "الفيل الضخم",
+   "الأسد الجسور"
+  ],
+  "answer": 1,
+  "explanation": "من معاني حاتم في اللغة الغراب الأسود، وقيل القاضي. ومن أشهر من تسمى به حاتم الطائي.",
+  "changes": "Added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0476",
+  "verdict": "fixed",
+  "question": "من صاحب كتاب وفيات الأعيان؟",
+  "options": [
+   "المقريزي",
+   "ابن خلدون",
+   "ابن ماجة",
+   "ابن خلكان"
+  ],
+  "answer": 3,
+  "explanation": "ألف ابن خلكان كتاب وفيات الأعيان وأنباء أبناء الزمان في التراجم. وكان قاضيًا في دمشق في القرن السابع الهجري.",
+  "changes": "Garbled question fixed.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0477",
+  "verdict": "fixed",
+  "question": "ما آخر ما تكلم به النبي قبل وفاته كما روت عائشة؟",
+  "options": [
+   "الصلاة الصلاة وما ملكت أيمانكم",
+   "اللهم إني أعوذ بك من عذاب القبر",
+   "اللهم اغفر لي وارحمني وألحقني بالرفيق الأعلى",
+   "لا إله إلا الله"
+  ],
+  "answer": 2,
+  "explanation": "روت عائشة في الصحيحين أن آخر كلمة تكلم بها النبي اللهم الرفيق الأعلى. أما الوصية بالصلاة وما ملكت الأيمان فكانت من آخر وصاياه.",
+  "changes": "WRONG ANSWER fixed: per Aisha the last words were about the Highest Companion.",
+  "confidence": "medium",
+  "sources": [
+   "https://sunnah.com/bukhari:4463"
+  ]
+ },
+ {
+  "id": "ar-religion-0478",
+  "verdict": "fixed",
+  "question": "أين يقع جبل أبي قبيس؟",
+  "options": [
+   "الهملايا",
+   "الأنديز",
+   "جبل طارق",
+   "مكة المكرمة"
+  ],
+  "answer": 3,
+  "explanation": "جبل أبي قبيس يطل على المسجد الحرام في مكة المكرمة. وهو أحد الأخشبين.",
+  "changes": "Name spelling (قبيس).",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0479",
+  "verdict": "ok",
+  "question": "من هو الصحابي الذي صارعه الرسول؟",
+  "options": [
+   "خالد بن الوليد",
+   "ركانة بن عبد يزيد بن هاشم",
+   "عمرو بن العاص",
+   "عثمان بن عفان"
+  ],
+  "answer": 1,
+  "explanation": "صارع النبي ركانة بن عبد يزيد فصرعه، وكان من أشد قريش. ويُقال إن ذلك كان سببًا في إسلامه.",
+  "changes": "",
+  "confidence": "medium",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0480",
+  "verdict": "fixed",
+  "question": "ما اسم الأسد الضاري الشديد؟",
+  "options": [
+   "هيّاب",
+   "الضِّرْغامُ",
+   "سيبويه",
+   "الثعلب"
+  ],
+  "answer": 1,
+  "explanation": "الضرغام الأسد الضاري الشديد، وجمعه ضراغم وضراغمة. ويوصف به الرجل الشجاع المقدام.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "high",
+  "sources": []
+ },
+ {
+  "id": "ar-religion-0481",
+  "verdict": "fixed",
+  "question": "ما اسم البكاء إذا كان فيه رفع صوت؟",
+  "options": [
+   "عويل",
+   "غلغلة",
+   "ثرى",
+   "تبسم"
+  ],
+  "answer": 0,
+  "explanation": "العويل البكاء مع رفع الصوت. أما التبسم فهو أقل الضحك وأحسنه ولا صوت فيه.",
+  "changes": "Fragment turned into question; added 4th option.",
+  "confidence": "medium",
+  "sources": []
+ }
+]
