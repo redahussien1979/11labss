@@ -1,0 +1,69 @@
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: 'Noto Naskh Arabic', 'DejaVu Sans', serif; font-size: 13.5pt; color: #000; font-weight: 700; }
+.m { font-family: 'DejaVu Serif', serif; font-weight: 400; font-size: 0.95em; direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+.page { width: 210mm; height: 297mm; padding: 9mm 9mm; page-break-after: always; overflow: hidden; position: relative; }
+.frame { border: 2.5px solid #222; outline: 1px solid #222; outline-offset: 2px; height: 100%; padding: 5mm 6mm; position: relative; display: flex; flex-direction: column; }
+.src-pool { display: none; }
+
+/* running headers */
+.h1 { display: grid; grid-template-columns: 1fr 1.4fr 1fr; align-items: center; border-bottom: 3px double #333; padding-bottom: 3mm; margin-bottom: 3mm; font-size: 12.5pt; }
+.h1 .r { text-align: right; line-height: 1.9; }
+.h1 .c { text-align: center; line-height: 1.6; font-size: 13.5pt; }
+.h1 .l { text-align: left; line-height: 1.9; }
+.h2 { text-align: center; font-size: 11pt; text-decoration: underline; margin-bottom: 3mm; }
+.content { flex: 1; overflow: hidden; }
+.pno { text-align: center; font-weight: 400; font-size: 11pt; padding-top: 1mm; }
+
+/* question blocks */
+.qhead { display: flex; justify-content: space-between; align-items: flex-start; margin: 1mm 0 2mm; }
+.qlabel { order: 0; background: linear-gradient(#e3eafc, #b9c9f3); border: 1.5px solid #6c86c9; padding: 2mm 9mm; font-size: 15pt; text-decoration: underline; color: #1f3d8a; box-shadow: 1px 2px 2px #9aa; }
+.markbox { order: 1; border: 2px solid #d32f2f; width: 26mm; }
+.markbox div { height: 9mm; text-align: center; line-height: 9mm; font-weight: 400; font-size: 13pt; }
+.markbox div:first-child { border-bottom: 2px solid #d32f2f; }
+.instr { text-decoration: underline; margin-bottom: 2mm; }
+.item { break-inside: avoid; }
+.item:not(.qhead):not(.instr):not(.pb) { padding: 1.6mm 0 2.4mm; }
+.row { display: flex; align-items: flex-start; gap: 4mm; }
+.qt, .qcol { flex: 1; line-height: 1.75; }
+.qn { font-weight: 700; }
+.fig { flex: none; text-align: left; }
+.fig img, .fig svg { display: block; }
+.fig svg { width: 72mm; height: auto; }
+.figc { text-align: center; margin: 1mm 0; }
+.mk { font-weight: 400; font-size: 10.5pt; color: #444; }
+.opts { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 1.5mm; padding: 0 2mm; font-weight: 400; }
+.opts.col { grid-template-columns: 1fr; }
+.opts.col .opt { text-align: right; direction: rtl; }
+.opt { font-size: 13pt; }
+.opts.col .opt .let { float: right; margin-left: 2mm; }
+.let { font-family: 'FreeSerif', serif; font-size: 15pt; }
+.dl { border-bottom: 1.6px dotted #555; height: 8.5mm; }
+.end { text-align: center; margin-top: 8mm; font-size: 14pt; }
+
+/* cover */
+.cover .frame { border: none; outline: none; padding: 0; }
+.stud { display: flex; align-items: stretch; border: 2px solid #222; height: 62mm; width: 95mm; }
+.tri { width: 40mm; background: linear-gradient(to bottom right, #333 50%, #fff 50%); }
+.studf { flex: 1; display: flex; flex-direction: column; justify-content: space-around; padding: 3mm; font-size: 11.5pt; font-weight: 400; }
+.ctitle { text-align: center; margin-top: 12mm; line-height: 2; font-size: 15pt; }
+.ctitle .big { font-size: 26pt; color: #8a6d1f; }
+.ctitle .lesson { font-size: 17pt; color: #1f3d8a; }
+.ctitle .subj { margin-top: 3mm; }
+.band { height: 22mm; margin: 8mm 0 6mm; background: linear-gradient(100deg, #d62b35 0 18%, #f6f6f6 28%, #fff 40%, #1d8a43 62%, #333 100%); border-radius: 0 40mm 0 40mm; opacity: .85; }
+.note { text-align: center; font-size: 12pt; font-weight: 400; line-height: 1.8; }
+.tcap { text-align: center; font-size: 15pt; margin: 10mm 0 4mm; }
+table.grade { width: 100%; border-collapse: collapse; text-align: center; }
+table.grade th, table.grade td { border: 1.6px solid #222; padding: 3mm; font-size: 12.5pt; height: 15mm; }
+table.grade td.n { font-family: 'FreeSerif', serif; font-size: 18pt; font-weight: 400; }
+
+/* answer key */
+.keyh { text-align: center; font-size: 18pt; color: #b71c1c; margin: 2mm 0 3mm; }
+.keysub { font-size: 14pt; color: #1f3d8a; text-decoration: underline; margin: 2mm 0; }
+table.kt { width: 100%; border-collapse: collapse; font-size: 10.5pt; font-weight: 400; }
+table.kt th { background: #e3eafc; font-weight: 700; }
+table.kt th, table.kt td { border: 1px solid #555; padding: 1mm 1.5mm; vertical-align: top; }
+table.kt td.c { text-align: center; width: 8mm; }
+.src { font-size: 9.5pt; color: #666; font-weight: 400; }
+.ka { font-weight: 400; font-size: 11.5pt; line-height: 1.8; border-bottom: 1px solid #ccc; }
