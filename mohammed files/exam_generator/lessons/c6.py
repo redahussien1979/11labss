@@ -1,7 +1,7 @@
 import sys; sys.path.insert(0,'/tmp/claude-0/s/072624460108/scratchpad/ex2')
 from lib import *
 CROPS=[
- ('l6_ex1',35,140,265,250,414,False),
+ ('l6_ex1',35,140,265,250,430,False),
  ('l6_ex2',35,160,625,295,722,False),
  ('l6_chka',36,440,177,650,285,False),
  ('l6_ex3',36,258,598,418,792,False),
