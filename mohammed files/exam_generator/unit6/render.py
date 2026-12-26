@@ -50,6 +50,8 @@ def build(L, out_name):
            f'<style>{css}</style></head><body>{cover}<div id="src-exam" class="src-pool">{pool}</div>'
            f'<div id="src-key" class="src-pool"><div class="keyhead-src" data-keep="1">{keyhead}</div></div>'
            f'<script>window.HDR={json.dumps(hdr, ensure_ascii=False)};{js}</script></body></html>')
+    if getattr(L, 'kpad', None):      # roomier answer key when its last page would be half empty
+        doc = doc.replace('</head>', f'<style>.kitem{{padding:{L.kpad}mm 0 !important}}</style></head>')
     # key header must be a block that sticks to the first key item
     doc = doc.replace('<div class="keyhead-src" data-keep="1">', '<div class="keyhead-src" data-keep="1" style="display:block">')
     html_path = f'{HERE}/{out_name}.html'
