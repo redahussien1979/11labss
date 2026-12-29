@@ -13,5 +13,5 @@ Practice exams made from the student book, unit 5 (pages 164 to 204). Not issued
 | 4 | الامتحان الشامل للوحدة 5 | [Exam](Grade8_Science_U5_Final_Exam_Arabic.pdf) | [Key](Grade8_Science_U5_Final_Answer_Key_Arabic.pdf) |
 
 - Each exam is out of 100 marks.
-- Lessons 5.2 and 5.3 also have a step-by-step calculation section after the exam, from basic to advanced.
+- Lessons 5.2 and 5.3 also have a step-by-step calculation section after the exam.
 - Each answer key gives the book page to review.
